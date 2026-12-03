@@ -6,67 +6,25 @@ X-WR-CALNAME:Events - Priority
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[需确认] Advancing Precision Surgery through Image-Guided Navig
- ation\, Robotics and AI
-DTSTART;TZID=America/New_York:20261202T120000
-DTEND;TZID=America/New_York:20261202T130000
-DTSTAMP:20261202T072041Z
-UID:mit_csail-15116@harvard-mit-events
-SEQUENCE:0
-DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
- \n\n主讲：Jayender Jagadeesan (Brigham and Women’s Hospital and Harva
- rd Medical School) Minimally invasive surgery has transformed\n\n摘要：
- Speaker: Jayender Jagadeesan (Brigham and Women’s Hospital and Harvard M
- edical School) Minimally invasive surgery has transformed the way operatio
- ns are performed. Yet surgeons still have only a limited view of a patient
- ’s anatomy\, which can shift and deform during a procedure. As a result
- \, small lesions can be difficult to locate\, critical structures can be h
- ard to avoid\, and cancer can be chall…\n\n地点：32_D407\n活动页
- ：https://www.csail.mit.edu/event/advancing-precision-surgery-through-ima
- ge-guided-navigation-robotics-and-ai\n\n来源：mit_csail｜得分 19｜
- 抓取于 2026-12-02 07:20
-LOCATION:32 Vassar Street\, Cambridge\, MA 02139
-STATUS:CONFIRMED
-URL:https://www.csail.mit.edu/event/advancing-precision-surgery-through-im
- age-guided-navigation-robotics-and-ai
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[开放] _On Location: Drawing the Outdoors_
-DTSTART;TZID=America/New_York:20261202T123000
-DTEND;TZID=America/New_York:20261202T130000
-DTSTAMP:20261202T072041Z
-UID:harvard_art_museums-4252@harvard-mit-events
-SEQUENCE:0
-DESCRIPTION:准入：开放（无需报名）\n类型：讲座｜系列：
- Gallery Talk\n\n摘要：Curatorial fellow Alec Aldrich will discuss an 18
- 27 drawing made with the camera lucida by inventor Sir John Frederick Will
- iam Herschel.\n\n地点：Harvard Art Museums\n活动页：https://harvard
- artmuseums.org/event/4252\n\n来源：harvard_art_museums｜得分 15｜
- 抓取于 2026-12-02 07:20
-LOCATION:32 Quincy Street\, Cambridge\, MA
-STATUS:CONFIRMED
-URL:https://harvardartmuseums.org/event/4252
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[开放] Josh Tyrangiel - Journalist\, Producer\, Author of AI for
   Good
 DTSTART;TZID=America/New_York:20261207T130000
 DTEND;TZID=America/New_York:20261207T140000
-DTSTAMP:20261202T072041Z
+DTSTAMP:20261203T120651Z
 UID:mit_building_e14-54655524021592@harvard-mit-events
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:准入：开放（无需报名）\n类型：讲座｜系列：
  Book Talk\n\n摘要：On Dec. 7 (1–2 PM ET)\, Media Lab Executive Direct
  or Jessica Rosenworcel hosts a conversation with 12-time Emmy winner Josh 
  Tyrangiel—former head of Bloomberg\, Vice\, and TIME newsrooms and autho
- r of AI for Good. (Note: This in-person event is open to Media Lab Communi
- ty only.) Josh Tyrangiel most recent book is AI for Good: How Real People 
- Are Using Artificial Intelligence to Fix Things That Matte…\n\n地点：
+ r of AI for Good. This in-person event is open to the MIT community only. 
+ Josh Tyrangiel most recent book is AI for Good: How Real People Are Using 
+ Artificial Intelligence to Fix Things That Matter. In this…\n\n地点：
  Building E14: Media Lab\, Room 3rd Floor Atrium\n活动页：https://calen
  dar.mit.edu/event/book-talk-josh-tyrangiel-journalist-producer-author-of-a
  i-for-good\n报名：https://www.media.mit.edu/events/josh-tyrangiel-journ
  alist-producer-author-of-ai-for-good/\n\n来源：mit_building_e14｜得
- 分 13｜抓取于 2026-12-02 07:20
+ 分 13｜抓取于 2026-12-03 12:06
 LOCATION:75 Amherst Street\, Cambridge\, MA\, 02142
 STATUS:CONFIRMED
 URL:https://calendar.mit.edu/event/book-talk-josh-tyrangiel-journalist-pro
@@ -76,7 +34,7 @@ BEGIN:VEVENT
 SUMMARY:[需确认] The Trials of Atlas
 DTSTART;TZID=America/New_York:20261212T180000
 DTEND;TZID=America/New_York:20261212T200000
-DTSTAMP:20261202T072041Z
+DTSTAMP:20261203T120651Z
 UID:mit_csail-15112@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
@@ -87,7 +45,7 @@ DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
  Auditorium (Building 32-123) (https://whereis.mit.edu/?go=32)Ticketing:Fre
  e and open to the public. Click here for a ti…\n\n地点：KIRSCH AUDITO
  RIUM (BUILDING 32-123)\n活动页：https://www.csail.mit.edu/event/trials
- -atlas\n\n来源：mit_csail｜得分 14｜抓取于 2026-12-02 07:20
+ -atlas\n\n来源：mit_csail｜得分 14｜抓取于 2026-12-03 12:06
 LOCATION:32 Vassar Street\, Cambridge\, MA 02139
 STATUS:CONFIRMED
 URL:https://www.csail.mit.edu/event/trials-atlas
@@ -97,7 +55,7 @@ SUMMARY:[开放] Taking the Stage—Ancient Greek Performers and Their Mas
  ks
 DTSTART;TZID=America/New_York:20261217T123000
 DTEND;TZID=America/New_York:20261217T130000
-DTSTAMP:20261202T072041Z
+DTSTAMP:20261203T120651Z
 UID:harvard_art_museums-4274@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：开放（无需报名）\n类型：讲座｜系列：
@@ -105,7 +63,7 @@ DESCRIPTION:准入：开放（无需报名）\n类型：讲座｜系列：
  out the relationship between actors and theatrical masks in ancient Medite
  rranean art.\n\n地点：Harvard Art Museums\n活动页：https://harvarda
  rtmuseums.org/event/4274\n\n来源：harvard_art_museums｜得分 15｜抓
- 取于 2026-12-02 07:20
+ 取于 2026-12-03 12:06
 LOCATION:32 Quincy Street\, Cambridge\, MA
 STATUS:CONFIRMED
 URL:https://harvardartmuseums.org/event/4274
