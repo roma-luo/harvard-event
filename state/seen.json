@@ -59,7 +59,7 @@
    "cancelled_marker": null,
    "description": "Our weekly librarian office hours! Come for a chat, browse a curated selection of library holdings, and ask your librarians any and all questions.",
    "end": "2026-12-07T15:30:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.668846+00:00",
+   "fetched_at": "2026-12-06T18:20:44.553069+00:00",
    "is_virtual": false,
    "kind": "admin",
    "location": "Loeb Library Lobby, Upper Level",
@@ -92,7 +92,7 @@
    ],
    "url": "https://libcal.gsd.harvard.edu/event/17333919"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 1
  },
  "gsd_loeb_library-LibCal-4722-17334259@harvard-mit-events": {
@@ -638,7 +638,7 @@
    "cancelled_marker": null,
    "description": "Drop in with your writing projects for part of the time or the whole two hours of focused work in community. Library writing staff will be on hand if you have questions or want feedback. The Digital Research Studio Space is on the lower level of the library. Turn left at the bottom of the stairs and look for our table at the end of the stacks on the left.",
    "end": "2026-12-09T15:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.668880+00:00",
+   "fetched_at": "2026-12-06T18:20:44.553107+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Digital Research Studio Space",
@@ -671,7 +671,7 @@
    ],
    "url": "https://libcal.gsd.harvard.edu/event/18126391"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "gsd_loeb_library-LibCal-4722-18126392@harvard-mit-events": {
@@ -686,7 +686,7 @@
    "cancelled_marker": null,
    "description": "Drop in with your writing projects for part of the time or the whole two hours of focused work in community. Library writing staff will be on hand if you have questions or want feedback. The Digital Research Studio Space is on the lower level of the library. Turn left at the bottom of the stairs and look for our table at the end of the stacks on the left.",
    "end": "2026-12-16T15:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.668910+00:00",
+   "fetched_at": "2026-12-06T18:20:44.553144+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Digital Research Studio Space",
@@ -719,7 +719,7 @@
    ],
    "url": "https://libcal.gsd.harvard.edu/event/18126392"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "harvard_art_museums-3980@harvard-mit-events": {
@@ -781,7 +781,7 @@
    "cancelled_marker": null,
    "description": "Join us for Second Saturdays Story Time, where local librarians read stories in the galleries!",
    "end": "2026-12-12T11:30:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.259805+00:00",
+   "fetched_at": "2026-12-06T18:20:43.692323+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -813,7 +813,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/3981"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4111@harvard-mit-events": {
@@ -883,78 +883,6 @@
   },
   "last_seen": "2026-12-03T12:06:51+00:00",
   "sequence": 0
- },
- "harvard_art_museums-4117@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "50b1eb27e57c8fdc",
-  "event": {
-   "access": "open",
-   "address": "32 Quincy Street, Cambridge, MA",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "Try your hand at a range of printmaking processes and learn how to “read” a print to identify different types.",
-   "end": "2026-11-06T16:30:00-05:00",
-   "fetched_at": "2026-11-06T16:58:57.518968+00:00",
-   "is_virtual": false,
-   "kind": "workshop",
-   "location": "Harvard Art Museums",
-   "raw_facets": {
-    "event_type": "Workshop",
-    "exhibition_id": null,
-    "info": [
-     {
-      "label": "How to join",
-      "value": "<a href=\"https://secure.touchnet.net/C20832_ustores/web/store_cat.jsp?STOREID=99&CATID=290&SINGLESTORE=true\">Register here</a>."
-     },
-     {
-      "label": "Fee",
-      "value": "Note new pricing as of July 1, 2026: $75 paid at registration; $60 for current <a href=\"https://harvardartmuseums.org/support\">Fellows, Friends and Partners</a>, paid at registration. Materials are included. Your purchase helps support the educational mission of the Harvard Art Museums. "
-     },
-     {
-      "label": "Age restrictions",
-      "value": "Age 14 and older"
-     },
-     {
-      "label": "Where to go",
-      "value": "Materials Lab, Lower Level"
-     },
-     {
-      "label": "Accessibility accommodations",
-      "value": "If you would like to request accommodations for your visit, please contact Visitor Services at <a href=\"mailto:am_register@harvard.edu\">am_register@harvard.edu</a> or 617-495-9400. For more details about accommodations at the museums, please see the <a href=\"https://harvardartmuseums.org/visit/accessibility/museum-access\">Accessibility</a> page."
-     },
-     {
-      "label": "General info",
-      "value": "The <a href=\"/visit\">museum visit page</a> has general guidelines for your visit."
-     }
-    ],
-    "participation": 3,
-    "start_time": "1:00 PM",
-    "type": 11
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 1,
-   "series": "Materials Lab Workshop",
-   "source": "harvard_art_museums",
-   "speaker": null,
-   "start": "2026-11-06T13:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Making an Impression",
-   "topics": [
-    "Workshop"
-   ],
-   "uid": "harvard_art_museums-4117@harvard-mit-events",
-   "units": [
-    "Harvard Art Museums"
-   ],
-   "url": "https://harvardartmuseums.org/event/4117"
-  },
-  "last_seen": "2026-11-06T16:59:03+00:00",
-  "sequence": 1
  },
  "harvard_art_museums-4120@harvard-mit-events": {
   "calendar": "all",
@@ -1134,7 +1062,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Art Museums will be closed on Christmas Eve.",
    "end": "2026-12-24T17:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.260269+00:00",
+   "fetched_at": "2026-12-06T18:20:43.693009+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -1166,7 +1094,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4124"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4125@harvard-mit-events": {
@@ -1181,7 +1109,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Art Museums will be closed on Christmas Day.",
    "end": "2026-12-25T17:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.260332+00:00",
+   "fetched_at": "2026-12-06T18:20:43.693106+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -1213,7 +1141,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4125"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4135@harvard-mit-events": {
@@ -1292,7 +1220,7 @@
    "cancelled_marker": null,
    "description": "Join us for an in-depth tour of the special exhibition On Location: Drawing the Outdoors , led by exhibition curator Joachim Homann.",
    "end": "2026-12-12T13:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.259925+00:00",
+   "fetched_at": "2026-12-06T18:20:43.692487+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -1341,7 +1269,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4138"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4140@harvard-mit-events": {
@@ -1692,7 +1620,7 @@
    "cancelled_marker": null,
    "description": "Learn about the tools used in Islamic calligraphy, from reed pens and penknives to cutting boards and scissors.",
    "end": "2026-12-09T19:15:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.259309+00:00",
+   "fetched_at": "2026-12-06T18:20:43.691542+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "Harvard Art Museums",
@@ -1749,7 +1677,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4172"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4190@harvard-mit-events": {
@@ -1764,7 +1692,7 @@
    "cancelled_marker": null,
    "description": "Join photographs conservator Tatiana Cole for a talk about the most popular photographic process of the 20th century: the gelatin silver print.",
    "end": "2026-12-10T13:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.259523+00:00",
+   "fetched_at": "2026-12-06T18:20:43.691886+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "Harvard Art Museums",
@@ -1813,7 +1741,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4190"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4196@harvard-mit-events": {
@@ -1828,7 +1756,7 @@
    "cancelled_marker": null,
    "description": "Join curators for a tour of two connected exhibitions, beginning at the Harvard Art Museums and ending at the Carpenter Center for Visual Arts.",
    "end": "2026-12-09T13:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.259158+00:00",
+   "fetched_at": "2026-12-06T18:20:43.691309+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -1877,7 +1805,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4196"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4197@harvard-mit-events": {
@@ -2020,7 +1948,7 @@
    "cancelled_marker": null,
    "description": "Join Harvard grad students and postdocs in life sciences for 5-minute lightning talks about art that offers a window into their research.",
    "end": "2026-12-12T12:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.259709+00:00",
+   "fetched_at": "2026-12-06T18:20:43.692176+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "Harvard Art Museums",
@@ -2069,7 +1997,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4207"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4208@harvard-mit-events": {
@@ -2084,7 +2012,7 @@
    "cancelled_marker": null,
    "description": "Join Harvard grad students and postdocs in life sciences for 5-minute lightning talks about art that offers a window into their research.",
    "end": "2026-12-12T15:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.260010+00:00",
+   "fetched_at": "2026-12-06T18:20:43.692619+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "Harvard Art Museums",
@@ -2133,7 +2061,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4208"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4216@harvard-mit-events": {
@@ -2723,7 +2651,7 @@
    "cancelled_marker": null,
    "description": "In this session, conservation technician Yi Bin Liang will give a demonstration of construction methods used to prepare objects for exhibition.",
    "end": "2026-12-15T13:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.260115+00:00",
+   "fetched_at": "2026-12-06T18:20:43.692775+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "Harvard Art Museums",
@@ -2772,7 +2700,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4248"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4249@harvard-mit-events": {
@@ -3187,7 +3115,7 @@
    "cancelled_marker": null,
    "description": "Harvard students are invited to study for finals in a quiet space at the museums.",
    "end": "2026-12-08T16:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.259019+00:00",
+   "fetched_at": "2026-12-06T18:20:43.691047+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -3244,7 +3172,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4255"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4256@harvard-mit-events": {
@@ -3259,7 +3187,7 @@
    "cancelled_marker": null,
    "description": "Harvard students are invited to study for finals in a quiet space at the museums.",
    "end": "2026-12-10T16:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.259410+00:00",
+   "fetched_at": "2026-12-06T18:20:43.691705+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -3316,7 +3244,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4256"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4257@harvard-mit-events": {
@@ -3331,7 +3259,7 @@
    "cancelled_marker": null,
    "description": "Harvard students are invited to study for finals in a quiet space at the museums.",
    "end": "2026-12-11T16:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.259619+00:00",
+   "fetched_at": "2026-12-06T18:20:43.692041+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -3388,7 +3316,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4257"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4258@harvard-mit-events": {
@@ -3979,7 +3907,7 @@
    "cancelled_marker": null,
    "description": "Join curatorial intern Sarah Gonzalez to learn about the relationship between actors and theatrical masks in ancient Mediterranean art.",
    "end": "2026-12-17T13:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.260207+00:00",
+   "fetched_at": "2026-12-06T18:20:43.692914+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "Harvard Art Museums",
@@ -4028,7 +3956,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4274"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4275@harvard-mit-events": {
@@ -4152,87 +4080,6 @@
   },
   "last_seen": "2026-11-12T17:46:42+00:00",
   "sequence": 2
- },
- "harvard_gsd-2683491@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "e22bd2058d0eb37e",
-  "event": {
-   "access": "open",
-   "address": "48 Quincy Street, Cambridge, MA 02138",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "LIVESTREAM INFO A live stream for this event will be available on this page at the scheduled start time. Closed captioning is available by clicking the “CC” icon at the bottom of the player window. About This Event As part of his tenure as the John Portman Visiting Chair at the GSD, Adrien Verschuere will [...]",
-   "end": "2026-11-05T20:00:00-05:00",
-   "fetched_at": "2026-11-05T17:43:00.606764+00:00",
-   "is_virtual": false,
-   "kind": "lecture",
-   "location": "Piper Auditorium",
-   "raw_facets": {
-    "class_list": [
-     "post-2683491",
-     "event",
-     "type-event",
-     "status-publish",
-     "has-post-thumbnail",
-     "hentry",
-     "event_type-lecture",
-     "event_series-john-portman-lecture",
-     "public_lecture_series-fall-2026",
-     "department-architecture"
-    ],
-    "is_public_program": true,
-    "meta": {
-     "additional information": [
-      "AIA Continuing Education Credits: This event is approved for 1.5 LU|Elective credits through the American Institute of Architects. For attendees wishing to register for credit, a form will be available at the end of the event.",
-      "Lecture Architecture John Portman Lecture"
-     ],
-     "date & time": [
-      "Nov. 5, 2026 6:30 – 8 p.m. EST",
-      "Free and open to the public"
-     ],
-     "event links": [
-      "Register Now"
-     ],
-     "event location": [
-      "Piper Auditorium"
-     ],
-     "host": [
-      "Grace La"
-     ],
-     "lecturer": [
-      "Adrien Verschuere"
-     ]
-    },
-    "post_type": "event",
-    "time_labels": [
-     "Nov. 5, 2026 6:30 – 8 p.m. EST"
-    ]
-   },
-   "registration_deadline": null,
-   "registration_url": "https://www.eventbrite.com/e/adrien-verscheure-recent-work-tickets-1998434454249?aff=oddtdtcreator",
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": "john portman lecture",
-   "source": "harvard_gsd",
-   "speaker": "Adrien Verschuere",
-   "start": "2026-11-05T18:30:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Adrien Verschuere “Recent Work”",
-   "topics": [
-    "architecture",
-    "john portman lecture"
-   ],
-   "uid": "harvard_gsd-2683491@harvard-mit-events",
-   "units": [
-    "architecture"
-   ],
-   "url": "https://www.gsd.harvard.edu/event/recent-work/"
-  },
-  "last_seen": "2026-11-05T17:43:08+00:00",
-  "sequence": 0
  },
  "harvard_gsd-2683497@harvard-mit-events": {
   "calendar": "all",
@@ -4629,7 +4476,7 @@
    "cancelled_marker": null,
    "description": "Campus tours for the general public are available on Thursdays at 10:00 AM, departing from the North Lobby of Baker Library (see map). The tour lasts approximately one hour and registration is required. To register and view current tour date availability, please visit the tour website. If you have any questions, please e-mail tours@hbs.edu.",
    "end": "2026-12-10T11:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:29.311335+00:00",
+   "fetched_at": "2026-12-06T18:20:47.267555+00:00",
    "is_virtual": false,
    "kind": "admin",
    "location": "Baker Library | Bloomberg Center, Room Building Lobby",
@@ -4669,7 +4516,7 @@
    "units": [],
    "url": "https://events.hbs.edu/event/harvard_business_school_campus_tours"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 14
  },
  "harvard_hbs-53814912860837@harvard-mit-events": {
@@ -4831,7 +4678,7 @@
    "cancelled_marker": null,
    "description": "Join the MBA Admissions team for an engaging campus tour and comprehensive MBA Program information session. We are excited about the opportunity to meet you and assist you in exploring our campus. We hope to see you there!",
    "end": "2026-12-11T17:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:29.311425+00:00",
+   "fetched_at": "2026-12-06T18:20:47.267677+00:00",
    "is_virtual": false,
    "kind": "admin",
    "location": "Harvard Business School, Room Hawes Hall, 1st Floor",
@@ -4887,7 +4734,7 @@
    "units": [],
    "url": "https://events.hbs.edu/event/mba-program-open-house-9008"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 6
  },
  "harvard_seas-52826001647004@harvard-mit-events": {
@@ -5265,99 +5112,6 @@
   "last_seen": "2026-12-04T18:29:55+00:00",
   "sequence": 0
  },
- "harvard_seas-53568260284408@harvard-mit-events": {
-  "calendar": "priority",
-  "content_hash": "05cb2c80dd5e4ca7",
-  "event": {
-   "access": "check",
-   "address": "29 Oxford Street, Cambridge, MA, 02138",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "Eric Ray - University of Colorado and NOAA Determining stratospheric transport from trace gas measurements has a long history, dating back to Brewer over 75 years ago. The broad features of the stratospheric transport have been known since then and have been refined over the years in numerous ways. But we have been limited in making a detailed quantitative description of the Brewer-Dobson circulation climatology and trends due to a lack of sufficiently precise and consistently measured trace gases in the stratosphere. In this talk I’ll give an overview of some of my research journey using primarily in situ trace gas measurements to quantify various aspects of stratospheric transport, in particular the mean age of air. I’ll briefly describe my recent work on stratospheric mean age trends, the value of simultaneously measuring multiple trace gases and conclude with some thoughts on what realistic measurements would be most useful for this topic moving forward. Eric Ray is a senior research scientist at the Cooperative Institute for Research in Environmental Sciences at the University of Colorado and works at the NOAA Chemical Sciences Laboratory. Dr. Ray has spent his entire career at CIRES and NOAA since obtaining his PhD in 1997 from the University of Washington.",
-   "end": "2026-11-06T13:00:00-05:00",
-   "fetched_at": "2026-11-06T16:59:03.095003+00:00",
-   "is_virtual": true,
-   "kind": "lecture",
-   "location": "Pierce Hall, Room 100F",
-   "raw_facets": {
-    "all_facet_values": [
-     "Environmental Science & Engineering",
-     "ESE Seminar Series",
-     "Academic Areas",
-     "Environmental Science & Engineering",
-     "SEAS Community",
-     "Colloquia / Seminar / Lecture"
-    ],
-    "departments": [],
-    "experience": "hybrid",
-    "filters": {
-     "event_academics": [
-      {
-       "id": 30972652562282,
-       "name": "Environmental Science & Engineering"
-      }
-     ],
-     "event_lecture_other_series": [
-      {
-       "id": 50604268925145,
-       "name": "ESE Seminar Series"
-      }
-     ],
-     "event_organization": [
-      {
-       "id": 144066,
-       "name": "Academic Areas"
-      },
-      {
-       "id": 144072,
-       "name": "Environmental Science & Engineering"
-      }
-     ],
-     "event_target_audience": [
-      {
-       "id": 31159499317000,
-       "name": "SEAS Community"
-      }
-     ],
-     "event_types": [
-      {
-       "id": 30342705740552,
-       "name": "Colloquia / Seminar / Lecture"
-      }
-     ]
-    },
-    "free": false,
-    "has_register": false,
-    "keywords": [],
-    "private": false,
-    "recurring": false
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": "ESE Seminar Series",
-   "source": "harvard_seas",
-   "speaker": null,
-   "start": "2026-11-06T12:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Deducing stratospheric transport from trace gas measurements: Are we there yet?",
-   "topics": [
-    "Environmental Science & Engineering"
-   ],
-   "uid": "harvard_seas-53568260284408@harvard-mit-events",
-   "units": [
-    "Academic Areas",
-    "Environmental Science & Engineering"
-   ],
-   "url": "https://events.seas.harvard.edu/event/deducing-stratospheric-transport-from-trace-gas-measurements-are-we-there-yet"
-  },
-  "last_seen": "2026-11-06T16:59:03+00:00",
-  "sequence": 0
- },
  "harvard_seas-53568272386396@harvard-mit-events": {
   "calendar": "priority",
   "content_hash": "ac6690955bfb6f83",
@@ -5605,109 +5359,6 @@
   },
   "last_seen": "2026-11-06T16:59:03+00:00",
   "sequence": 0
- },
- "harvard_seas-53798817895388@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "4bfe0a8860d789c5",
-  "event": {
-   "access": "open",
-   "address": "150 Western Avenue, Boston, MA, 02134",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "Title: Finding Common Ground—and Synthesizing It Speaker: Nisarg Shah, Associate Professor in the Department of Computer Science at the University of Toronto Abstract: Online deliberation platforms invite people to propose and vote on ideas in search of common ground across society’s fault lines. This talk explores how computation can identify ideas that bridge disagreements and guide large language models (LLMs) to synthesize novel ones with provable guarantees. I will first present a new framework for measuring an idea’s bridging value from approval and disapproval votes alone. It yields two measures which capture how well an idea bridges a population’s many overlapping divides. One has now been used by Change.org’s Civic Dialogues platform in several U.S. deliberations. But what if none of the proposed ideas are bridging enough? I will then present a mathematical model of how LLMs produce novel ideas from existing ones. The model yields algorithmic insights on how LLMs can be used to build consensus systematically. Under an empirically testable condition, these algorithms can provably find ideas unifying a population. We engineered a system which largely meets this condition in civic deliberations. I will discuss experimental results and a pilot deployment on the same Change.org platform. Based on joint work with Carter Blair, Benjamin Cookson, Jakob de Raaij, Ariel D. Procaccia, Maxon Rubin-Toles, Michelle Si, and Serena Wang. Speaker Bio: Nisarg Shah is an Associate Professor of Computer Science at the University of Toronto. He is also a Research Lead for Ethics of AI at the Schwartz Reisman Institute for Technology and Society, a Faculty Affiliate of the Vector Institute for Artificial Intelligence, and an Advisor to the nonprofit AIGS Canada. His distinctions include the Computers and Thought Award (IJCAI, 2024), the Kalai Prize (Game Theory Society, 2024), Innovators Under 35 (MIT Technology Review Asia Pacific, 2022), AI's 10 to Watch (IEEE Intelligent Sys…",
-   "end": "2026-11-05T15:30:00-05:00",
-   "fetched_at": "2026-11-05T17:43:08.059574+00:00",
-   "is_virtual": false,
-   "kind": "lecture",
-   "location": "Science and Engineering Complex (SEC), Room LL2.224",
-   "raw_facets": {
-    "all_facet_values": [
-     "Computer Science",
-     "Computer Science Lecture Series",
-     "Academic Areas",
-     "Computer Science",
-     "General Public",
-     "Harvard Community",
-     "SEAS Community",
-     "Colloquia / Seminar / Lecture"
-    ],
-    "departments": [],
-    "experience": "inperson",
-    "filters": {
-     "event_academics": [
-      {
-       "id": 30972648855535,
-       "name": "Computer Science"
-      }
-     ],
-     "event_lecture_other_series": [
-      {
-       "id": 30342718139330,
-       "name": "Computer Science Lecture Series"
-      }
-     ],
-     "event_organization": [
-      {
-       "id": 144066,
-       "name": "Academic Areas"
-      },
-      {
-       "id": 144068,
-       "name": "Computer Science"
-      }
-     ],
-     "event_target_audience": [
-      {
-       "id": 30342713163845,
-       "name": "General Public"
-      },
-      {
-       "id": 31159497714108,
-       "name": "Harvard Community"
-      },
-      {
-       "id": 31159499317000,
-       "name": "SEAS Community"
-      }
-     ],
-     "event_types": [
-      {
-       "id": 30342705740552,
-       "name": "Colloquia / Seminar / Lecture"
-      }
-     ]
-    },
-    "free": false,
-    "has_register": false,
-    "keywords": [],
-    "private": false,
-    "recurring": false
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 1,
-   "series": "Computer Science Lecture Series",
-   "source": "harvard_seas",
-   "speaker": null,
-   "start": "2026-11-05T14:30:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Finding Common Ground—and Synthesizing It",
-   "topics": [
-    "Computer Science"
-   ],
-   "uid": "harvard_seas-53798817895388@harvard-mit-events",
-   "units": [
-    "Academic Areas",
-    "Computer Science"
-   ],
-   "url": "https://events.seas.harvard.edu/event/computer-science-colloquium-series-nisarg-shah-u-toronto"
-  },
-  "last_seen": "2026-11-05T17:43:08+00:00",
-  "sequence": 1
  },
  "harvard_seas-53798832320616@harvard-mit-events": {
   "calendar": "all",
@@ -6272,7 +5923,7 @@
    "cancelled_marker": null,
    "description": "Patrick Slade - Harvard University Assistive technology offers promise to improve personal mobility for hundreds of millions of people. However, determining how to assist people to accommodate their unique mobility needs during everyday activities is an open challenge. Methods for personalizing assistance to each user have helped systematically improve mobility outcomes in laboratory settings but are difficult to extend beyond the laboratory. This talk outlines a vision to advance assistance personalization methods and robotic technology for enhancing mobility in everyday settings, with specific applications for patient populations. This work merges advances across fundamental biomechanical science to understand people’s movement goals and needs, engineering development to create real-world assistance optimization methods, and translational studies to address specific patient population challenges. Patrick Slade is an Assistant Professor of Bioengineering at Harvard University. He received his bachelor’s at University of Illinois at Urbana-Champaign and completed his M.Sc., Ph.D., and postdoctoral studies at Stanford University. He leads Harvard Slade Lab that combines robotics, biomechanics, and human-centered AI to build intelligent health models and assistive devices. His work explores how to understand the biomechanics of mobility-related challenges and personalize technology to improve people’s independence. Dr. Slade's work has been recognized for both mentorship (Everett I. Mendelsohn Excellence in Mentoring) and innovation (Forbes, MIT Technology Review, Amazon Robotics).",
    "end": "2026-12-10T17:30:00-05:00",
-   "fetched_at": "2026-12-05T18:29:28.905690+00:00",
+   "fetched_at": "2026-12-06T18:20:47.010026+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "Science and Engineering Complex (SEC), Room LL2.221",
@@ -6350,7 +6001,7 @@
    ],
    "url": "https://events.seas.harvard.edu/event/towards-personalizing-assistive-technology-in-the-real-world"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "harvard_seas-54162352422222@harvard-mit-events": {
@@ -6612,111 +6263,6 @@
   "last_seen": "2026-11-16T19:54:41+00:00",
   "sequence": 0
  },
- "harvard_seas-54188679473482@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "07875f0aaa596c83",
-  "event": {
-   "access": "open",
-   "address": "33 Oxford Street, Cambridge, MA, 02138",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "Many RNAs are dynamic and exist as an ensemble of conformations under biologically relevant conditions. Characterizing these ensembles requires determining both the structures of individual states and their relative populations. Single-particle cryo-electron microscopy (cryoEM) images of biomolecules represent noisy single-molecule samples from the ensemble distribution. Here, we present approaches for inferring RNA compositional and conformational ensembles from cryo-EM images and molecular dynamics simulations that avoid the need for prior image alignment or a pre-sampled ensemble. Our methods enables ensemble inference of flexible RNAs and other biomolecules for which conventional cryo-EM reconstruction is challenging and prior simulations are costly. Bio: Pilar Cossio joined the Center for Computational Mathematics in April 2021 as the Research Scientist and Project Leader for Biomolecular and Biophysical Inference (BBI). Previously, Cossio was Max Planck Tandem Group Leader associated with the University of Antioquia (Colombia) and the Max Planck Institute of Biophysics (Germany). She also has held postdoctoral positions at the National Institute of Health (NIH, USA) and the Max Planck Institute of Biophysics. Cossio focuses on the development of mathematical and computational methods to characterize proteins’ structures and dynamics from cryo-electron microscopy, single-molecule spectroscopy and biomolecular simulations. Cossio holds a Ph.D. in Physics and Chemistry of Biological Systems from the International School for Advanced Studies (SISSA) in Italy and a B.S. in Physics from the University of Antioquia.",
-   "end": "2026-11-06T13:00:00-05:00",
-   "fetched_at": "2026-11-06T16:59:03.095175+00:00",
-   "is_virtual": true,
-   "kind": "lecture",
-   "location": "Maxwell Dworkin, Room G115",
-   "raw_facets": {
-    "all_facet_values": [
-     "Applied Physics",
-     "Materials Science & Mechanical Engineering",
-     "Applied Physics and Applied Mechanics Colloquia",
-     "Academic Areas",
-     "Applied Physics",
-     "Materials Science & Mechanical Engineering",
-     "Harvard Community",
-     "Colloquia / Seminar / Lecture"
-    ],
-    "departments": [],
-    "experience": "hybrid",
-    "filters": {
-     "event_academics": [
-      {
-       "id": 30972645182218,
-       "name": "Applied Physics"
-      },
-      {
-       "id": 30972654027111,
-       "name": "Materials Science & Mechanical Engineering"
-      }
-     ],
-     "event_lecture_other_series": [
-      {
-       "id": 44959343168724,
-       "name": "Applied Physics and Applied Mechanics Colloquia"
-      }
-     ],
-     "event_organization": [
-      {
-       "id": 144066,
-       "name": "Academic Areas"
-      },
-      {
-       "id": 144070,
-       "name": "Applied Physics"
-      },
-      {
-       "id": 144073,
-       "name": "Materials Science & Mechanical Engineering"
-      }
-     ],
-     "event_target_audience": [
-      {
-       "id": 31159497714108,
-       "name": "Harvard Community"
-      }
-     ],
-     "event_types": [
-      {
-       "id": 30342705740552,
-       "name": "Colloquia / Seminar / Lecture"
-      }
-     ]
-    },
-    "free": false,
-    "has_register": false,
-    "keywords": [],
-    "private": false,
-    "recurring": false
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": "Applied Physics and Applied Mechanics Colloquia",
-   "source": "harvard_seas",
-   "speaker": null,
-   "start": "2026-11-06T12:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Pilar Cossio: Quantifying RNA Folding Ensembles from Unclassified Cryo-EM Particle Images",
-   "topics": [
-    "Applied Physics",
-    "Materials Science & Mechanical Engineering"
-   ],
-   "uid": "harvard_seas-54188679473482@harvard-mit-events",
-   "units": [
-    "Academic Areas",
-    "Applied Physics",
-    "Materials Science & Mechanical Engineering"
-   ],
-   "url": "https://events.seas.harvard.edu/event/pilar-cossio-quantifying-rna-folding-ensembles-from-unclassified-cryo-em-particle-images"
-  },
-  "last_seen": "2026-11-06T16:59:03+00:00",
-  "sequence": 0
- },
  "harvard_seas-54232385076893@harvard-mit-events": {
   "calendar": "all",
   "content_hash": "1436e879e4e5be62",
@@ -6927,7 +6473,7 @@
    "cancelled_marker": null,
    "description": "The Summer Opportunities & Funding Fair is Harvard’s largest summer planning event of the year. Meet representatives from various Harvard centers and departments, as well as external organizations, offering domestic and international research, study, internship, volunteer, and funding opportunities. Register Here (advance registration not required; register to receive event reminders)Eligibility: Open to all Harvard College students – bring your school ID; please note some organizations may be targeting specific class years. Please note seniors may not be eligible for some funded opportunities.View, search, and filter the current list of participating organizations. Note that organizations are added on a rolling basis.Check out the Summer Funding and Study Abroad Office for information on planning for summer experiences and applying for funding.",
    "end": "2026-12-08T16:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:28.904939+00:00",
+   "fetched_at": "2026-12-06T18:20:47.008948+00:00",
    "is_virtual": false,
    "kind": "other",
    "location": "Harvard SOCH",
@@ -6958,7 +6504,7 @@
    "units": [],
    "url": "https://events.seas.harvard.edu/event/summer-opportunities-funding-fair"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "harvard_seas-54302133952471@harvard-mit-events": {
@@ -7324,7 +6870,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Innovation Labs is inviting student founders from across all 13 Harvard schools — who are tackling problems they cannot ignore and building futures they believe should exist — to apply for this year’s Harvard President’s Innovation Challenge. This year's theme, Unprompted, celebrates people who move ideas into the world without waiting for permission. It also speaks to a new chapter in our relationship with technology. As AI systems move beyond responding to instructions toward taking initiative, the possibilities for human and AI collaboration are expanding. Apply by Dec. 8 to tell us about your world-changing idea for the chance to win a share of more than $500,000 in non-dilutive venture funding, thanks to the Bertarelli Foundation. Along the way, you’ll receive support from the i-lab, including expert feedback, pitch coaching, and membership in the i-lab community. 👉 Learn more and sign up here: ﻿https://innovationlabs.harvard.edu/presidents-innovation-challenge﻿",
    "end": "2026-12-08T23:59:00-05:00",
-   "fetched_at": "2026-12-05T18:29:28.904787+00:00",
+   "fetched_at": "2026-12-06T18:20:47.008780+00:00",
    "is_virtual": false,
    "kind": "other",
    "location": "Harvard i-lab",
@@ -7355,7 +6901,7 @@
    "units": [],
    "url": "https://events.seas.harvard.edu/event/calling-all-harvard-student-founders-apply-for-the-2027-presidents-innovation-challenge-today"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "harvard_seas-54409693129558@harvard-mit-events": {
@@ -7838,7 +7384,7 @@
    "cancelled_marker": null,
    "description": "Symposium of AI Innovations Across Harvard. Harvard AI Demo Day brings venture teams from across Harvard's innovation ecosystem to the stage. This will include: all undergraduate teams from Harvard Grid Applied AI Incubator (A2I2) plus standout projects from Harvard Innovation Lab, Harvard Data Science Initiative, Kempner Institute, and Lemann Program for Creativity and Entrepreneurship (LCPE). These aren't classroom exercises. They are tested models built by students that deploy machine learning for impact - from healthcare diagnostics to climate tech, from enterprise automation to human augmentation. Who should attend: Investors and venture capitalists actively deploying capital in AI ventures Entrepreneurs and technologists scouting collaborators and teammates Corporate and Industry leaders who might pilot one or support a project Students who are pioneering AI-first models seeking cofounders or collaborators Anyone who can mentor venture-builder students in their target sectors Those embedded in the Boston startup ecosystem that want to support a project",
    "end": "2026-12-09T20:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:28.905452+00:00",
+   "fetched_at": "2026-12-06T18:20:47.009688+00:00",
    "is_virtual": false,
    "kind": "exhibition",
    "location": "Science and Engineering Complex (SEC), Room Winokur Family Hall",
@@ -7929,7 +7475,7 @@
    ],
    "url": "https://events.seas.harvard.edu/event/harvard-ai-demo-day"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "harvard_seas-54515660901963@harvard-mit-events": {
@@ -7944,7 +7490,7 @@
    "cancelled_marker": null,
    "description": "You’re invited to explore the future of scalable AI at the AC215 Student Showcase on Monday, December 14, 2026, from 9:00 AM to 3:00 PM in the Science & Engineering Complex (SEC), OMP Suite 1.312 (150 Western Avenue, Allston, MA). Throughout the day, graduate students in AC215 will present fully developed, production-ready applications powered by Large Language Models (LLMs), Computer Vision, and Machine Learning. Built using modern MLOps tools—including cloud infrastructure, Docker, Kubernetes, CI/CD pipelines, and scalable APIs—these projects solve real-world challenges across diverse domains. To accommodate all project groups, the event is organized into four 80-minute sessions. You are welcome to drop in for a single session or stay all day to watch live app demos, dive into technical stacks, and chat with the creators. Breakfast, lunch items, and beverages will be provided. Scan the QR code on the flyer or click this link for more project details. We look forward to seeing you there!",
    "end": "2026-12-14T15:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:28.905953+00:00",
+   "fetched_at": "2026-12-06T18:20:47.010408+00:00",
    "is_virtual": false,
    "kind": "other",
    "location": "Science & Engineering Complex (SEC), Room Office of Master's Programs Suite 1.312",
@@ -8046,7 +7592,7 @@
    ],
    "url": "https://events.seas.harvard.edu/event/ac215-advanced-practical-data-science-digital-showcase-reception"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "harvard_seas-54525011221097@harvard-mit-events": {
@@ -8061,7 +7607,7 @@
    "cancelled_marker": null,
    "description": "The Office of Master’s Programs (OMP) invites the SEAS community to stop by and see some of this semester’s AC297r capstone course poster projects during the early evening on Tuesday, December 8, 2026, at 4:30p in the Science & Engineering Complex (SEC) LL2 Atrium. Students will be presenting diverse capstone project topics and sharing their Capstone Partners. Come and enjoy hor d'oeuvres, refreshments, & beverages with your classmates, faculty, and OMP team members!",
    "end": null,
-   "fetched_at": "2026-12-05T18:29:28.905204+00:00",
+   "fetched_at": "2026-12-06T18:20:47.009338+00:00",
    "is_virtual": false,
    "kind": "other",
    "location": "Science and Engineering Complex (SEC), Room LL2 Atrium",
@@ -8158,7 +7704,7 @@
    ],
    "url": "https://events.seas.harvard.edu/event/ac297r-computational-science-and-engineering-capstone-project-showcase-reception"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "harvard_seas-54533934019040@harvard-mit-events": {
@@ -8173,7 +7719,7 @@
    "cancelled_marker": null,
    "description": "Intelligent materials respond to the changing environment of the physical world through material-stimuli interaction. However, the design and fabrication of such advanced systems present significant challenges, requiring the integration of knowledge across multiple domains—including materials science, manufacturing, structural mechanics, and design optimization. This talk introduces a paradigm shift toward unifying “physical intelligence” with artificial intelligence (AI) to realize embodied AI in material systems. By combining data-driven generative design with physics-based modeling and simulation, we enable seamless integration of predictive materials modeling, advanced manufacturing, and design optimization—accelerating the development and deployment of next-generation intelligent materials. In this talk, I will present design methodologies that leverage statistical inference and AI techniques for the co-design of programmable architectural materials responsive to external stimuli, across the domains of material-geometry-fabrication-stimulus. Bio Dr. Wei Chen is the Wilson-Cook Professor in Engineering Design and the immediate Past Chair of the Department of Mechanical Engineering at Northwestern University. She holds courtesy appointments in both Materials Science and Engineering and Industrial Engineering and Management Sciences. As director of the Integrated Design Automation Laboratory (IDEAL; http://ideal.mech.northwestern.edu/), her research focuses on the development of statistical inference, artificial intelligence (AI), uncertainty quantification and engineering optimization techniques to addressing complex engineering design and manufacturing problems. Dr. Chen is an elected member of both the National Academy of Engineering (NAE) and the American Academy of Arts and Sciences (AAA&S). She has served as Editor-in-Chief of theASME Journal of Mechanical Design, Chair of the ASME Design Engineering Division (DED), and President of the International Societ…",
    "end": "2026-12-08T15:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:28.905124+00:00",
+   "fetched_at": "2026-12-06T18:20:47.009206+00:00",
    "is_virtual": true,
    "kind": "lecture",
    "location": "Maxwell Dworkin, Room G115",
@@ -8263,7 +7809,7 @@
    ],
    "url": "https://events.seas.harvard.edu/event/wei-chen-integrating-physical-intelligence-with-artificial-intelligence-autonomous-design-of-programmable-material-systems"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "harvard_seas-54540572511484@harvard-mit-events": {
@@ -8379,7 +7925,7 @@
    "cancelled_marker": null,
    "description": "Shape transformations are widespread in both natural and engineered systems, from the intricate folding of plant leaves to the programmable morphing of elastic structures. Understanding the mechanics behind these transformations provides insights into how complex shapes emerge and how they can be designed and controlled. In this talk, I will explore the roles of geometry, elasticity, and mechanical instabilities in shaping natural and engineered structures. Combining theoretical modelling, numerical simulations, and experiments, I will discuss how mechanical principles can explain complex folding patterns in nature and enable controlled three-dimensional shape transformations in engineered structures. Together, these studies highlight how nonlinear mechanics can advance our understanding of shape formation and open new possibilities for developing shape-morphing structures and adaptive systems. Bio: Dr. Mingchao Liu is an Assistant Professor of Mechanical Engineering at the University of Birmingham, UK, and is currently a Visiting Scientist at the Massachusetts Institute of Technology (MIT). He received his Ph.D. in Solid Mechanics from Tsinghua University in 2018. During his Ph.D., he held an Endeavour Research Fellowship at the University of Sydney in 2017. Before joining Birmingham, he was a Newton International Fellow at the University of Oxford, sponsored by the Royal Society (2018–2021), and a Presidential Postdoctoral Fellow at Nanyang Technological University (2022–2023). Dr. Liu’s research focuses on the nonlinear mechanics of flexible structures, connecting insights from natural phenomena to the design of engineered systems, with an emphasis on elastic instabilities, programmable shape transformations, and robotic behaviours.",
    "end": "2026-12-11T13:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:28.905829+00:00",
+   "fetched_at": "2026-12-06T18:20:47.010231+00:00",
    "is_virtual": true,
    "kind": "lecture",
    "location": "Maxwell Dworkin, Room G115",
@@ -8444,7 +7990,7 @@
    ],
    "url": "https://events.seas.harvard.edu/event/mingchao-liu-the-mechanics-of-shape-morphing-from-natures-folds-to-engineered-forms"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "harvard_seas-54595587038855@harvard-mit-events": {
@@ -8459,7 +8005,7 @@
    "cancelled_marker": null,
    "description": "Come shop this annual four-day exhibition and sale featuring thousands of pieces of original ceramic artwork by instructors, staff, and participants in classes at the Ceramics Program, Office for the Arts at Harvard. You'll find a dazzling array of pottery, sculpture, items for the home and garden, ceramic jewelry, ornaments, and more at our Show and Sale. Admission is free and open to all! The Show and Sale is open 10am – 7pm each day of the sale, Thursday, Friday, Saturday and Sunday, December 10-13, 2026. Visitors are encouraged to browse the selections and meet the artists during this four-day shopping event. With over 100 artists participating, there will be unique handmade gifts and home accents available for every budget. Visit the event page for updates and a complete list of participating artists: https://ofa.fas.harvard.edu/ceramics/show-and-sale ;",
    "end": "2026-12-10T19:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:28.905557+00:00",
+   "fetched_at": "2026-12-06T18:20:47.009839+00:00",
    "is_virtual": false,
    "kind": "exhibition",
    "location": "Ceramics Program, Office for the Arts at Harvard",
@@ -8526,7 +8072,7 @@
    ],
    "url": "https://events.seas.harvard.edu/event/ceramics-program-show-and-sale"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "harvard_seas-54655780610634@harvard-mit-events": {
@@ -8541,7 +8087,7 @@
    "cancelled_marker": null,
    "description": "How does AI reshape the ways we practice and connect to religion and spirituality? People are turning to chatbots to interpret sacred texts, seek guidance, and share deeply personal prayers and confessions. OpenAI reports more than 70 million requests about religion each week, while apps like “Talk with Jesus” offer direct conversation with simulated sacred figures. As religious leaders grapple with these practices and new AI-based religions emerge, what happens when AI becomes a spiritual mediator? Join religion journalist Sam Kestenbaum, BKC fellow and attorney Danielle Canty, and David Lamberth, Harvard Divinity School Professor of Philosophy and Theology, for a discussion on how people are turning to AI to meet spiritual needs, and how organized religions are approaching this unprecedented moment. What are the implications for sources of moral authority? Who gets to decide whether LLMs can be a form of spiritual revelation? What are model developers' responsibilities in managing this phenomenon? Drawing on Kestenbaum’s first-hand reporting on emergent AI religions, Canty’s research on “Sacred Data,” which explores the implications of prayer, confession, and devotional reflection being monetized, and Lamberth’s perspective as a theologian and inaugural lead of HDS’ new Artificial Intelligence, Religion, and Ethics (AIRE) program, this interdisciplinary conversation will be moderated by Ron Ivey, Founder and CEO of Noēsis Collaborative. Part of BKC's 2026-27 All Too Human Speaker Series. Active Harvard ID required for in-person attendance. In-person RSVP | Zoom RSVP",
    "end": "2026-12-08T18:30:00-05:00",
-   "fetched_at": "2026-12-05T18:29:28.905344+00:00",
+   "fetched_at": "2026-12-06T18:20:47.009534+00:00",
    "is_virtual": true,
    "kind": "lecture",
    "location": "Berkman Klein Center, Lewis International Law Center, Room 5th floor, Multi-Purpose Room 515",
@@ -8592,7 +8138,7 @@
    ],
    "url": "https://events.seas.harvard.edu/event/sacred-andor-synthetic-ai-spirituality-and-the-search-for-meaning"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "mit_all-50959151399445@harvard-mit-events": {
@@ -9158,106 +8704,6 @@
    "url": "https://calendar.mit.edu/event/disclosure-obligations"
   },
   "last_seen": "2026-11-17T18:49:23+00:00",
-  "sequence": 0
- },
- "mit_all-54242548487462@harvard-mit-events": {
-  "calendar": null,
-  "content_hash": "e10789111b6dd3b6",
-  "event": {
-   "access": "open",
-   "address": "222 Memorial Drive, Cambridge, MA, 02142",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_mit",
-   "cancelled_marker": null,
-   "description": "Are you interested in spending your summer in Europe doing an internship or conducting research in your field of study? Have you heard about MISTI but are still unsure how each program operates or which country might be the best fit? Join the European MISTI Fair, held in collaboration with European student clubs ahead of the Dec. 1 priority application deadline for summer programs. Meet MISTI managers who run programs in Europe and learn about available opportunities, program requirements, and placement processes. European student clubs will also be present to share information about their activities, recruit volunteers for upcoming events, and talk about their home countries. Light refreshments will be provided. Please note that this event is intended for MIT sophomores, juniors, seniors, and MEng students, as the programs presented are designed for students who have completed at least one year at MIT. Opportunities for graduate students are extremely limited.",
-   "end": "2026-11-05T18:00:00-05:00",
-   "fetched_at": "2026-11-05T17:43:05.676440+00:00",
-   "is_virtual": false,
-   "kind": "workshop",
-   "location": "Building 10, Room 105",
-   "raw_facets": {
-    "all_facet_values": [
-     "Students",
-     "Career Development",
-     "School of Humanities, Arts, and Social Sciences (SHASS)",
-     "Workshops/Fairs"
-    ],
-    "departments": [
-     "Center for International Studies"
-    ],
-    "experience": "inperson",
-    "filters": {
-     "event_audience": [
-      {
-       "id": 98749,
-       "name": "Students"
-      }
-     ],
-     "event_events_by_interest": [
-      {
-       "id": 102753,
-       "name": "Career Development"
-      }
-     ],
-     "event_events_by_school": [
-      {
-       "id": 103364,
-       "name": "School of Humanities, Arts, and Social Sciences (SHASS)"
-      }
-     ],
-     "event_types": [
-      {
-       "id": 103222,
-       "name": "Workshops/Fairs"
-      }
-     ]
-    },
-    "free": false,
-    "has_register": false,
-    "keywords": [
-     "international",
-     "careers",
-     "study abroad",
-     "internship",
-     "career fair",
-     "work",
-     "Abroad",
-     "internship abroad"
-    ],
-    "private": false,
-    "recurring": false
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "mit_all",
-   "speaker": null,
-   "start": "2026-11-05T16:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "European MISTI Fair",
-   "topics": [
-    "Abroad",
-    "Career Development",
-    "career fair",
-    "careers",
-    "international",
-    "internship",
-    "internship abroad",
-    "study abroad",
-    "work"
-   ],
-   "uid": "mit_all-54242548487462@harvard-mit-events",
-   "units": [
-    "Center for International Studies",
-    "School of Humanities, Arts, and Social Sciences (SHASS)"
-   ],
-   "url": "https://calendar.mit.edu/event/european-misti-fair"
-  },
-  "last_seen": "2026-11-05T17:43:08+00:00",
   "sequence": 0
  },
  "mit_all-54372137366183@harvard-mit-events": {
@@ -10047,7 +9493,7 @@
    "cancelled_marker": null,
    "description": "The Women's League Maker Fair returns, with the Endicott House Plant Sale! Our fair will run on December 9th and 10th.",
    "end": "2026-12-09T17:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:27.964576+00:00",
+   "fetched_at": "2026-12-06T18:20:46.104584+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building 10, Room Lobby 10",
@@ -10149,7 +9595,7 @@
    ],
    "url": "https://calendar.mit.edu/event/copy-of-holiday-maker-fair-1436"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "mit_all-54533226581120@harvard-mit-events": {
@@ -10673,7 +10119,7 @@
    "cancelled_marker": null,
    "description": "Ready to meet some seriously weird creatures? Venture into the ocean's shadowy depths and discover the research happening in our ocean’s Twilight Zone. Explore, learn, and make: At 6:45 pm, join Woods Hole Oceanographic Institution Scientist Emeritus, Dana Yoerger as he shares Mesobot’s journey into the Twilight ZoneAt 7:30 pm Harvard Professor Peter Girguis shines the light on the bizarre creatures lurking in the deep—from armored isopods to glowing denizensExplore specimens from the ichthyology collection at Harvard Museum of Comparative ZoologyGet hands-on with MIT Sea Grant and discover how democratizing marine technology empowers anyone to explore and sample the waters around usTake inspiration from the twilight zone's trickiest hunters and craft your own bioluminescent creatures using paper circuits and LEDsWine and specialty beverages from Nashoba Valley Winery and Distillery and small bites from Viet Citron available for purchase",
    "end": "2026-12-10T21:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:27.964704+00:00",
+   "fetched_at": "2026-12-06T18:20:46.104742+00:00",
    "is_virtual": false,
    "kind": "exhibition",
    "location": "MIT Museum",
@@ -10846,7 +10292,7 @@
    ],
    "url": "https://calendar.mit.edu/event/after-dark-the-twilight-zone"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "mit_all-54560109999592@harvard-mit-events": {
@@ -11209,7 +10655,7 @@
    "cancelled_marker": null,
    "description": "Friday, December 11, 2026, 10am-2pm The Quantum Materials Workshop, organized by Pablo Jarillo-Herrero and Senthil Todadri, will bring together researchers working on quantum materials and their applications. The workshop will lay the groundwork for new collaborations and a seed-funding call for quantum materials projects. Program details will follow. Lunch will be included; please register here so we can plan accordingly: https://forms.gle/fw88nR9KRbeDzFzJA",
    "end": "2026-12-11T14:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:27.964788+00:00",
+   "fetched_at": "2026-12-06T18:20:46.104846+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": null,
@@ -11274,7 +10720,7 @@
    "units": [],
    "url": "https://calendar.mit.edu/event/copy-of-quantum-sensing-workshop-from-bioimaging-to-device-monitoring-and-navigation"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "mit_all-54632638737327@harvard-mit-events": {
@@ -11368,7 +10814,7 @@
    "cancelled_marker": null,
    "description": "Quantum Simulation Workshop Thursday, December 17, 9:30 am to 4:00 pm QMIT invites faculty to a one-day workshop on quantum simulation, organized by Vladan Vuletic, Martin Zwierlein and Richard Fletcher, which will bring together researchers from AMO, condensed matter, chemistry, and related fields. The program includes invited overview talks, short proposal presentations, and an open discussion of priorities for an upcoming QMIT seed-funding call for collaborative research. Our goals are to identify promising research directions, build new collaborations, and connect simulation tools to real applications, including problems beyond traditional physics. The output of the workshop will be a request for proposals in this area and we encourage faculty to come with early ideas, share one new idea during the lunch session, or volunteer for a short talk. Coffee, a light breakfast and lunch will be provided. Faculty are invited to be considered for a short talk and may also include a post doc or senior graduate student from their group. Please RSVP here https://forms.gle/UibYjNrqoqanF1Yi7",
    "end": "2026-12-17T16:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:27.964992+00:00",
+   "fetched_at": "2026-12-06T18:20:46.105062+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": null,
@@ -11426,7 +10872,142 @@
    "units": [],
    "url": "https://calendar.mit.edu/event/quantum-simulation-workshop"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
+  "sequence": 0
+ },
+ "mit_all-54708605460663@harvard-mit-events": {
+  "calendar": null,
+  "content_hash": "76608a28a28d5eff",
+  "event": {
+   "access": "restricted",
+   "address": "222 Memorial Drive, Cambridge, MA, 02142",
+   "all_day": false,
+   "alt_urls": [],
+   "campus": "cambridge_mit",
+   "cancelled_marker": null,
+   "description": "Please join us for our semi-annual sale featuring a variety of functional and artistic items made by students and instructors in the Glass Lab. Please help us do our part to conserve resources and protect the environment by bringing a reusable shopping bag with you. (If you have newspaper or shopping bags that you'd like to donate, we'd love to have them!) We hope to see you there!",
+   "end": "2026-12-07T18:00:00-05:00",
+   "fetched_at": "2026-12-06T18:20:46.104460+00:00",
+   "is_virtual": false,
+   "kind": "exhibition",
+   "location": "Building 10, Room Lobby 10",
+   "raw_facets": {
+    "all_facet_values": [
+     "Public",
+     "MIT Community",
+     "Students",
+     "Alumni",
+     "Faculty",
+     "Staff",
+     "Arts/Music/Film",
+     "General",
+     "School of Engineering (SoE)",
+     "Exhibits",
+     "Workshops/Fairs",
+     "Community Event"
+    ],
+    "departments": [
+     "Department of Materials Science and Engineering (DMSE)",
+     "MIT Glass Lab"
+    ],
+    "experience": "inperson",
+    "filters": {
+     "event_audience": [
+      {
+       "id": 98747,
+       "name": "Public"
+      },
+      {
+       "id": 98748,
+       "name": "MIT Community"
+      },
+      {
+       "id": 98749,
+       "name": "Students"
+      },
+      {
+       "id": 98750,
+       "name": "Alumni"
+      },
+      {
+       "id": 98751,
+       "name": "Faculty"
+      },
+      {
+       "id": 98752,
+       "name": "Staff"
+      }
+     ],
+     "event_events_by_interest": [
+      {
+       "id": 102755,
+       "name": "Arts/Music/Film"
+      },
+      {
+       "id": 109266,
+       "name": "General"
+      }
+     ],
+     "event_events_by_school": [
+      {
+       "id": 103363,
+       "name": "School of Engineering (SoE)"
+      }
+     ],
+     "event_types": [
+      {
+       "id": 102763,
+       "name": "Exhibits"
+      },
+      {
+       "id": 103222,
+       "name": "Workshops/Fairs"
+      },
+      {
+       "id": 103223,
+       "name": "Community Event"
+      }
+     ]
+    },
+    "free": true,
+    "has_register": false,
+    "keywords": [
+     "art",
+     "glass",
+     "art glass",
+     "Glass Lab"
+    ],
+    "private": false,
+    "recurring": false
+   },
+   "registration_deadline": null,
+   "registration_url": null,
+   "score": 0.0,
+   "score_detail": {},
+   "sequence": 0,
+   "series": null,
+   "source": "mit_all",
+   "speaker": null,
+   "start": "2026-12-07T09:00:00-05:00",
+   "status": "CONFIRMED",
+   "title": "2026 Glass Lab Holiday Sale",
+   "topics": [
+    "Arts/Music/Film",
+    "General",
+    "Glass Lab",
+    "art",
+    "art glass",
+    "glass"
+   ],
+   "uid": "mit_all-54708605460663@harvard-mit-events",
+   "units": [
+    "Department of Materials Science and Engineering (DMSE)",
+    "MIT Glass Lab",
+    "School of Engineering (SoE)"
+   ],
+   "url": "https://calendar.mit.edu/event/glass-lab-2026-holiday-sale"
+  },
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "mit_building_e14-54655524021592@harvard-mit-events": {
@@ -11441,7 +11022,7 @@
    "cancelled_marker": null,
    "description": "On Dec. 7 (1–2 PM ET), Media Lab Executive Director Jessica Rosenworcel hosts a conversation with 12-time Emmy winner Josh Tyrangiel—former head of Bloomberg, Vice, and TIME newsrooms and author of AI for Good. This in-person event is open to the MIT community only. Josh Tyrangiel most recent book is AI for Good: How Real People Are Using Artificial Intelligence to Fix Things That Matter. In this bold, funny, deeply reported book, Tyrangiel travels inside the institutions where AI is neither a gold rush nor a sign of the apocalypse, but a tool that people are struggling to put to work. From the Cleveland Clinic to the Internal Revenue Service, from a sprawling public school district in Indiana to a Pentagon war room, he follows the engineers, doctors, teachers, and public servants who are testing AI against the real world, where data is messy, incentives are misaligned, and everything that matters is charged with human emotion. Register Now!",
    "end": "2026-12-07T14:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:28.331327+00:00",
+   "fetched_at": "2026-12-06T18:20:46.402627+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "Building E14: Media Lab, Room 3rd Floor Atrium",
@@ -11497,12 +11078,12 @@
    ],
    "url": "https://calendar.mit.edu/event/book-talk-josh-tyrangiel-journalist-producer-author-of-ai-for-good"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 1
  },
  "mit_csail-14890@harvard-mit-events": {
   "calendar": null,
-  "content_hash": "73cc6a73cb1c21c7",
+  "content_hash": "609b47b847c19078",
   "event": {
    "access": "check",
    "address": "32 Vassar Street, Cambridge, MA 02139",
@@ -11510,9 +11091,9 @@
    "alt_urls": [],
    "campus": "cambridge_mit",
    "cancelled_marker": null,
-   "description": "Speaker: Aayush Jain (Carnegie Mellon) TBA https://www.csail.mit.edu/event/tba-1",
+   "description": "Speaker: Aayush Jain (Carnegie Mellon) TBA https://www.csail.mit.edu/event/tba",
    "end": "2026-12-08T17:15:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.991646+00:00",
+   "fetched_at": "2026-12-06T18:20:45.008794+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "32_G449",
@@ -11527,10 +11108,10 @@
    "registration_url": null,
    "score": 0.0,
    "score_detail": {},
-   "sequence": 0,
+   "sequence": 1,
    "series": null,
    "source": "mit_csail",
-   "speaker": "Aayush Jain (Carnegie Mellon) TBA https://www.csail.mit.edu/event/tba-1",
+   "speaker": "Aayush Jain (Carnegie Mellon) TBA https://www.csail.mit.edu/event/tba",
    "start": "2026-12-08T16:15:00-05:00",
    "status": "CONFIRMED",
    "title": "TBA",
@@ -11539,10 +11120,10 @@
    "units": [
     "MIT CSAIL"
    ],
-   "url": "https://www.csail.mit.edu/event/tba-1"
+   "url": "https://www.csail.mit.edu/event/tba"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
-  "sequence": 0
+  "last_seen": "2026-12-06T18:20:47+00:00",
+  "sequence": 1
  },
  "mit_csail-15018@harvard-mit-events": {
   "calendar": "all",
@@ -12172,7 +11753,7 @@
    "cancelled_marker": null,
    "description": "An interactive play by Alan Stoga Made possible by the Stavros Niarchos Foundation (SNF) In 2031, AI system Atlas stands trial for killing its creators. The audience becomes the jury and decides: Guilty or not guilty. Date & Time:Saturday, December 12, 2026 at 6pmLocation:Kirsch Auditorium (Building 32-123) (https://whereis.mit.edu/?go=32)Ticketing:Free and open to the public. Click here for a ticket. (https://www.eventbrite.com/e/the-trials-of-atlas-tickets-2004497892155?aff=ebdssbdestsearc https://www.csail.mit.edu/event/trials-atlas",
    "end": "2026-12-12T20:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.992032+00:00",
+   "fetched_at": "2026-12-06T18:20:45.009140+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "KIRSCH AUDITORIUM (BUILDING 32-123)",
@@ -12201,7 +11782,7 @@
    ],
    "url": "https://www.csail.mit.edu/event/trials-atlas"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "mit_csail-15113@harvard-mit-events": {
@@ -12788,7 +12369,7 @@
    "cancelled_marker": null,
    "description": "Speaker: Peter Holderrieth (MIT) Flow matching and denoising diffusion models have revolutionized the automatic generation of images, video, proteins. Yet their potential extends far beyond producing realistic samples. In this thesis, we present algorithms that turn flow and diffusion models into general-purpose modeling frameworks for alignment, optimization, and simulation. We introduce “Generator Matching”, an algorithmic framework that extends flow matching to arbitrary state spaces and general Markov processes. We prop https://www.csail.mit.edu/event/alignment-and-data-driven-simulation-flow-and-diffusion-models",
    "end": "2026-12-15T16:30:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.992261+00:00",
+   "fetched_at": "2026-12-06T18:20:45.009383+00:00",
    "is_virtual": true,
    "kind": "lecture",
    "location": "32_G449",
@@ -12817,7 +12398,7 @@
    ],
    "url": "https://www.csail.mit.edu/event/alignment-and-data-driven-simulation-flow-and-diffusion-models"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "mit_csail-15146@harvard-mit-events": {
@@ -12920,7 +12501,7 @@
    "cancelled_marker": null,
    "description": "Speaker: Sepehr Assadi (University of Waterloo) We prove that no single-pass semi-streaming algorithm (deterministic or randomized) can achieve a better-than-half approximation to the maximum matching problem. This implies the optimality of the naive greedy algorithm, answering a longstanding open question in graph streaming literature since the introduction of the model. Our proof consists of two main parts: 1. Blueprint framework: reducing the problem of proving lower bounds for semi-streaming matching to constructing certain combinatorial https://www.csail.mit.edu/event/greedy-optimal-semi-streaming-matching-problem",
    "end": "2026-12-09T17:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.991747+00:00",
+   "fetched_at": "2026-12-06T18:20:45.008901+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "32_G575",
@@ -12949,7 +12530,7 @@
    ],
    "url": "https://www.csail.mit.edu/event/greedy-optimal-semi-streaming-matching-problem"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "mit_csail-15149@harvard-mit-events": {
@@ -12964,7 +12545,7 @@
    "cancelled_marker": null,
    "description": "Speaker: Shivam Nadimpalli (ToC, CSAIL, Math) The problem of agnostically learning halfspaces, that is, finding a best-fitting linear classifier, is one of the most basic questions in learning theory. In a simple formulation of this problem, we are given access to an arbitrary Boolean function $f:\\{0,1\\}^n\\to\\{0,1\\}$, and our goal is to find a predictor whose error under the uniform distribution is within an additive $\\varepsilon$ of that of the optimal halfspace.A landmark result of Kalai, Klivans, Mansour, and Servedio (FOCS 2005) shows https://www.csail.mit.edu/event/efficient-proper-agnostic-learning-halfspaces",
    "end": "2026-12-10T17:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.991965+00:00",
+   "fetched_at": "2026-12-06T18:20:45.009086+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "32_G575",
@@ -12993,7 +12574,7 @@
    ],
    "url": "https://www.csail.mit.edu/event/efficient-proper-agnostic-learning-halfspaces"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 1
  },
  "mit_csail-15151@harvard-mit-events": {
@@ -13184,7 +12765,7 @@
    "cancelled_marker": null,
    "description": "Speaker: Alex Kale (University of Chicago) Abstract:Visualization research largely focuses on building and evaluating tools for rapid data exposure and perceptually accurate reading of data. For example, most empirical studies on visualization and visual analytics systems focus on how well particular views support specific tasks or judgments. The implicit logic of generalization is that visualizations found effective for readily perceiving target signals will necessarily support higher-order cognitive processes like inference and decisio https://www.csail.mit.edu/event/hci-seminar-alex-kale-rethinking-how-visualization-shapes-reasoning-and-decisions",
    "end": "2026-12-08T17:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.991619+00:00",
+   "fetched_at": "2026-12-06T18:20:45.008762+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "32_D463",
@@ -13213,7 +12794,7 @@
    ],
    "url": "https://www.csail.mit.edu/event/hci-seminar-alex-kale-rethinking-how-visualization-shapes-reasoning-and-decisions"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "mit_csail-15159@harvard-mit-events": {
@@ -13228,7 +12809,7 @@
    "cancelled_marker": null,
    "description": "Speaker: Antonia Bronars (MIT CSAIL) Abstract: Foundation models are quickly becoming general-purpose, multi-task, robot manipulation systems. However, the individual behaviors in these state-of-the-art systems often lag far behind human performance in terms of their precision, robustness, and speed. Beneath every foundation model sits a sensorimotor layer consisting of contacts, actuators, and low-level behaviors specialized in handling these dynamics. Despite its ubiquity, the sensorimotor layer receives comparatively less attent https://www.csail.mit.edu/event/sensorimotor-foundations-robust-precise-manipulation",
    "end": "2026-12-08T13:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.991543+00:00",
+   "fetched_at": "2026-12-06T18:20:45.008674+00:00",
    "is_virtual": true,
    "kind": "lecture",
    "location": "32_D463",
@@ -13257,7 +12838,7 @@
    ],
    "url": "https://www.csail.mit.edu/event/sensorimotor-foundations-robust-precise-manipulation"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "mit_csail-15160@harvard-mit-events": {
@@ -13316,7 +12897,7 @@
    "cancelled_marker": null,
    "description": "Speaker: Gabriel Grand (MIT CSAIL) With recent advances in language models, we are now entering a new era of AI-driven science. What cognitive capabilities does an artificial scientist require? Scientists build theories, solve problems under formal constraints, ask questions and decide which experiments to run, and revise their beliefs in accordance with new evidence. Each of these activities is an exercise in inference under uncertainty. This thesis adopts Bayesian inference as a unifying framework for modeling scientific cognit https://www.csail.mit.edu/event/weighing-words-and-worlds-bayesian-methods-scientific-reasoning-language-models",
    "end": "2026-12-14T12:30:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.992135+00:00",
+   "fetched_at": "2026-12-06T18:20:45.009260+00:00",
    "is_virtual": true,
    "kind": "lecture",
    "location": "32_G449",
@@ -13345,7 +12926,7 @@
    ],
    "url": "https://www.csail.mit.edu/event/weighing-words-and-worlds-bayesian-methods-scientific-reasoning-language-models"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "mit_csail-15163@harvard-mit-events": {
@@ -13360,7 +12941,7 @@
    "cancelled_marker": null,
    "description": "Bio:Dr. Neil Thompson is the Director of the FutureTech research group, and Principal Research Scientist at MIT’s Computer Science and Artificial Intelligence Lab (CSAIL), and at MIT’s Initiative on the Digital Economy (IDE) within the Sloan School of Management. Guided by Dr. Thompson’s leadership, the FutureTech group researches the cutting edge and most important trends driving progress in computing and AI, how these trends underpin scientific progress and economic prosperity, and produ https://www.csail.mit.edu/event/csail-seminar-neil-thompson",
    "end": "2026-12-10T14:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.991826+00:00",
+   "fetched_at": "2026-12-06T18:20:45.008982+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "32_G449",
@@ -13389,7 +12970,7 @@
    ],
    "url": "https://www.csail.mit.edu/event/csail-seminar-neil-thompson"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "mit_csail-15164@harvard-mit-events": {
@@ -13404,7 +12985,7 @@
    "cancelled_marker": null,
    "description": "Talk: Towards Scalable and Reliable Online Planning in Partially Observable Environments via Adaptive SimplificationTuesday, December 15th 2026 at 3:00pm in 32-D463 (Star Conference Room)Speaker: Vadim IndelmanAbstract: Decision-making under uncertainty in partially observable environments is a central challenge in AI and robotics. It is fundamental to the operation of autonomous systems that must act reliably and safely despite incomplete, imperfect, or ambiguous information. This talk will pre https://www.csail.mit.edu/event/talk-towards-scalable-and-reliable-online-planning-partially-observable-environments-adaptive",
    "end": "2026-12-15T16:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:26.992325+00:00",
+   "fetched_at": "2026-12-06T18:20:45.009449+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "32_D463",
@@ -13433,7 +13014,7 @@
    ],
    "url": "https://www.csail.mit.edu/event/talk-towards-scalable-and-reliable-online-planning-partially-observable-environments-adaptive"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "mit_media_lab-aha-seminar-lena-slachmuijlder@harvard-mit-events": {
@@ -13479,51 +13060,6 @@
    "url": "https://www.media.mit.edu/events/aha-seminar-lena-slachmuijlder/"
   },
   "last_seen": "2026-12-03T12:06:51+00:00",
-  "sequence": 0
- },
- "mit_media_lab-aha-seminar-yutong-zhang@harvard-mit-events": {
-  "calendar": null,
-  "content_hash": "ab29e80d8afed745",
-  "event": {
-   "access": "check",
-   "address": "75 Amherst Street, Cambridge, MA 02139",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_mit",
-   "cancelled_marker": null,
-   "description": "Join us for our online seminar series event hosted by MIT Media Lab’s Advancing Humans with AI (AHA) research program! This event features ...",
-   "end": "2026-11-05T17:00:00-05:00",
-   "fetched_at": "2026-11-05T17:43:04.625104+00:00",
-   "is_virtual": false,
-   "kind": "lecture",
-   "location": "MIT Media Lab (E14)",
-   "raw_facets": {
-    "end_date_text": "",
-    "end_time_text": "5:00pm ET",
-    "eyebrow": "Event",
-    "slug": "aha-seminar-yutong-zhang",
-    "start_date_text": "November 5, 2026",
-    "start_time_text": "4:00pm —"
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": "AHA Seminar",
-   "source": "mit_media_lab",
-   "speaker": null,
-   "start": "2026-11-05T16:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Yutong Zhang | When AI Becomes a Companion: Understanding Their Relationship with Psychological Well-Being",
-   "topics": [],
-   "uid": "mit_media_lab-aha-seminar-yutong-zhang@harvard-mit-events",
-   "units": [
-    "MIT Media Lab"
-   ],
-   "url": "https://www.media.mit.edu/events/aha-seminar-yutong-zhang/"
-  },
-  "last_seen": "2026-11-05T17:43:08+00:00",
   "sequence": 0
  },
  "mit_media_lab-angelo-vermeulen-gastronomy-and-beyond@harvard-mit-events": {
@@ -13673,7 +13209,7 @@
    "cancelled_marker": null,
    "description": "The Multisensory Future of FoodProfessor Charles Spence is an experimental psychologist at the University of Oxford and Head of the Crossmo...",
    "end": "2026-12-09T13:00:00-05:00",
-   "fetched_at": "2026-12-05T18:29:27.199491+00:00",
+   "fetched_at": "2026-12-06T18:20:45.263478+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "MIT Media Lab (E14)",
@@ -13703,7 +13239,7 @@
    ],
    "url": "https://www.media.mit.edu/events/charles-spence-gastronomy-and-beyond/"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 2
  },
  "mit_media_lab-erik-strand-dissertation-defense@harvard-mit-events": {
@@ -13718,7 +13254,7 @@
    "cancelled_marker": null,
    "description": "Design and Simulation of Volume-Mount Devices",
    "end": null,
-   "fetched_at": "2026-12-05T18:29:27.200184+00:00",
+   "fetched_at": "2026-12-06T18:20:45.264364+00:00",
    "is_virtual": false,
    "kind": "defense",
    "location": "MIT Media Lab (E14)",
@@ -13748,7 +13284,7 @@
    ],
    "url": "https://www.media.mit.edu/events/erik-strand-dissertation-defense/"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "mit_media_lab-eyal-perry-dissertation-defense@harvard-mit-events": {
@@ -13853,7 +13389,7 @@
    "cancelled_marker": null,
    "description": "Monitoring Nucleic Acids for Pandemic Early Warning",
    "end": null,
-   "fetched_at": "2026-12-05T18:29:27.200549+00:00",
+   "fetched_at": "2026-12-06T18:20:45.264784+00:00",
    "is_virtual": false,
    "kind": "defense",
    "location": "MIT Media Lab (E14)",
@@ -13883,7 +13419,7 @@
    ],
    "url": "https://www.media.mit.edu/events/lennart-justen-dissertation-defense/"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  },
  "mit_media_lab-media-lab-immersion-tokyo-2026@harvard-mit-events": {
@@ -14033,7 +13569,7 @@
    "cancelled_marker": null,
    "description": "Towards Actionable Mental and Physical Health Insights Using Real World Data and Applied Machine Learning",
    "end": null,
-   "fetched_at": "2026-12-05T18:29:27.199858+00:00",
+   "fetched_at": "2026-12-06T18:20:45.263929+00:00",
    "is_virtual": false,
    "kind": "defense",
    "location": "MIT Media Lab (E14)",
@@ -14063,52 +13599,7 @@
    ],
    "url": "https://www.media.mit.edu/events/noah-jones-dissertation-defense/"
   },
-  "last_seen": "2026-12-05T18:29:29+00:00",
-  "sequence": 0
- },
- "mit_media_lab-ozgun-kilic-afsar-dissertation-defense@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "1a1b57ea34740f8f",
-  "event": {
-   "access": "check",
-   "address": "75 Amherst Street, Cambridge, MA 02139",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_mit",
-   "cancelled_marker": null,
-   "description": "Millimeter-Scale Electrofluidic Actuators for Soft Mechatronic Systems",
-   "end": null,
-   "fetched_at": "2026-11-05T17:43:04.625776+00:00",
-   "is_virtual": false,
-   "kind": "defense",
-   "location": "MIT Media Lab (E14)",
-   "raw_facets": {
-    "end_date_text": "",
-    "end_time_text": "",
-    "eyebrow": "Event",
-    "slug": "ozgun-kilic-afsar-dissertation-defense",
-    "start_date_text": "November 6, 2026",
-    "start_time_text": "11:00am ET"
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "mit_media_lab",
-   "speaker": null,
-   "start": "2026-11-06T11:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Ozgun Kilic Afsar Dissertation Defense",
-   "topics": [],
-   "uid": "mit_media_lab-ozgun-kilic-afsar-dissertation-defense@harvard-mit-events",
-   "units": [
-    "MIT Media Lab"
-   ],
-   "url": "https://www.media.mit.edu/events/ozgun-kilic-afsar-dissertation-defense/"
-  },
-  "last_seen": "2026-11-05T17:43:08+00:00",
+  "last_seen": "2026-12-06T18:20:47+00:00",
   "sequence": 0
  }
 }
