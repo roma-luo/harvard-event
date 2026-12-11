@@ -6,124 +6,11 @@ X-WR-CALNAME:Events - All
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[受限] Holiday Maker Fair
-DTSTART;TZID=America/New_York:20261209T090000
-DTEND;TZID=America/New_York:20261209T170000
-DTSTAMP:20261210T002439Z
-UID:mit_all-54505705069769@harvard-mit-events
-SEQUENCE:0
-DESCRIPTION:准入：受限（可能不对外开放）\n类型：工作坊
- \n\n摘要：The Women's League Maker Fair returns\, with the Endicott Hou
- se Plant Sale! Our fair will run on December 9th and 10th.\n\n地点：Bui
- lding 10\, Room Lobby 10\n活动页：https://calendar.mit.edu/event/copy-
- of-holiday-maker-fair-1436\n报名：https://www.eventbrite.com/e/holiday-
- maker-fair-tickets-2004817905323?aff=oddtdtcreator&keep_tld=true\n\n来源
- ：mit_all｜得分 -3｜抓取于 2026-12-10 00:24
-LOCATION:222 Memorial Drive\, Cambridge\, MA\, 02142
-STATUS:CONFIRMED
-URL:https://calendar.mit.edu/event/copy-of-holiday-maker-fair-1436
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[开放] Multi-Site Exhibition Tour: _Alfonso Ossorio: Line and Li
- neage_ and _Knowledge Is Myth: Chimeric Continuities_
-DTSTART;TZID=America/New_York:20261209T120000
-DTEND;TZID=America/New_York:20261209T130000
-DTSTAMP:20261210T002439Z
-UID:harvard_art_museums-4196@harvard-mit-events
-SEQUENCE:0
-DESCRIPTION:准入：开放（无需报名）\n类型：社交\n\n摘要
- ：Join curators for a tour of two connected exhibitions\, beginning at th
- e Harvard Art Museums and ending at the Carpenter Center for Visual Arts.
- \n\n地点：Harvard Art Museums\n活动页：https://harvardartmuseums.or
- g/event/4196\n\n来源：harvard_art_museums｜得分 2｜抓取于 2026-1
- 2-10 00:24
-LOCATION:32 Quincy Street & 24 Quincy Street\, Cambridge\, MA
-STATUS:CONFIRMED
-URL:https://harvardartmuseums.org/event/4196
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[开放] Write Now Wednesdays
-DTSTART;TZID=America/New_York:20261209T130000
-DTEND;TZID=America/New_York:20261209T150000
-DTSTAMP:20261210T002439Z
-UID:gsd_loeb_library-LibCal-4722-18126391@harvard-mit-events
-SEQUENCE:0
-DESCRIPTION:准入：开放（无需报名）\n类型：工作坊｜系列
- ：Writing Services\n\n摘要：Drop in with your writing projects for par
- t of the time or the whole two hours of focused work in community. Library
-  writing staff will be on hand if you have questions or want feedback. The
-  Digital Research Studio Space is on the lower level of the library. Turn 
- left at the bottom of the stairs and look for our table at the end of the 
- stacks on the left.\n\n地点：Digital Research Studio Space\n活动页
- ：https://libcal.gsd.harvard.edu/event/18126391\n\n来源：gsd_loeb_libr
- ary｜得分 6｜抓取于 2026-12-10 00:24
-LOCATION:48 Quincy Street\, Cambridge\, MA 02138
-STATUS:CONFIRMED
-URL:https://libcal.gsd.harvard.edu/event/18126391
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[需确认] Noah Jones Dissertation Defense
-DTSTART;TZID=America/New_York:20261209T140000
-DTEND;TZID=America/New_York:20261209T150000
-DTSTAMP:20261210T002439Z
-UID:mit_media_lab-noah-jones-dissertation-defense@harvard-mit-events
-SEQUENCE:0
-DESCRIPTION:准入：需确认（请看活动页要求）\n类型：答辩
- \n\n摘要：Towards Actionable Mental and Physical Health Insights Using 
- Real World Data and Applied Machine Learning\n\n地点：MIT Media Lab (E1
- 4)\n活动页：https://www.media.mit.edu/events/noah-jones-dissertation-d
- efense/\n\n来源：mit_media_lab｜得分 9｜抓取于 2026-12-10 00:24
-LOCATION:75 Amherst Street\, Cambridge\, MA 02139
-STATUS:CONFIRMED
-URL:https://www.media.mit.edu/events/noah-jones-dissertation-defense/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[需确认] Greedy is Optimal for the Semi-Streaming Matching Prob
- lem
-DTSTART;TZID=America/New_York:20261209T160000
-DTEND;TZID=America/New_York:20261209T170000
-DTSTAMP:20261210T002439Z
-UID:mit_csail-15148@harvard-mit-events
-SEQUENCE:0
-DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
- \n\n主讲：Sepehr Assadi (University of Waterloo) We prove that no singl
- e-pass semi-streaming algorithm (deterministic or randomize\n\n摘要：Sp
- eaker: Sepehr Assadi (University of Waterloo) We prove that no single-pass
-  semi-streaming algorithm (deterministic or randomized) can achieve a bett
- er-than-half approximation to the maximum matching problem. This implies t
- he optimality of the naive greedy algorithm\, answering a longstanding ope
- n question in graph streaming literature since the introduction of the mod
- el. Our proof consists of tw…\n\n地点：32_G575\n活动页：https://w
- ww.csail.mit.edu/event/greedy-optimal-semi-streaming-matching-problem\n\n
- 来源：mit_csail｜得分 8｜抓取于 2026-12-10 00:24
-LOCATION:32 Vassar Street\, Cambridge\, MA 02139
-STATUS:CONFIRMED
-URL:https://www.csail.mit.edu/event/greedy-optimal-semi-streaming-matching
- -problem
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[开放] The Material Culture of Islamic Calligraphy
-DTSTART;TZID=America/New_York:20261209T180000
-DTEND;TZID=America/New_York:20261209T191500
-DTSTAMP:20261210T002439Z
-UID:harvard_art_museums-4172@harvard-mit-events
-SEQUENCE:0
-DESCRIPTION:准入：开放（无需报名）\n类型：讲座\n\n摘要
- ：Learn about the tools used in Islamic calligraphy\, from reed pens and 
- penknives to cutting boards and scissors.\n\n地点：Harvard Art Museums
- \n活动页：https://harvardartmuseums.org/event/4172\n\n来源：harvard
- _art_museums｜得分 10｜抓取于 2026-12-10 00:24
-LOCATION:32 Quincy Street\, Cambridge\, MA\, Enter at Broadway for evening
-  programs
-STATUS:CONFIRMED
-URL:https://harvardartmuseums.org/event/4172
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[需确认] Anthropic’s Quantum Algorithm for Ring and Module LW
  E
 DTSTART;TZID=America/New_York:20261210T103000
 DTEND;TZID=America/New_York:20261210T120000
-DTSTAMP:20261210T002439Z
+DTSTAMP:20261211T025639Z
 UID:mit_csail-15168@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
@@ -134,7 +21,7 @@ DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
  internal model. https://www.csail.mit.edu/event/anthropics-quantum-algorit
  hm-ring-and-module-lwe\n\n地点：32_G449\n活动页：https://www.csail.
  mit.edu/event/anthropics-quantum-algorithm-ring-and-module-lwe\n\n来源
- ：mit_csail｜得分 0｜抓取于 2026-12-10 00:24
+ ：mit_csail｜得分 0｜抓取于 2026-12-11 02:56
 LOCATION:32 Vassar Street\, Cambridge\, MA 02139
 STATUS:CONFIRMED
 URL:https://www.csail.mit.edu/event/anthropics-quantum-algorithm-ring-and-
@@ -144,7 +31,7 @@ BEGIN:VEVENT
 SUMMARY:[开放] The Gelatin Silver Print
 DTSTART;TZID=America/New_York:20261210T123000
 DTEND;TZID=America/New_York:20261210T130000
-DTSTAMP:20261210T002439Z
+DTSTAMP:20261211T025639Z
 UID:harvard_art_museums-4190@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：开放（无需报名）\n类型：讲座｜系列：
@@ -152,7 +39,7 @@ DESCRIPTION:准入：开放（无需报名）\n类型：讲座｜系列：
  alk about the most popular photographic process of the 20th century: the g
  elatin silver print.\n\n地点：Harvard Art Museums\n活动页：https://
  harvardartmuseums.org/event/4190\n\n来源：harvard_art_museums｜得分 
- 10｜抓取于 2026-12-10 00:24
+ 10｜抓取于 2026-12-11 02:56
 LOCATION:32 Quincy Street\, Cambridge\, MA
 STATUS:CONFIRMED
 URL:https://harvardartmuseums.org/event/4190
@@ -161,7 +48,7 @@ BEGIN:VEVENT
 SUMMARY:[需确认] Quantum Materials Workshop
 DTSTART;TZID=America/New_York:20261211T100000
 DTEND;TZID=America/New_York:20261211T140000
-DTSTAMP:20261210T002439Z
+DTSTAMP:20261211T025639Z
 UID:mit_all-54632638737327@harvard-mit-events
 SEQUENCE:2
 DESCRIPTION:准入：需确认（请看活动页要求）\n类型：工作
@@ -173,7 +60,7 @@ DESCRIPTION:准入：需确认（请看活动页要求）\n类型：工作
  low. Lunch will be included\; please register here…\n\n活动页：https
  ://calendar.mit.edu/event/quantum-materials-workshop\n报名：https://for
  ms.gle/fw88nR9KRbeDzFzJA\n\n来源：mit_all｜得分 -5｜抓取于 2026-
- 12-10 00:24
+ 12-11 02:56
 STATUS:CONFIRMED
 URL:https://calendar.mit.edu/event/quantum-materials-workshop
 END:VEVENT
@@ -181,7 +68,7 @@ BEGIN:VEVENT
 SUMMARY:[已取消] Quantum Materials workshop
 DTSTART;TZID="UTC-05:00":20261211T100000
 DTEND;TZID="UTC-05:00":20261211T140000
-DTSTAMP:20261210T002439Z
+DTSTAMP:20261211T025639Z
 UID:mit_all-54632596718104@harvard-mit-events
 SEQUENCE:1
 DESCRIPTION:准入：需确认（请看活动页要求）\n类型：工作
@@ -204,7 +91,7 @@ SUMMARY:[需确认] Mingchao Liu: The Mechanics of Shape-Morphing: From Na
  ture’s Folds to Engineered Forms
 DTSTART;TZID=America/New_York:20261211T120000
 DTEND;TZID=America/New_York:20261211T130000
-DTSTAMP:20261210T002439Z
+DTSTAMP:20261211T025639Z
 UID:harvard_seas-54594387968070@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
@@ -217,7 +104,7 @@ DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
  etry\, elasticity\, and mechanic…\n\n地点：Maxwell Dworkin\, Room G11
  5\n活动页：https://events.seas.harvard.edu/event/mingchao-liu-the-mech
  anics-of-shape-morphing-from-natures-folds-to-engineered-forms\n\n来源
- ：harvard_seas｜得分 5｜抓取于 2026-12-10 00:24
+ ：harvard_seas｜得分 5｜抓取于 2026-12-11 02:56
 LOCATION:33 Oxford Street\, Cambridge\, MA\, 02138
 STATUS:CONFIRMED
 URL:https://events.seas.harvard.edu/event/mingchao-liu-the-mechanics-of-sh
@@ -227,14 +114,14 @@ BEGIN:VEVENT
 SUMMARY:[需确认] Erik Strand Dissertation Defense
 DTSTART;TZID=America/New_York:20261211T150000
 DTEND;TZID=America/New_York:20261211T160000
-DTSTAMP:20261210T002439Z
+DTSTAMP:20261211T025639Z
 UID:mit_media_lab-erik-strand-dissertation-defense@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：需确认（请看活动页要求）\n类型：答辩
  \n\n摘要：Design and Simulation of Volume-Mount Devices\n\n地点：MIT
   Media Lab (E14)\n活动页：https://www.media.mit.edu/events/erik-strand
  -dissertation-defense/\n\n来源：mit_media_lab｜得分 9｜抓取于 20
- 26-12-10 00:24
+ 26-12-11 02:56
 LOCATION:75 Amherst Street\, Cambridge\, MA 02139
 STATUS:CONFIRMED
 URL:https://www.media.mit.edu/events/erik-strand-dissertation-defense/
@@ -243,15 +130,15 @@ BEGIN:VEVENT
 SUMMARY:[开放] Life Sciences in the Galleries
 DTSTART;TZID=America/New_York:20261212T110000
 DTEND;TZID=America/New_York:20261212T120000
-DTSTAMP:20261210T002439Z
+DTSTAMP:20261211T025639Z
 UID:harvard_art_museums-4207@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：开放（无需报名）\n类型：讲座\n\n摘要
  ：Join Harvard grad students and postdocs in life sciences for 5-minute l
  ightning talks about art that offers a window into their research.\n\n地
  点：Harvard Art Museums\n活动页：https://harvardartmuseums.org/event
- /4207\n\n来源：harvard_art_museums｜得分 10｜抓取于 2026-12-10 0
- 0:24
+ /4207\n\n来源：harvard_art_museums｜得分 10｜抓取于 2026-12-11 0
+ 2:56
 LOCATION:32 Quincy Street\, Cambridge\, MA
 STATUS:CONFIRMED
 URL:https://harvardartmuseums.org/event/4207
@@ -260,14 +147,14 @@ BEGIN:VEVENT
 SUMMARY:[开放] Second Saturdays Story Time
 DTSTART;TZID=America/New_York:20261212T110000
 DTEND;TZID=America/New_York:20261212T113000
-DTSTAMP:20261210T002439Z
+DTSTAMP:20261211T025639Z
 UID:harvard_art_museums-3981@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：开放（无需报名）\n类型：社交\n\n摘要
  ：Join us for Second Saturdays Story Time\, where local librarians read s
  tories in the galleries!\n\n地点：Harvard Art Museums\n活动页：http
  s://harvardartmuseums.org/event/3981\n\n来源：harvard_art_museums｜得
- 分 2｜抓取于 2026-12-10 00:24
+ 分 2｜抓取于 2026-12-11 02:56
 LOCATION:32 Quincy Street\, Cambridge\, MA
 STATUS:CONFIRMED
 URL:https://harvardartmuseums.org/event/3981
@@ -276,14 +163,14 @@ BEGIN:VEVENT
 SUMMARY:[开放] Exhibition Tour: _On Location: Drawing the Outdoors_
 DTSTART;TZID=America/New_York:20261212T120000
 DTEND;TZID=America/New_York:20261212T130000
-DTSTAMP:20261210T002439Z
+DTSTAMP:20261211T025639Z
 UID:harvard_art_museums-4138@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：开放（无需报名）\n类型：社交\n\n摘要
  ：Join us for an in-depth tour of the special exhibition On Location: Dra
  wing the Outdoors \, led by exhibition curator Joachim Homann.\n\n地点
  ：Harvard Art Museums\n活动页：https://harvardartmuseums.org/event/41
- 38\n\n来源：harvard_art_museums｜得分 2｜抓取于 2026-12-10 00:24
+ 38\n\n来源：harvard_art_museums｜得分 2｜抓取于 2026-12-11 02:56
 LOCATION:32 Quincy Street\, Cambridge\, MA
 STATUS:CONFIRMED
 URL:https://harvardartmuseums.org/event/4138
@@ -292,15 +179,15 @@ BEGIN:VEVENT
 SUMMARY:[开放] Life Sciences in the Galleries
 DTSTART;TZID=America/New_York:20261212T140000
 DTEND;TZID=America/New_York:20261212T150000
-DTSTAMP:20261210T002439Z
+DTSTAMP:20261211T025639Z
 UID:harvard_art_museums-4208@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：开放（无需报名）\n类型：讲座\n\n摘要
  ：Join Harvard grad students and postdocs in life sciences for 5-minute l
  ightning talks about art that offers a window into their research.\n\n地
  点：Harvard Art Museums\n活动页：https://harvardartmuseums.org/event
- /4208\n\n来源：harvard_art_museums｜得分 10｜抓取于 2026-12-10 0
- 0:24
+ /4208\n\n来源：harvard_art_museums｜得分 10｜抓取于 2026-12-11 0
+ 2:56
 LOCATION:32 Quincy Street\, Cambridge\, MA
 STATUS:CONFIRMED
 URL:https://harvardartmuseums.org/event/4208
@@ -309,7 +196,7 @@ BEGIN:VEVENT
 SUMMARY:[需确认] Thinking Like a Rogue Agent
 DTSTART;TZID=America/New_York:20261214T122000
 DTEND;TZID=America/New_York:20261214T132000
-DTSTAMP:20261210T002439Z
+DTSTAMP:20261211T025639Z
 UID:harvard_seas-54722239103679@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
@@ -321,7 +208,7 @@ DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
  f how agents are trained. In this talk\, Von Arx…\n\n地点：Berkman Kl
  ein Center\, Room 515\, 5th Floor\, Lewis International Law Center\n活动
  页：https://events.seas.harvard.edu/event/thinking-like-a-rogue-agent\n
- \n来源：harvard_seas｜得分 11｜抓取于 2026-12-10 00:24
+ \n来源：harvard_seas｜得分 11｜抓取于 2026-12-11 02:56
 LOCATION:1557 Massachusetts Avenue\, Cambridge\, MA\, 02138
 STATUS:CONFIRMED
 URL:https://events.seas.harvard.edu/event/thinking-like-a-rogue-agent
@@ -330,7 +217,7 @@ BEGIN:VEVENT
 SUMMARY:[需确认] Interpreting and Improving Diffusion Models
 DTSTART;TZID=America/New_York:20261214T140000
 DTEND;TZID=America/New_York:20261214T150000
-DTSTAMP:20261210T002439Z
+DTSTAMP:20261211T025639Z
 UID:mit_csail-15166@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
@@ -342,7 +229,7 @@ DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
   explain why trained networks generalize instead of memorizing\, why gener
  ation order is…\n\n地点：32_G449\n活动页：https://www.csail.mit.e
  du/event/interpreting-and-improving-diffusion-models\n\n来源：mit_csail
- ｜得分 8｜抓取于 2026-12-10 00:24
+ ｜得分 8｜抓取于 2026-12-11 02:56
 LOCATION:32 Vassar Street\, Cambridge\, MA 02139
 STATUS:CONFIRMED
 URL:https://www.csail.mit.edu/event/interpreting-and-improving-diffusion-m
@@ -352,7 +239,7 @@ BEGIN:VEVENT
 SUMMARY:[开放] Art + Science: Exhibition Preparation
 DTSTART;TZID=America/New_York:20261215T120000
 DTEND;TZID=America/New_York:20261215T130000
-DTSTAMP:20261210T002439Z
+DTSTAMP:20261211T025639Z
 UID:harvard_art_museums-4248@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：开放（无需报名）\n类型：讲座\n\n摘要
@@ -360,16 +247,79 @@ DESCRIPTION:准入：开放（无需报名）\n类型：讲座\n\n摘要
  nstration of construction methods used to prepare objects for exhibition.
  \n\n地点：Harvard Art Museums\n活动页：https://harvardartmuseums.or
  g/event/4248\n\n来源：harvard_art_museums｜得分 10｜抓取于 2026-
- 12-10 00:24
+ 12-11 02:56
 LOCATION:32 Quincy Street\, Cambridge\, MA
 STATUS:CONFIRMED
 URL:https://harvardartmuseums.org/event/4248
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[开放] PubShield@MIT: Enhancing Submission Excellence
+DTSTART;TZID=America/New_York:20261215T120000
+DTEND;TZID=America/New_York:20261215T130000
+DTSTAMP:20261211T025639Z
+UID:mit_all-54745127413093@harvard-mit-events
+SEQUENCE:0
+DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
+ 要：This workshop will introduce the PubShield suite of tools and review
+  their use in your research\, scholarship\, and publishing workflows. PubS
+ hield is a collection of tools intended to complement your writing and sub
+ mission processes for scholarly works\, research articles and proposals\, 
+ increasing your impact and effectiveness by checking for unintended errors
+  or oversights prior to publication sub…\n\n活动页：https://calendar
+ .mit.edu/event/pubshieldmit-enhancing-submission-excellence\n报名：http
+ s://libcal.mit.edu/calendar/events/pubshield_20261215\n\n来源：mit_all
+ ｜得分 1｜抓取于 2026-12-11 02:56
+STATUS:CONFIRMED
+URL:https://calendar.mit.edu/event/pubshieldmit-enhancing-submission-excel
+ lence
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[需确认] VC Breakfast with Underscore
+DTSTART;TZID=America/New_York:20261216T090000
+DTEND;TZID=America/New_York:20261216T120000
+DTSTAMP:20261211T025639Z
+UID:mit_csail-15173@harvard-mit-events
+SEQUENCE:0
+DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
+ \n\n摘要：CSAIL Alliances member\, Underscore VC\, is hosting our next 
+ VC Breakfast! All members of the CSAIL community are invited to pitch thei
+ r technology\, or present on their research.As a largely generalist fund\,
+  this is an excellent opportunity for the community to register and networ
+ k\, as Underscore is looking at a very diverse set of areas\, such as AI-n
+ ative services\, AI for life sciences\, physical A…\n\n地点：32_D463
+ \n活动页：https://www.csail.mit.edu/event/vc-breakfast-underscore\n\n
+ 来源：mit_csail｜得分 0｜抓取于 2026-12-11 02:56
+LOCATION:32 Vassar Street\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+URL:https://www.csail.mit.edu/event/vc-breakfast-underscore
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[需确认] Reasoning under Uncertainty in Language Models
+DTSTART;TZID=America/New_York:20261216T100000
+DTEND;TZID=America/New_York:20261216T120000
+DTSTAMP:20261211T025639Z
+UID:mit_csail-15174@harvard-mit-events
+SEQUENCE:0
+DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
+ \n\n主讲：Isha Puri (MIT CSAIL) Virtual Link: https://mit.\n\n摘要：
+ Speaker: Isha Puri (MIT CSAIL) Virtual Link: https://mit.zoom.us/j/4710687
+ 618?omn=93763076087 (https://mit.zoom.us/j/4710687618?omn=93763076087)Loca
+ tion: 45-792Abstract:When language models reason\, they sample from a dist
+ ribution over possible reasoning trajectories\, but standard training and 
+ inference procedures largely use this distribution to identify a single be
+ st output. In this thesis\, we a…\n\n活动页：https://www.csail.mit.e
+ du/event/reasoning-under-uncertainty-language-models\n\n来源：mit_csail
+ ｜得分 -4｜抓取于 2026-12-11 02:56
+LOCATION:32 Vassar Street\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+URL:https://www.csail.mit.edu/event/reasoning-under-uncertainty-language-m
+ odels
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[开放] Write Now Wednesdays
 DTSTART;TZID=America/New_York:20261216T130000
 DTEND;TZID=America/New_York:20261216T150000
-DTSTAMP:20261210T002439Z
+DTSTAMP:20261211T025639Z
 UID:gsd_loeb_library-LibCal-4722-18126392@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：开放（无需报名）\n类型：工作坊｜系列
@@ -380,7 +330,7 @@ DESCRIPTION:准入：开放（无需报名）\n类型：工作坊｜系列
  left at the bottom of the stairs and look for our table at the end of the 
  stacks on the left.\n\n地点：Digital Research Studio Space\n活动页
  ：https://libcal.gsd.harvard.edu/event/18126392\n\n来源：gsd_loeb_libr
- ary｜得分 6｜抓取于 2026-12-10 00:24
+ ary｜得分 6｜抓取于 2026-12-11 02:56
 LOCATION:48 Quincy Street\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 URL:https://libcal.gsd.harvard.edu/event/18126392
@@ -389,14 +339,14 @@ BEGIN:VEVENT
 SUMMARY:[需确认] Lennart Justen Dissertation Defense
 DTSTART;TZID=America/New_York:20261217T100000
 DTEND;TZID=America/New_York:20261217T110000
-DTSTAMP:20261210T002439Z
+DTSTAMP:20261211T025639Z
 UID:mit_media_lab-lennart-justen-dissertation-defense@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：需确认（请看活动页要求）\n类型：答辩
  \n\n摘要：Monitoring Nucleic Acids for Pandemic Early Warning\n\n地点
  ：MIT Media Lab (E14)\n活动页：https://www.media.mit.edu/events/lenna
  rt-justen-dissertation-defense/\n\n来源：mit_media_lab｜得分 -5｜
- 抓取于 2026-12-10 00:24
+ 抓取于 2026-12-11 02:56
 LOCATION:75 Amherst Street\, Cambridge\, MA 02139
 STATUS:CONFIRMED
 URL:https://www.media.mit.edu/events/lennart-justen-dissertation-defense/
