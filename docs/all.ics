@@ -6,53 +6,10 @@ X-WR-CALNAME:Events - All
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[需确认] Thinking Like a Rogue Agent
-DTSTART;TZID=America/New_York:20261214T122000
-DTEND;TZID=America/New_York:20261214T132000
-DTSTAMP:20261214T012551Z
-UID:harvard_seas-54722239103679@harvard-mit-events
-SEQUENCE:0
-DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
- \n\n摘要：As AI systems are given more autonomy\, more tools\, and more
-  room to act in the world\, a pressing question follows: what happens when
-  an agent stops doing what it was built to do? Much of the public conversa
- tion treats "rogue" behavior as a mystery or a malfunction. Sydney Von Arx
-  argues it is neither. It is\, in large part\, a predictable consequence o
- f how agents are trained. In this talk\, Von Arx…\n\n地点：Berkman Kl
- ein Center\, Room 515\, 5th Floor\, Lewis International Law Center\n活动
- 页：https://events.seas.harvard.edu/event/thinking-like-a-rogue-agent\n
- \n来源：harvard_seas｜得分 11｜抓取于 2026-12-14 01:25
-LOCATION:1557 Massachusetts Avenue\, Cambridge\, MA\, 02138
-STATUS:CONFIRMED
-URL:https://events.seas.harvard.edu/event/thinking-like-a-rogue-agent
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[需确认] Interpreting and Improving Diffusion Models
-DTSTART;TZID=America/New_York:20261214T140000
-DTEND;TZID=America/New_York:20261214T150000
-DTSTAMP:20261214T012551Z
-UID:mit_csail-15166@harvard-mit-events
-SEQUENCE:0
-DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
- \n\n主讲：Artem Lukoianov (MIT CSAIL)\n\n摘要：Speaker: Artem Lukoia
- nov (MIT CSAIL) Abstract:In this talk\, I argue that combining simple math
- ematical models with real deep neural networks builds intuition that leads
-  directly to better generative algorithms. Across four parts of the diffus
- ion pipeline (training\, noise schedules\, 3D sampling\, and guidance)\, I
-  explain why trained networks generalize instead of memorizing\, why gener
- ation order is…\n\n地点：32_G449\n活动页：https://www.csail.mit.e
- du/event/interpreting-and-improving-diffusion-models\n\n来源：mit_csail
- ｜得分 8｜抓取于 2026-12-14 01:25
-LOCATION:32 Vassar Street\, Cambridge\, MA 02139
-STATUS:CONFIRMED
-URL:https://www.csail.mit.edu/event/interpreting-and-improving-diffusion-m
- odels
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[开放] Art + Science: Exhibition Preparation
 DTSTART;TZID=America/New_York:20261215T120000
 DTEND;TZID=America/New_York:20261215T130000
-DTSTAMP:20261214T012551Z
+DTSTAMP:20261215T070855Z
 UID:harvard_art_museums-4248@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：开放（无需报名）\n类型：讲座\n\n摘要
@@ -60,7 +17,7 @@ DESCRIPTION:准入：开放（无需报名）\n类型：讲座\n\n摘要
  nstration of construction methods used to prepare objects for exhibition.
  \n\n地点：Harvard Art Museums\n活动页：https://harvardartmuseums.or
  g/event/4248\n\n来源：harvard_art_museums｜得分 10｜抓取于 2026-
- 12-14 01:25
+ 12-15 07:08
 LOCATION:32 Quincy Street\, Cambridge\, MA
 STATUS:CONFIRMED
 URL:https://harvardartmuseums.org/event/4248
@@ -69,7 +26,7 @@ BEGIN:VEVENT
 SUMMARY:[开放] PubShield@MIT: Enhancing Submission Excellence
 DTSTART;TZID=America/New_York:20261215T120000
 DTEND;TZID=America/New_York:20261215T130000
-DTSTAMP:20261214T012551Z
+DTSTAMP:20261215T070855Z
 UID:mit_all-54745127413093@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
@@ -81,7 +38,7 @@ DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
   or oversights prior to publication sub…\n\n活动页：https://calendar
  .mit.edu/event/pubshieldmit-enhancing-submission-excellence\n报名：http
  s://libcal.mit.edu/calendar/events/pubshield_20261215\n\n来源：mit_all
- ｜得分 1｜抓取于 2026-12-14 01:25
+ ｜得分 1｜抓取于 2026-12-15 07:08
 STATUS:CONFIRMED
 URL:https://calendar.mit.edu/event/pubshieldmit-enhancing-submission-excel
  lence
@@ -90,7 +47,7 @@ BEGIN:VEVENT
 SUMMARY:[需确认] VC Breakfast with Underscore
 DTSTART;TZID=America/New_York:20261216T090000
 DTEND;TZID=America/New_York:20261216T120000
-DTSTAMP:20261214T012551Z
+DTSTAMP:20261215T070855Z
 UID:mit_csail-15173@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
@@ -101,7 +58,7 @@ DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
  k\, as Underscore is looking at a very diverse set of areas\, such as AI-n
  ative services\, AI for life sciences\, physical A…\n\n地点：32_D463
  \n活动页：https://www.csail.mit.edu/event/vc-breakfast-underscore\n\n
- 来源：mit_csail｜得分 0｜抓取于 2026-12-14 01:25
+ 来源：mit_csail｜得分 0｜抓取于 2026-12-15 07:08
 LOCATION:32 Vassar Street\, Cambridge\, MA 02139
 STATUS:CONFIRMED
 URL:https://www.csail.mit.edu/event/vc-breakfast-underscore
@@ -110,7 +67,7 @@ BEGIN:VEVENT
 SUMMARY:[需确认] Reasoning under Uncertainty in Language Models
 DTSTART;TZID=America/New_York:20261216T100000
 DTEND;TZID=America/New_York:20261216T120000
-DTSTAMP:20261214T012551Z
+DTSTAMP:20261215T070855Z
 UID:mit_csail-15174@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
@@ -122,7 +79,7 @@ DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
  inference procedures largely use this distribution to identify a single be
  st output. In this thesis\, we a…\n\n活动页：https://www.csail.mit.e
  du/event/reasoning-under-uncertainty-language-models\n\n来源：mit_csail
- ｜得分 -4｜抓取于 2026-12-14 01:25
+ ｜得分 -4｜抓取于 2026-12-15 07:08
 LOCATION:32 Vassar Street\, Cambridge\, MA 02139
 STATUS:CONFIRMED
 URL:https://www.csail.mit.edu/event/reasoning-under-uncertainty-language-m
@@ -132,7 +89,7 @@ BEGIN:VEVENT
 SUMMARY:[开放] Write Now Wednesdays
 DTSTART;TZID=America/New_York:20261216T130000
 DTEND;TZID=America/New_York:20261216T150000
-DTSTAMP:20261214T012551Z
+DTSTAMP:20261215T070855Z
 UID:gsd_loeb_library-LibCal-4722-18126392@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：开放（无需报名）\n类型：工作坊｜系列
@@ -143,7 +100,7 @@ DESCRIPTION:准入：开放（无需报名）\n类型：工作坊｜系列
  left at the bottom of the stairs and look for our table at the end of the 
  stacks on the left.\n\n地点：Digital Research Studio Space\n活动页
  ：https://libcal.gsd.harvard.edu/event/18126392\n\n来源：gsd_loeb_libr
- ary｜得分 6｜抓取于 2026-12-14 01:25
+ ary｜得分 6｜抓取于 2026-12-15 07:08
 LOCATION:48 Quincy Street\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 URL:https://libcal.gsd.harvard.edu/event/18126392
@@ -152,16 +109,39 @@ BEGIN:VEVENT
 SUMMARY:[需确认] Lennart Justen Dissertation Defense
 DTSTART;TZID=America/New_York:20261217T100000
 DTEND;TZID=America/New_York:20261217T110000
-DTSTAMP:20261214T012551Z
+DTSTAMP:20261215T070855Z
 UID:mit_media_lab-lennart-justen-dissertation-defense@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：需确认（请看活动页要求）\n类型：答辩
  \n\n摘要：Monitoring Nucleic Acids for Pandemic Early Warning\n\n地点
  ：MIT Media Lab (E14)\n活动页：https://www.media.mit.edu/events/lenna
  rt-justen-dissertation-defense/\n\n来源：mit_media_lab｜得分 -5｜
- 抓取于 2026-12-14 01:25
+ 抓取于 2026-12-15 07:08
 LOCATION:75 Amherst Street\, Cambridge\, MA 02139
 STATUS:CONFIRMED
 URL:https://www.media.mit.edu/events/lennart-justen-dissertation-defense/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[开放] Pattern to Prom: Make your own formal pants
+DTSTART;TZID=America/New_York:20270104T100000
+DTEND;TZID=America/New_York:20270104T120000
+DTSTAMP:20261215T070855Z
+UID:mit_all-54568787913890@harvard-mit-events
+SEQUENCE:0
+DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
+ 要：Ever wanted a pair of tailored formal pants\, or wondered how the fi
+ t differs to off-the-rack? This 4-week IAP activity is for you. We'll expl
+ ore how 2D patterns affect garment silhouette\, draft patterns\, and sew f
+ ormal pants. Whether you prefer a crisp\, structured tuxedo look or fluid
+ \, high-movement dance pants\, we've got you covered. NOTE: To fit within 
+ 4 weeks\, we will not be covering pockets o…\n\n地点：Building 41\, R
+ oom W41-1402 for the first 2 sessions\; Metropolis makerspace for the rema
+ ining sessions.\n活动页：https://calendar.mit.edu/event/pattern-to-pro
+ m-make-your-own-formal-pants\n报名：https://mad.mit.edu/events/2027-mad
+ -iap\n\n来源：mit_all｜得分 0｜抓取于 2026-12-15 07:08
+LOCATION:77 Vassar Street\, Cambridge\, MA\, 02139
+STATUS:CONFIRMED
+URL:https://calendar.mit.edu/event/pattern-to-prom-make-your-own-formal-pa
+ nts
 END:VEVENT
 END:VCALENDAR
