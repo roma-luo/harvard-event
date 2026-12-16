@@ -396,7 +396,7 @@
    "cancelled_marker": null,
    "description": "Drop in with your writing projects for part of the time or the whole two hours of focused work in community. Library writing staff will be on hand if you have questions or want feedback. The Digital Research Studio Space is on the lower level of the library. Turn left at the bottom of the stairs and look for our table at the end of the stacks on the left.",
    "end": "2026-12-16T15:00:00-05:00",
-   "fetched_at": "2026-12-16T04:34:43.058690+00:00",
+   "fetched_at": "2026-12-16T19:42:10.415754+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Digital Research Studio Space",
@@ -429,7 +429,7 @@
    ],
    "url": "https://libcal.gsd.harvard.edu/event/18126392"
   },
-  "last_seen": "2026-12-16T04:34:46+00:00",
+  "last_seen": "2026-12-16T19:42:12+00:00",
   "sequence": 0
  },
  "harvard_art_museums-3981@harvard-mit-events": {
@@ -678,7 +678,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Art Museums will be closed on Christmas Eve.",
    "end": "2026-12-24T17:00:00-05:00",
-   "fetched_at": "2026-12-16T04:34:42.070365+00:00",
+   "fetched_at": "2026-12-16T19:42:09.721258+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -710,7 +710,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4124"
   },
-  "last_seen": "2026-12-16T04:34:46+00:00",
+  "last_seen": "2026-12-16T19:42:12+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4125@harvard-mit-events": {
@@ -725,7 +725,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Art Museums will be closed on Christmas Day.",
    "end": "2026-12-25T17:00:00-05:00",
-   "fetched_at": "2026-12-16T04:34:42.070459+00:00",
+   "fetched_at": "2026-12-16T19:42:09.721368+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -757,7 +757,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4125"
   },
-  "last_seen": "2026-12-16T04:34:46+00:00",
+  "last_seen": "2026-12-16T19:42:12+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4126@harvard-mit-events": {
@@ -772,7 +772,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Art Museums will be closed on New Year’s Day.",
    "end": "2027-01-01T17:00:00-05:00",
-   "fetched_at": "2026-12-16T04:34:42.070555+00:00",
+   "fetched_at": "2026-12-16T19:42:09.721477+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -804,7 +804,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4126"
   },
-  "last_seen": "2026-12-16T04:34:46+00:00",
+  "last_seen": "2026-12-16T19:42:12+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4135@harvard-mit-events": {
@@ -2786,7 +2786,7 @@
    "cancelled_marker": null,
    "description": "Join curatorial intern Sarah Gonzalez to learn about the relationship between actors and theatrical masks in ancient Mediterranean art.",
    "end": "2026-12-17T13:00:00-05:00",
-   "fetched_at": "2026-12-16T04:34:42.070261+00:00",
+   "fetched_at": "2026-12-16T19:42:09.721112+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "Harvard Art Museums",
@@ -2835,7 +2835,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4274"
   },
-  "last_seen": "2026-12-16T04:34:46+00:00",
+  "last_seen": "2026-12-16T19:42:12+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4275@harvard-mit-events": {
@@ -2985,7 +2985,7 @@
    "cancelled_marker": null,
    "description": "J-Term is a period on campus between the fall and spring semesters that allows students to engage in unique academic and extracurricular activities. This concept provides an opportunity for learning experiences that differ from regular course offerings. In the same spirit, the GSD Alumni Council invites you to participate in J-Term Regional Gatherings, extending this [...]",
    "end": "2027-01-07T18:00:00-05:00",
-   "fetched_at": "2026-12-16T04:34:40.066534+00:00",
+   "fetched_at": "2026-12-16T19:42:07.720845+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": null,
@@ -3035,7 +3035,7 @@
    ],
    "url": "https://www.gsd.harvard.edu/event/gsd-j-term-regional-gatherings-2027/"
   },
-  "last_seen": "2026-12-16T04:34:46+00:00",
+  "last_seen": "2026-12-16T19:42:12+00:00",
   "sequence": 1
  },
  "harvard_hbs-41775723018740@harvard-mit-events": {
@@ -3181,7 +3181,7 @@
    "cancelled_marker": null,
    "description": "Join the MBA Admissions team for an engaging campus tour and comprehensive MBA Program information session. We are excited about the opportunity to meet you and assist you in exploring our campus. We hope to see you there!",
    "end": "2026-12-18T17:00:00-05:00",
-   "fetched_at": "2026-12-16T04:34:46.497151+00:00",
+   "fetched_at": "2026-12-16T19:42:12.727511+00:00",
    "is_virtual": false,
    "kind": "admin",
    "location": "Harvard Business School, Room Hawes Hall, 1st Floor",
@@ -3237,7 +3237,7 @@
    "units": [],
    "url": "https://events.hbs.edu/event/mba-program-open-house-9008"
   },
-  "last_seen": "2026-12-16T04:34:46+00:00",
+  "last_seen": "2026-12-16T19:42:12+00:00",
   "sequence": 7
  },
  "harvard_seas-53186351368639@harvard-mit-events": {
@@ -4137,52 +4137,6 @@
    "url": "https://events.seas.harvard.edu/event/entrepreneurship-conference-2026"
   },
   "last_seen": "2026-11-22T17:27:30+00:00",
-  "sequence": 0
- },
- "harvard_seas-54187288681863@harvard-mit-events": {
-  "calendar": null,
-  "content_hash": "1899f6379e7d3cac",
-  "event": {
-   "access": "check",
-   "address": null,
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "online",
-   "cancelled_marker": null,
-   "description": "SEAS Graduate Admissions office staff will present information about the PhD program and application process, as well as take questions via Zoom. This session will be recorded and posted to the SEAS website.",
-   "end": "2026-11-16T10:30:00-05:00",
-   "fetched_at": "2026-11-16T19:54:40.300067+00:00",
-   "is_virtual": true,
-   "kind": "other",
-   "location": null,
-   "raw_facets": {
-    "all_facet_values": [],
-    "departments": [],
-    "experience": "virtual",
-    "filters": {},
-    "free": false,
-    "has_register": false,
-    "keywords": [],
-    "private": false,
-    "recurring": false
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "harvard_seas",
-   "speaker": null,
-   "start": "2026-11-16T09:30:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Harvard SEAS PhD Virtual Information Session",
-   "topics": [],
-   "uid": "harvard_seas-54187288681863@harvard-mit-events",
-   "units": [],
-   "url": "https://events.seas.harvard.edu/event/harvard-seas-phd-virtual-information-session"
-  },
-  "last_seen": "2026-11-16T19:54:41+00:00",
   "sequence": 0
  },
  "harvard_seas-54293807331199@harvard-mit-events": {
@@ -5878,126 +5832,6 @@
   "last_seen": "2026-11-30T22:58:35+00:00",
   "sequence": 0
  },
- "mit_all-53878252898357@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "785df336bef30f77",
-  "event": {
-   "access": "check",
-   "address": "84 Massachusetts Avenue, Cambridge, MA, 02139",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_mit",
-   "cancelled_marker": null,
-   "description": "Last year, a group of staff colleagues worked with Dr. Mary Gentile’s Giving Voice to Values ® curriculum -- chosen as the text for 2026's DSL Reads. This year, we will continue to support each other in implementing GVV formally or informally in our DLCIs, but we will also leave space for peer supervision in general, whether it touches on GVV frameworks or not. Do you feel the freedom to offer – or, if you are in leadership, to receive – genuine values-based feedback about how well your DLCI is living up to its stated mission? Are you experiencing tensions in your attempts to live out your values in your work, or are you interested in supporting colleagues who are? Whether you're new to this group or attended last year, you are welcome. Facilitated by Nicholas Collura, ORSEL chaplain (ncollura@mit.edu). This group will also meet on Monday, November 16, 2026 - 12:00—1:15pm.",
-   "end": "2026-11-16T13:15:00-05:00",
-   "fetched_at": "2026-11-16T19:54:38.804858+00:00",
-   "is_virtual": false,
-   "kind": "workshop",
-   "location": "Building W20: Stratton Student Center, Room 401",
-   "raw_facets": {
-    "all_facet_values": [
-     "Staff",
-     "Religious/Spiritual",
-     "Career Development",
-     "Diversity/Inclusion",
-     "Entrepreneurship",
-     "General",
-     "Climate & Sustainability",
-     "Conferences/Seminars/Lectures",
-     "Meetings/Gatherings",
-     "Workshops/Fairs",
-     "Career Development"
-    ],
-    "departments": [
-     "Office of Religious, Spiritual, and Ethical Life"
-    ],
-    "experience": "inperson",
-    "filters": {
-     "event_audience": [
-      {
-       "id": 98752,
-       "name": "Staff"
-      }
-     ],
-     "event_events_by_interest": [
-      {
-       "id": 102750,
-       "name": "Religious/Spiritual"
-      },
-      {
-       "id": 102753,
-       "name": "Career Development"
-      },
-      {
-       "id": 102754,
-       "name": "Diversity/Inclusion"
-      },
-      {
-       "id": 109265,
-       "name": "Entrepreneurship"
-      },
-      {
-       "id": 109266,
-       "name": "General"
-      },
-      {
-       "id": 38872173453349,
-       "name": "Climate & Sustainability"
-      }
-     ],
-     "event_types": [
-      {
-       "id": 102764,
-       "name": "Conferences/Seminars/Lectures"
-      },
-      {
-       "id": 103221,
-       "name": "Meetings/Gatherings"
-      },
-      {
-       "id": 103222,
-       "name": "Workshops/Fairs"
-      },
-      {
-       "id": 106275,
-       "name": "Career Development"
-      }
-     ]
-    },
-    "free": false,
-    "has_register": false,
-    "keywords": [],
-    "private": false,
-    "recurring": false
-   },
-   "registration_deadline": null,
-   "registration_url": "https://forms.gle/6rzkQRQbSHihANyP7",
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "mit_all",
-   "speaker": null,
-   "start": "2026-11-16T12:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Giving Voice to Values in your DLCI: A Staff Peer Supervision Group",
-   "topics": [
-    "Career Development",
-    "Climate & Sustainability",
-    "Diversity/Inclusion",
-    "Entrepreneurship",
-    "General",
-    "Religious/Spiritual"
-   ],
-   "uid": "mit_all-53878252898357@harvard-mit-events",
-   "units": [
-    "Office of Religious, Spiritual, and Ethical Life"
-   ],
-   "url": "https://calendar.mit.edu/event/giving-voice-to-values-in-your-dlci-a-staff-peer-supervision-group"
-  },
-  "last_seen": "2026-11-16T19:54:41+00:00",
-  "sequence": 0
- },
  "mit_all-54089472135358@harvard-mit-events": {
   "calendar": null,
   "content_hash": "95e80f9a0d02e65c",
@@ -7417,7 +7251,7 @@
    "cancelled_marker": null,
    "description": "Ever wanted a pair of tailored formal pants, or wondered how the fit differs to off-the-rack? This 4-week IAP activity is for you. We'll explore how 2D patterns affect garment silhouette, draft patterns, and sew formal pants. Whether you prefer a crisp, structured tuxedo look or fluid, high-movement dance pants, we've got you covered. NOTE: To fit within 4 weeks, we will not be covering pockets or belt loops. Most fabric provided will be black. Schedule Week 1 Evaluate textile properties and analyze how 2D pattern geometry translates into a 3D structure and drapeMeasure 10 anatomical metrics and formulate a personalized pattern from scratchWeek 2 Customize design, select fabric, and add mark stitch and basting linesCut fabric panels, plan order of operations, learn and practice sewingWeek 3 Serge, sew, and stitch fabric panels to craft the final garmentInstall zipper, waistband, and any custom design choicesWeek 4 Diagnose fit and drape anomalies in a live fittingMake alterations, stitch hooks, closures, and complete formal pants\"",
    "end": "2027-01-04T12:00:00-05:00",
-   "fetched_at": "2026-12-16T04:34:45.222479+00:00",
+   "fetched_at": "2026-12-16T19:42:11.765642+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building 41, Room W41-1402 for the first 2 sessions; Metropolis makerspace for the remaining sessions.",
@@ -7520,7 +7354,7 @@
    ],
    "url": "https://calendar.mit.edu/event/pattern-to-prom-make-your-own-formal-pants"
   },
-  "last_seen": "2026-12-16T04:34:46+00:00",
+  "last_seen": "2026-12-16T19:42:12+00:00",
   "sequence": 0
  },
  "mit_all-54604838248279@harvard-mit-events": {
@@ -7911,7 +7745,7 @@
    "cancelled_marker": null,
    "description": "Quantum Simulation Workshop Thursday, December 17, 9:30 am to 4:00 pm QMIT invites faculty to a one-day workshop on quantum simulation, organized by Vladan Vuletic, Martin Zwierlein and Richard Fletcher, which will bring together researchers from AMO, condensed matter, chemistry, and related fields. The program includes invited overview talks, short proposal presentations, and an open discussion of priorities for an upcoming QMIT seed-funding call for collaborative research. Our goals are to identify promising research directions, build new collaborations, and connect simulation tools to real applications, including problems beyond traditional physics. The output of the workshop will be a request for proposals in this area and we encourage faculty to come with early ideas, share one new idea during the lunch session, or volunteer for a short talk. Coffee, a light breakfast and lunch will be provided. Faculty are invited to be considered for a short talk and may also include a post doc or senior graduate student from their group. Please RSVP here https://forms.gle/UibYjNrqoqanF1Yi7",
    "end": "2026-12-17T16:00:00-05:00",
-   "fetched_at": "2026-12-16T04:34:45.222331+00:00",
+   "fetched_at": "2026-12-16T19:42:11.765470+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": null,
@@ -7969,7 +7803,7 @@
    "units": [],
    "url": "https://calendar.mit.edu/event/quantum-simulation-workshop"
   },
-  "last_seen": "2026-12-16T04:34:46+00:00",
+  "last_seen": "2026-12-16T19:42:12+00:00",
   "sequence": 0
  },
  "mit_all-54708605460663@harvard-mit-events": {
@@ -8442,50 +8276,6 @@
    "url": "https://www.csail.mit.edu/event/csail-forum-daniel-jackson-key-agentic-software-development"
   },
   "last_seen": "2026-11-17T18:49:23+00:00",
-  "sequence": 0
- },
- "mit_csail-15064@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "f249b9f030a2494e",
-  "event": {
-   "access": "check",
-   "address": "32 Vassar Street, Cambridge, MA 02139",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_mit",
-   "cancelled_marker": null,
-   "description": "RSVP: https://careers.sig.com/event-38655/talentcommunity/form?lang=en-US (https://careers.sig.com/event-38655/talentcommunity/form?lang=en-US) When/Where: Monday, November 16th at 12pm in Star (32-D463) in CSAIL/STATAJoin Susquehanna at CSAIL on 11/16 at 12pm in Star (32-D463) to explore how deep learning has become central to modern quantitative trading. Our machine learning researcher Tony Yang will share some of the research problems our team works on, from modeling large-scale market data https://www.csail.mit.edu/event/susquehanna-tech-talk-csail-deep-learning-quantitative-trading",
-   "end": "2026-11-16T13:00:00-05:00",
-   "fetched_at": "2026-11-16T19:54:36.540839+00:00",
-   "is_virtual": false,
-   "kind": "lecture",
-   "location": "32_D463",
-   "raw_facets": {
-    "categories": [],
-    "ics_uid": "15064@csail.mit.edu",
-    "ics_url": "https://careers.sig.com/event-38655/talentcommunity/form?lang=en-US",
-    "organizer": "",
-    "status": ""
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": "Susquehanna Tech Talk at CSAIL",
-   "source": "mit_csail",
-   "speaker": null,
-   "start": "2026-11-16T12:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Deep Learning in Quantitative Trading",
-   "topics": [],
-   "uid": "mit_csail-15064@harvard-mit-events",
-   "units": [
-    "MIT CSAIL"
-   ],
-   "url": "https://www.csail.mit.edu/event/susquehanna-tech-talk-csail-deep-learning-quantitative-trading"
-  },
-  "last_seen": "2026-11-16T19:54:41+00:00",
   "sequence": 0
  },
  "mit_csail-15065@harvard-mit-events": {
@@ -10260,7 +10050,7 @@
    "cancelled_marker": null,
    "description": "CSAIL Alliances member, Underscore VC, is hosting our next VC Breakfast! All members of the CSAIL community are invited to pitch their technology, or present on their research.As a largely generalist fund, this is an excellent opportunity for the community to register and network, as Underscore is looking at a very diverse set of areas, such as AI-native services, AI for life sciences, physical AI, agentic security, healthcare, social commerce, insurance and financial services.Underscore VC is a https://www.csail.mit.edu/event/vc-breakfast-underscore",
    "end": "2026-12-16T12:00:00-05:00",
-   "fetched_at": "2026-12-16T04:34:43.442907+00:00",
+   "fetched_at": "2026-12-16T19:42:10.881485+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "32_D463",
@@ -10289,7 +10079,7 @@
    ],
    "url": "https://www.csail.mit.edu/event/vc-breakfast-underscore"
   },
-  "last_seen": "2026-12-16T04:34:46+00:00",
+  "last_seen": "2026-12-16T19:42:12+00:00",
   "sequence": 0
  },
  "mit_csail-15174@harvard-mit-events": {
@@ -10304,7 +10094,7 @@
    "cancelled_marker": null,
    "description": "Speaker: Isha Puri (MIT CSAIL) Virtual Link: https://mit.zoom.us/j/4710687618?omn=93763076087 (https://mit.zoom.us/j/4710687618?omn=93763076087)Location: 45-792Abstract:When language models reason, they sample from a distribution over possible reasoning trajectories, but standard training and inference procedures largely use this distribution to identify a single best output. In this thesis, we argue that reliable reasoning requires representing and preserving uncertainty, an idea we develop across three works that address pr https://www.csail.mit.edu/event/reasoning-under-uncertainty-language-models",
    "end": "2026-12-16T12:00:00-05:00",
-   "fetched_at": "2026-12-16T04:34:43.442984+00:00",
+   "fetched_at": "2026-12-16T19:42:10.881605+00:00",
    "is_virtual": true,
    "kind": "lecture",
    "location": null,
@@ -10333,7 +10123,7 @@
    ],
    "url": "https://www.csail.mit.edu/event/reasoning-under-uncertainty-language-models"
   },
-  "last_seen": "2026-12-16T04:34:46+00:00",
+  "last_seen": "2026-12-16T19:42:12+00:00",
   "sequence": 0
  },
  "mit_media_lab-aha-seminar-grace-liu@harvard-mit-events": {
@@ -10348,7 +10138,7 @@
    "cancelled_marker": null,
    "description": "Join us for the next session of the seminar series hosted by MIT Media Lab's Advancing Humans with AI (AHA) research program! This ses...",
    "end": "2026-12-17T17:00:00-05:00",
-   "fetched_at": "2026-12-16T04:34:43.611044+00:00",
+   "fetched_at": "2026-12-16T19:42:11.130821+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "MIT Media Lab (E14)",
@@ -10378,7 +10168,7 @@
    ],
    "url": "https://www.media.mit.edu/events/aha-seminar-grace-liu/"
   },
-  "last_seen": "2026-12-16T04:34:46+00:00",
+  "last_seen": "2026-12-16T19:42:12+00:00",
   "sequence": 0
  },
  "mit_media_lab-aha-seminar-lena-slachmuijlder@harvard-mit-events": {
@@ -10753,7 +10543,7 @@
    "cancelled_marker": null,
    "description": "Monitoring Nucleic Acids for Pandemic Early Warning",
    "end": null,
-   "fetched_at": "2026-12-16T04:34:43.611523+00:00",
+   "fetched_at": "2026-12-16T19:42:11.131332+00:00",
    "is_virtual": false,
    "kind": "defense",
    "location": "MIT Media Lab (E14)",
@@ -10783,7 +10573,7 @@
    ],
    "url": "https://www.media.mit.edu/events/lennart-justen-dissertation-defense/"
   },
-  "last_seen": "2026-12-16T04:34:46+00:00",
+  "last_seen": "2026-12-16T19:42:12+00:00",
   "sequence": 0
  },
  "mit_media_lab-media-lab-immersion-tokyo-2026@harvard-mit-events": {

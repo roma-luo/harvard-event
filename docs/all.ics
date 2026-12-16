@@ -6,48 +6,10 @@ X-WR-CALNAME:Events - All
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[开放] Art + Science: Exhibition Preparation
-DTSTART;TZID=America/New_York:20261215T120000
-DTEND;TZID=America/New_York:20261215T130000
-DTSTAMP:20261216T043446Z
-UID:harvard_art_museums-4248@harvard-mit-events
-SEQUENCE:0
-DESCRIPTION:准入：开放（无需报名）\n类型：讲座\n\n摘要
- ：In this session\, conservation technician Yi Bin Liang will give a demo
- nstration of construction methods used to prepare objects for exhibition.
- \n\n地点：Harvard Art Museums\n活动页：https://harvardartmuseums.or
- g/event/4248\n\n来源：harvard_art_museums｜得分 10｜抓取于 2026-
- 12-16 04:34
-LOCATION:32 Quincy Street\, Cambridge\, MA
-STATUS:CONFIRMED
-URL:https://harvardartmuseums.org/event/4248
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[开放] PubShield@MIT: Enhancing Submission Excellence
-DTSTART;TZID=America/New_York:20261215T120000
-DTEND;TZID=America/New_York:20261215T130000
-DTSTAMP:20261216T043446Z
-UID:mit_all-54745127413093@harvard-mit-events
-SEQUENCE:0
-DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
- 要：This workshop will introduce the PubShield suite of tools and review
-  their use in your research\, scholarship\, and publishing workflows. PubS
- hield is a collection of tools intended to complement your writing and sub
- mission processes for scholarly works\, research articles and proposals\, 
- increasing your impact and effectiveness by checking for unintended errors
-  or oversights prior to publication sub…\n\n活动页：https://calendar
- .mit.edu/event/pubshieldmit-enhancing-submission-excellence\n报名：http
- s://libcal.mit.edu/calendar/events/pubshield_20261215\n\n来源：mit_all
- ｜得分 1｜抓取于 2026-12-16 04:34
-STATUS:CONFIRMED
-URL:https://calendar.mit.edu/event/pubshieldmit-enhancing-submission-excel
- lence
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[需确认] VC Breakfast with Underscore
 DTSTART;TZID=America/New_York:20261216T090000
 DTEND;TZID=America/New_York:20261216T120000
-DTSTAMP:20261216T043446Z
+DTSTAMP:20261216T194212Z
 UID:mit_csail-15173@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
@@ -58,7 +20,7 @@ DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
  k\, as Underscore is looking at a very diverse set of areas\, such as AI-n
  ative services\, AI for life sciences\, physical A…\n\n地点：32_D463
  \n活动页：https://www.csail.mit.edu/event/vc-breakfast-underscore\n\n
- 来源：mit_csail｜得分 0｜抓取于 2026-12-16 04:34
+ 来源：mit_csail｜得分 0｜抓取于 2026-12-16 19:42
 LOCATION:32 Vassar Street\, Cambridge\, MA 02139
 STATUS:CONFIRMED
 URL:https://www.csail.mit.edu/event/vc-breakfast-underscore
@@ -67,7 +29,7 @@ BEGIN:VEVENT
 SUMMARY:[需确认] Reasoning under Uncertainty in Language Models
 DTSTART;TZID=America/New_York:20261216T100000
 DTEND;TZID=America/New_York:20261216T120000
-DTSTAMP:20261216T043446Z
+DTSTAMP:20261216T194212Z
 UID:mit_csail-15174@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
@@ -79,7 +41,7 @@ DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
  inference procedures largely use this distribution to identify a single be
  st output. In this thesis\, we a…\n\n活动页：https://www.csail.mit.e
  du/event/reasoning-under-uncertainty-language-models\n\n来源：mit_csail
- ｜得分 -4｜抓取于 2026-12-16 04:34
+ ｜得分 -4｜抓取于 2026-12-16 19:42
 LOCATION:32 Vassar Street\, Cambridge\, MA 02139
 STATUS:CONFIRMED
 URL:https://www.csail.mit.edu/event/reasoning-under-uncertainty-language-m
@@ -89,7 +51,7 @@ BEGIN:VEVENT
 SUMMARY:[开放] Write Now Wednesdays
 DTSTART;TZID=America/New_York:20261216T130000
 DTEND;TZID=America/New_York:20261216T150000
-DTSTAMP:20261216T043446Z
+DTSTAMP:20261216T194212Z
 UID:gsd_loeb_library-LibCal-4722-18126392@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：开放（无需报名）\n类型：工作坊｜系列
@@ -100,7 +62,7 @@ DESCRIPTION:准入：开放（无需报名）\n类型：工作坊｜系列
  left at the bottom of the stairs and look for our table at the end of the 
  stacks on the left.\n\n地点：Digital Research Studio Space\n活动页
  ：https://libcal.gsd.harvard.edu/event/18126392\n\n来源：gsd_loeb_libr
- ary｜得分 6｜抓取于 2026-12-16 04:34
+ ary｜得分 6｜抓取于 2026-12-16 19:42
 LOCATION:48 Quincy Street\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 URL:https://libcal.gsd.harvard.edu/event/18126392
@@ -109,14 +71,14 @@ BEGIN:VEVENT
 SUMMARY:[需确认] Lennart Justen Dissertation Defense
 DTSTART;TZID=America/New_York:20261217T100000
 DTEND;TZID=America/New_York:20261217T110000
-DTSTAMP:20261216T043446Z
+DTSTAMP:20261216T194212Z
 UID:mit_media_lab-lennart-justen-dissertation-defense@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：需确认（请看活动页要求）\n类型：答辩
  \n\n摘要：Monitoring Nucleic Acids for Pandemic Early Warning\n\n地点
  ：MIT Media Lab (E14)\n活动页：https://www.media.mit.edu/events/lenna
  rt-justen-dissertation-defense/\n\n来源：mit_media_lab｜得分 -5｜
- 抓取于 2026-12-16 04:34
+ 抓取于 2026-12-16 19:42
 LOCATION:75 Amherst Street\, Cambridge\, MA 02139
 STATUS:CONFIRMED
 URL:https://www.media.mit.edu/events/lennart-justen-dissertation-defense/
@@ -125,7 +87,7 @@ BEGIN:VEVENT
 SUMMARY:[开放] Pattern to Prom: Make your own formal pants
 DTSTART;TZID=America/New_York:20270104T100000
 DTEND;TZID=America/New_York:20270104T120000
-DTSTAMP:20261216T043446Z
+DTSTAMP:20261216T194212Z
 UID:mit_all-54568787913890@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
@@ -138,7 +100,7 @@ DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
  oom W41-1402 for the first 2 sessions\; Metropolis makerspace for the rema
  ining sessions.\n活动页：https://calendar.mit.edu/event/pattern-to-pro
  m-make-your-own-formal-pants\n报名：https://mad.mit.edu/events/2027-mad
- -iap\n\n来源：mit_all｜得分 0｜抓取于 2026-12-16 04:34
+ -iap\n\n来源：mit_all｜得分 0｜抓取于 2026-12-16 19:42
 LOCATION:77 Vassar Street\, Cambridge\, MA\, 02139
 STATUS:CONFIRMED
 URL:https://calendar.mit.edu/event/pattern-to-prom-make-your-own-formal-pa
