@@ -396,7 +396,7 @@
    "cancelled_marker": null,
    "description": "Drop in with your writing projects for part of the time or the whole two hours of focused work in community. Library writing staff will be on hand if you have questions or want feedback. The Digital Research Studio Space is on the lower level of the library. Turn left at the bottom of the stairs and look for our table at the end of the stacks on the left.",
    "end": "2026-12-16T15:00:00-05:00",
-   "fetched_at": "2026-12-15T07:08:52.681290+00:00",
+   "fetched_at": "2026-12-16T04:34:43.058690+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Digital Research Studio Space",
@@ -429,7 +429,7 @@
    ],
    "url": "https://libcal.gsd.harvard.edu/event/18126392"
   },
-  "last_seen": "2026-12-15T07:08:55+00:00",
+  "last_seen": "2026-12-16T04:34:46+00:00",
   "sequence": 0
  },
  "harvard_art_museums-3981@harvard-mit-events": {
@@ -678,7 +678,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Art Museums will be closed on Christmas Eve.",
    "end": "2026-12-24T17:00:00-05:00",
-   "fetched_at": "2026-12-15T07:08:51.558525+00:00",
+   "fetched_at": "2026-12-16T04:34:42.070365+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -710,7 +710,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4124"
   },
-  "last_seen": "2026-12-15T07:08:55+00:00",
+  "last_seen": "2026-12-16T04:34:46+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4125@harvard-mit-events": {
@@ -725,7 +725,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Art Museums will be closed on Christmas Day.",
    "end": "2026-12-25T17:00:00-05:00",
-   "fetched_at": "2026-12-15T07:08:51.558594+00:00",
+   "fetched_at": "2026-12-16T04:34:42.070459+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -757,7 +757,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4125"
   },
-  "last_seen": "2026-12-15T07:08:55+00:00",
+  "last_seen": "2026-12-16T04:34:46+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4126@harvard-mit-events": {
@@ -772,7 +772,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Art Museums will be closed on New Year’s Day.",
    "end": "2027-01-01T17:00:00-05:00",
-   "fetched_at": "2026-12-15T07:08:51.558687+00:00",
+   "fetched_at": "2026-12-16T04:34:42.070555+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -804,7 +804,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4126"
   },
-  "last_seen": "2026-12-15T07:08:55+00:00",
+  "last_seen": "2026-12-16T04:34:46+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4135@harvard-mit-events": {
@@ -1943,7 +1943,7 @@
    "cancelled_marker": null,
    "description": "In this session, conservation technician Yi Bin Liang will give a demonstration of construction methods used to prepare objects for exhibition.",
    "end": "2026-12-15T13:00:00-05:00",
-   "fetched_at": "2026-12-15T07:08:51.558313+00:00",
+   "fetched_at": "2026-12-16T04:34:42.070092+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "Harvard Art Museums",
@@ -1992,7 +1992,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4248"
   },
-  "last_seen": "2026-12-15T07:08:55+00:00",
+  "last_seen": "2026-12-16T04:34:46+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4251@harvard-mit-events": {
@@ -2535,100 +2535,6 @@
   "last_seen": "2026-11-29T18:21:22+00:00",
   "sequence": 0
  },
- "harvard_art_museums-4262@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "98c6e267d0b4f266",
-  "event": {
-   "access": "open",
-   "address": "32 Quincy Street, Cambridge, MA",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "Jide Anekwe will look at the significance of color in the ancient Mediterranean world and at modern perceptions of the past.",
-   "end": "2026-11-15T11:50:00-05:00",
-   "fetched_at": "2026-11-15T16:40:25.392207+00:00",
-   "is_virtual": false,
-   "kind": "social",
-   "location": "Harvard Art Museums",
-   "raw_facets": {
-    "event_type": "Tour",
-    "exhibition_id": null,
-    "info": [],
-    "participation": 3,
-    "start_time": "11:00 AM",
-    "type": 12
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "harvard_art_museums",
-   "speaker": null,
-   "start": "2026-11-15T11:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Spotlight Tour: Coloring the Past, with Jide Anekwe ’28",
-   "topics": [
-    "Tour"
-   ],
-   "uid": "harvard_art_museums-4262@harvard-mit-events",
-   "units": [
-    "Harvard Art Museums"
-   ],
-   "url": "https://harvardartmuseums.org/event/4262"
-  },
-  "last_seen": "2026-11-15T16:40:28+00:00",
-  "sequence": 0
- },
- "harvard_art_museums-4263@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "71caf7c1a094beaa",
-  "event": {
-   "access": "open",
-   "address": "32 Quincy Street, Cambridge, MA",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "Ricardo Fernandes Garcia will explore how representations of innocence have enabled painters to address conflict and war.",
-   "end": "2026-11-15T14:50:00-05:00",
-   "fetched_at": "2026-11-15T16:40:25.392421+00:00",
-   "is_virtual": false,
-   "kind": "social",
-   "location": "Harvard Art Museums",
-   "raw_facets": {
-    "event_type": "Tour",
-    "exhibition_id": null,
-    "info": [],
-    "participation": 3,
-    "start_time": "2:00 PM",
-    "type": 12
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "harvard_art_museums",
-   "speaker": null,
-   "start": "2026-11-15T14:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Spotlight Tour: Child’s Play, with Ricardo Fernandes Garcia ’27",
-   "topics": [
-    "Tour"
-   ],
-   "uid": "harvard_art_museums-4263@harvard-mit-events",
-   "units": [
-    "Harvard Art Museums"
-   ],
-   "url": "https://harvardartmuseums.org/event/4263"
-  },
-  "last_seen": "2026-11-15T16:40:28+00:00",
-  "sequence": 0
- },
  "harvard_art_museums-4264@harvard-mit-events": {
   "calendar": "all",
   "content_hash": "ef681360c75f4a30",
@@ -2880,7 +2786,7 @@
    "cancelled_marker": null,
    "description": "Join curatorial intern Sarah Gonzalez to learn about the relationship between actors and theatrical masks in ancient Mediterranean art.",
    "end": "2026-12-17T13:00:00-05:00",
-   "fetched_at": "2026-12-15T07:08:51.558448+00:00",
+   "fetched_at": "2026-12-16T04:34:42.070261+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "Harvard Art Museums",
@@ -2929,7 +2835,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4274"
   },
-  "last_seen": "2026-12-15T07:08:55+00:00",
+  "last_seen": "2026-12-16T04:34:46+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4275@harvard-mit-events": {
@@ -3067,75 +2973,9 @@
   "last_seen": "2026-11-23T21:47:00+00:00",
   "sequence": 0
  },
- "harvard_gsd-2689212@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "f8279982b85e9bb1",
-  "event": {
-   "access": "check",
-   "address": "48 Quincy Street, Cambridge, MA 02138",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "Join GSD alumni and friends in the Southeast for an informal gathering to recognize the enduring impact of Mack Scogin and Merrill Elam on the GSD community. Sponsored by the GSD Alumni Council and hosted at the newly opened Museum of Contemporary Art of Georgia, we will come together to tour and celebrate the opening [...]",
-   "end": "2026-11-15T17:00:00-05:00",
-   "fetched_at": "2026-11-15T16:40:22.900182+00:00",
-   "is_virtual": false,
-   "kind": "social",
-   "location": "Museum of Contemporary Art of Georgia, 1260 Foster St NW, Atlanta, GA 30318",
-   "raw_facets": {
-    "class_list": [
-     "post-2689212",
-     "event",
-     "type-event",
-     "status-publish",
-     "has-post-thumbnail",
-     "hentry",
-     "event_type-alumni-event"
-    ],
-    "is_public_program": false,
-    "meta": {
-     "date & time": [
-      "Nov. 15, 2026 3 – 5 p.m. EST",
-      "Open to the GSD community only and requires registration"
-     ],
-     "event links": [
-      "Register Now",
-      "Alumni Event"
-     ],
-     "event location": [
-      "Museum of Contemporary Art of Georgia, 1260 Foster St NW, Atlanta, GA 30318"
-     ]
-    },
-    "post_type": "event",
-    "time_labels": [
-     "Nov. 15, 2026 3 – 5 p.m. EST"
-    ]
-   },
-   "registration_deadline": null,
-   "registration_url": "https://docs.google.com/forms/d/e/1FAIpQLSfjFz4mFuHDYdBPt1mqU0PoQUvs4DvK2yuPNPiXcR2LxZDxmw/viewform",
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "harvard_gsd",
-   "speaker": null,
-   "start": "2026-11-15T15:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "GSD Alumni Reception | Atlanta, GA",
-   "topics": [],
-   "uid": "harvard_gsd-2689212@harvard-mit-events",
-   "units": [
-    "GSD"
-   ],
-   "url": "https://www.gsd.harvard.edu/event/gsd-alumni-reception-atlanta-ga/"
-  },
-  "last_seen": "2026-11-15T16:40:28+00:00",
-  "sequence": 0
- },
  "harvard_gsd-2690872@harvard-mit-events": {
   "calendar": null,
-  "content_hash": "4c84afccadc85ca9",
+  "content_hash": "48f5f89181eb99bf",
   "event": {
    "access": "check",
    "address": "48 Quincy Street, Cambridge, MA 02138",
@@ -3144,8 +2984,8 @@
    "campus": "cambridge_harvard",
    "cancelled_marker": null,
    "description": "J-Term is a period on campus between the fall and spring semesters that allows students to engage in unique academic and extracurricular activities. This concept provides an opportunity for learning experiences that differ from regular course offerings. In the same spirit, the GSD Alumni Council invites you to participate in J-Term Regional Gatherings, extending this [...]",
-   "end": "2027-01-21T08:00:00-05:00",
-   "fetched_at": "2026-12-15T07:08:49.979556+00:00",
+   "end": "2027-01-07T18:00:00-05:00",
+   "fetched_at": "2026-12-16T04:34:40.066534+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": null,
@@ -3163,25 +3003,29 @@
     "is_public_program": false,
     "meta": {
      "dates": [
-      "Jan. 4, 2027 8 a.m. – 8 p.m. EST Various cities. More details coming soon. Jan. 21, 2027 8 a.m. – 8 p.m. EST Various cities. More details coming soon.",
+      "Jan. 5, 2027 7 – 9 p.m. HKT Hong Kong Jan. 7, 2027 6 – 8 p.m. EST Pittsburgh Jan. 13, 2027 5 – 7 p.m. CST Chicago Jan. 13, 2027 6 – 8 p.m. EST Boston Jan. 13, 2027 6:30 – 8:30 p.m. EST New York City Jan. 13, 2027 6 – 8 p.m. PST Los Angeles Jan. 21, 2027 6 – 8 p.m. MST Denver",
       "Open to the GSD community only and requires registration"
+     ],
+     "event links": [
+      "Register Now",
+      "Alumni Event"
      ]
     },
     "post_type": "event",
     "time_labels": [
-     "Jan. 4, 2027 8 a.m. – 8 p.m. EST",
-     "Jan. 21, 2027 8 a.m. – 8 p.m. EST"
+     "Jan. 5, 2027 7 – 9 p.m. HKT",
+     "Jan. 7, 2027 6 – 8 p.m. EST"
     ]
    },
    "registration_deadline": null,
-   "registration_url": null,
+   "registration_url": "https://sites.google.com/gsdalumnicouncil.com/2027jterm?usp=sharing",
    "score": 0.0,
    "score_detail": {},
-   "sequence": 0,
+   "sequence": 1,
    "series": null,
    "source": "harvard_gsd",
    "speaker": null,
-   "start": "2027-01-04T08:00:00-05:00",
+   "start": "2027-01-05T06:00:00-05:00",
    "status": "CONFIRMED",
    "title": "GSD J-Term Regional Gatherings 2027",
    "topics": [],
@@ -3191,8 +3035,8 @@
    ],
    "url": "https://www.gsd.harvard.edu/event/gsd-j-term-regional-gatherings-2027/"
   },
-  "last_seen": "2026-12-15T07:08:55+00:00",
-  "sequence": 0
+  "last_seen": "2026-12-16T04:34:46+00:00",
+  "sequence": 1
  },
  "harvard_hbs-41775723018740@harvard-mit-events": {
   "calendar": null,
@@ -3337,7 +3181,7 @@
    "cancelled_marker": null,
    "description": "Join the MBA Admissions team for an engaging campus tour and comprehensive MBA Program information session. We are excited about the opportunity to meet you and assist you in exploring our campus. We hope to see you there!",
    "end": "2026-12-18T17:00:00-05:00",
-   "fetched_at": "2026-12-15T07:08:55.034353+00:00",
+   "fetched_at": "2026-12-16T04:34:46.497151+00:00",
    "is_virtual": false,
    "kind": "admin",
    "location": "Harvard Business School, Room Hawes Hall, 1st Floor",
@@ -3393,7 +3237,7 @@
    "units": [],
    "url": "https://events.hbs.edu/event/mba-program-open-house-9008"
   },
-  "last_seen": "2026-12-15T07:08:55+00:00",
+  "last_seen": "2026-12-16T04:34:46+00:00",
   "sequence": 7
  },
  "harvard_seas-53186351368639@harvard-mit-events": {
@@ -7573,7 +7417,7 @@
    "cancelled_marker": null,
    "description": "Ever wanted a pair of tailored formal pants, or wondered how the fit differs to off-the-rack? This 4-week IAP activity is for you. We'll explore how 2D patterns affect garment silhouette, draft patterns, and sew formal pants. Whether you prefer a crisp, structured tuxedo look or fluid, high-movement dance pants, we've got you covered. NOTE: To fit within 4 weeks, we will not be covering pockets or belt loops. Most fabric provided will be black. Schedule Week 1 Evaluate textile properties and analyze how 2D pattern geometry translates into a 3D structure and drapeMeasure 10 anatomical metrics and formulate a personalized pattern from scratchWeek 2 Customize design, select fabric, and add mark stitch and basting linesCut fabric panels, plan order of operations, learn and practice sewingWeek 3 Serge, sew, and stitch fabric panels to craft the final garmentInstall zipper, waistband, and any custom design choicesWeek 4 Diagnose fit and drape anomalies in a live fittingMake alterations, stitch hooks, closures, and complete formal pants\"",
    "end": "2027-01-04T12:00:00-05:00",
-   "fetched_at": "2026-12-15T07:08:54.088123+00:00",
+   "fetched_at": "2026-12-16T04:34:45.222479+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building 41, Room W41-1402 for the first 2 sessions; Metropolis makerspace for the remaining sessions.",
@@ -7676,7 +7520,7 @@
    ],
    "url": "https://calendar.mit.edu/event/pattern-to-prom-make-your-own-formal-pants"
   },
-  "last_seen": "2026-12-15T07:08:55+00:00",
+  "last_seen": "2026-12-16T04:34:46+00:00",
   "sequence": 0
  },
  "mit_all-54604838248279@harvard-mit-events": {
@@ -8067,7 +7911,7 @@
    "cancelled_marker": null,
    "description": "Quantum Simulation Workshop Thursday, December 17, 9:30 am to 4:00 pm QMIT invites faculty to a one-day workshop on quantum simulation, organized by Vladan Vuletic, Martin Zwierlein and Richard Fletcher, which will bring together researchers from AMO, condensed matter, chemistry, and related fields. The program includes invited overview talks, short proposal presentations, and an open discussion of priorities for an upcoming QMIT seed-funding call for collaborative research. Our goals are to identify promising research directions, build new collaborations, and connect simulation tools to real applications, including problems beyond traditional physics. The output of the workshop will be a request for proposals in this area and we encourage faculty to come with early ideas, share one new idea during the lunch session, or volunteer for a short talk. Coffee, a light breakfast and lunch will be provided. Faculty are invited to be considered for a short talk and may also include a post doc or senior graduate student from their group. Please RSVP here https://forms.gle/UibYjNrqoqanF1Yi7",
    "end": "2026-12-17T16:00:00-05:00",
-   "fetched_at": "2026-12-15T07:08:54.088007+00:00",
+   "fetched_at": "2026-12-16T04:34:45.222331+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": null,
@@ -8125,7 +7969,7 @@
    "units": [],
    "url": "https://calendar.mit.edu/event/quantum-simulation-workshop"
   },
-  "last_seen": "2026-12-15T07:08:55+00:00",
+  "last_seen": "2026-12-16T04:34:46+00:00",
   "sequence": 0
  },
  "mit_all-54708605460663@harvard-mit-events": {
@@ -8372,7 +8216,7 @@
    "cancelled_marker": null,
    "description": "This workshop will introduce the PubShield suite of tools and review their use in your research, scholarship, and publishing workflows. PubShield is a collection of tools intended to complement your writing and submission processes for scholarly works, research articles and proposals, increasing your impact and effectiveness by checking for unintended errors or oversights prior to publication submission. You can access these tools through PubShield: RefGuard: Analyzes manuscript references for integrity and reliability risks iThenticate: Detects text similarity and potential originality concernsProofigAI: Scans scientific images for duplications, inconsistencies, and manipulations Use PubShield to reduce retraction risks, insure image integrity, and enhance submission excellence. PubShield will be available to MIT graduate students, postdoctoral fellows, and employees. MIT Libraries and the Research Integrity team in the Office of the Vice President for Research are partnering to provide this service to authors and to assist authors in meeting their needs. Register: Dec. 15, 12-1pm session Jan. 13, 12-1pm session",
    "end": "2026-12-15T13:00:00-05:00",
-   "fetched_at": "2026-12-15T07:08:54.087881+00:00",
+   "fetched_at": "2026-12-16T04:34:45.222170+00:00",
    "is_virtual": true,
    "kind": "workshop",
    "location": null,
@@ -8438,7 +8282,7 @@
    ],
    "url": "https://calendar.mit.edu/event/pubshieldmit-enhancing-submission-excellence"
   },
-  "last_seen": "2026-12-15T07:08:55+00:00",
+  "last_seen": "2026-12-16T04:34:46+00:00",
   "sequence": 0
  },
  "mit_building_e14-54655524021592@harvard-mit-events": {
@@ -9536,7 +9380,7 @@
    "cancelled_marker": null,
    "description": "Speaker: Peter Holderrieth (MIT) Flow matching and denoising diffusion models have revolutionized the automatic generation of images, video, proteins. Yet their potential extends far beyond producing realistic samples. In this thesis, we present algorithms that turn flow and diffusion models into general-purpose modeling frameworks for alignment, optimization, and simulation. We introduce “Generator Matching”, an algorithmic framework that extends flow matching to arbitrary state spaces and general Markov processes. We prop https://www.csail.mit.edu/event/alignment-and-data-driven-simulation-flow-and-diffusion-models",
    "end": "2026-12-15T16:30:00-05:00",
-   "fetched_at": "2026-12-15T07:08:53.095089+00:00",
+   "fetched_at": "2026-12-16T04:34:43.442762+00:00",
    "is_virtual": true,
    "kind": "lecture",
    "location": "32_G449",
@@ -9565,7 +9409,7 @@
    ],
    "url": "https://www.csail.mit.edu/event/alignment-and-data-driven-simulation-flow-and-diffusion-models"
   },
-  "last_seen": "2026-12-15T07:08:55+00:00",
+  "last_seen": "2026-12-16T04:34:46+00:00",
   "sequence": 0
  },
  "mit_csail-15146@harvard-mit-events": {
@@ -10152,7 +9996,7 @@
    "cancelled_marker": null,
    "description": "Talk: Towards Scalable and Reliable Online Planning in Partially Observable Environments via Adaptive SimplificationTuesday, December 15th 2026 at 3:00pm in 32-D463 (Star Conference Room)Speaker: Vadim IndelmanAbstract: Decision-making under uncertainty in partially observable environments is a central challenge in AI and robotics. It is fundamental to the operation of autonomous systems that must act reliably and safely despite incomplete, imperfect, or ambiguous information. This talk will pre https://www.csail.mit.edu/event/talk-towards-scalable-and-reliable-online-planning-partially-observable-environments-adaptive",
    "end": "2026-12-15T16:00:00-05:00",
-   "fetched_at": "2026-12-15T07:08:53.095151+00:00",
+   "fetched_at": "2026-12-16T04:34:43.442845+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "32_D463",
@@ -10181,7 +10025,7 @@
    ],
    "url": "https://www.csail.mit.edu/event/talk-towards-scalable-and-reliable-online-planning-partially-observable-environments-adaptive"
   },
-  "last_seen": "2026-12-15T07:08:55+00:00",
+  "last_seen": "2026-12-16T04:34:46+00:00",
   "sequence": 0
  },
  "mit_csail-15166@harvard-mit-events": {
@@ -10240,7 +10084,7 @@
    "cancelled_marker": null,
    "description": "Speaker: Marc Alexa (Technical University of Berlin (TU Berlin)) Abstract:Tutte's embedding theorem, in the form given by Floater, says that a triangulated disk mapped to the plane with convex boundary is embedded if and only if every interior vertex is a convex combination of its neighbors, with strictly positive weights. This is both a construction and a characterization of embeddings. For tetrahedral meshes the same condition fails, as realizations of a K6 as well as many practical meshes show. I will show that the characterization survives in every dimens https://www.csail.mit.edu/event/tuttes-embedding-theorem-all-dimensions",
    "end": "2026-12-15T15:00:00-05:00",
-   "fetched_at": "2026-12-15T07:08:53.094980+00:00",
+   "fetched_at": "2026-12-16T04:34:43.442609+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "32_G882",
@@ -10269,7 +10113,7 @@
    ],
    "url": "https://www.csail.mit.edu/event/tuttes-embedding-theorem-all-dimensions"
   },
-  "last_seen": "2026-12-15T07:08:55+00:00",
+  "last_seen": "2026-12-16T04:34:46+00:00",
   "sequence": 0
  },
  "mit_csail-15168@harvard-mit-events": {
@@ -10372,7 +10216,7 @@
    "cancelled_marker": null,
    "description": "Generative AI has rapidly advanced image and video editing, enabling edits that were once possible only through time-consuming manual work.As these models move from task-specific specialists to unified generalists, what do they learn about the world? Making an edit look real requires a model to understand the scene: object identities, lighting and shadows, 3D geometry, and motion over time.This talk shows how this knowledge transfers across tasks and modalities, from images to videos, and how un https://www.csail.mit.edu/event/adobe-tech-talk-what-unified-generative-editors-learn-about-world",
    "end": "2026-12-15T13:00:00-05:00",
-   "fetched_at": "2026-12-15T07:08:53.094893+00:00",
+   "fetched_at": "2026-12-16T04:34:43.442501+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "32_G449",
@@ -10401,7 +10245,7 @@
    ],
    "url": "https://www.csail.mit.edu/event/adobe-tech-talk-what-unified-generative-editors-learn-about-world"
   },
-  "last_seen": "2026-12-15T07:08:55+00:00",
+  "last_seen": "2026-12-16T04:34:46+00:00",
   "sequence": 0
  },
  "mit_csail-15173@harvard-mit-events": {
@@ -10416,7 +10260,7 @@
    "cancelled_marker": null,
    "description": "CSAIL Alliances member, Underscore VC, is hosting our next VC Breakfast! All members of the CSAIL community are invited to pitch their technology, or present on their research.As a largely generalist fund, this is an excellent opportunity for the community to register and network, as Underscore is looking at a very diverse set of areas, such as AI-native services, AI for life sciences, physical AI, agentic security, healthcare, social commerce, insurance and financial services.Underscore VC is a https://www.csail.mit.edu/event/vc-breakfast-underscore",
    "end": "2026-12-16T12:00:00-05:00",
-   "fetched_at": "2026-12-15T07:08:53.095200+00:00",
+   "fetched_at": "2026-12-16T04:34:43.442907+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "32_D463",
@@ -10445,7 +10289,7 @@
    ],
    "url": "https://www.csail.mit.edu/event/vc-breakfast-underscore"
   },
-  "last_seen": "2026-12-15T07:08:55+00:00",
+  "last_seen": "2026-12-16T04:34:46+00:00",
   "sequence": 0
  },
  "mit_csail-15174@harvard-mit-events": {
@@ -10460,7 +10304,7 @@
    "cancelled_marker": null,
    "description": "Speaker: Isha Puri (MIT CSAIL) Virtual Link: https://mit.zoom.us/j/4710687618?omn=93763076087 (https://mit.zoom.us/j/4710687618?omn=93763076087)Location: 45-792Abstract:When language models reason, they sample from a distribution over possible reasoning trajectories, but standard training and inference procedures largely use this distribution to identify a single best output. In this thesis, we argue that reliable reasoning requires representing and preserving uncertainty, an idea we develop across three works that address pr https://www.csail.mit.edu/event/reasoning-under-uncertainty-language-models",
    "end": "2026-12-16T12:00:00-05:00",
-   "fetched_at": "2026-12-15T07:08:53.095249+00:00",
+   "fetched_at": "2026-12-16T04:34:43.442984+00:00",
    "is_virtual": true,
    "kind": "lecture",
    "location": null,
@@ -10489,7 +10333,7 @@
    ],
    "url": "https://www.csail.mit.edu/event/reasoning-under-uncertainty-language-models"
   },
-  "last_seen": "2026-12-15T07:08:55+00:00",
+  "last_seen": "2026-12-16T04:34:46+00:00",
   "sequence": 0
  },
  "mit_media_lab-aha-seminar-grace-liu@harvard-mit-events": {
@@ -10504,7 +10348,7 @@
    "cancelled_marker": null,
    "description": "Join us for the next session of the seminar series hosted by MIT Media Lab's Advancing Humans with AI (AHA) research program! This ses...",
    "end": "2026-12-17T17:00:00-05:00",
-   "fetched_at": "2026-12-15T07:08:53.346526+00:00",
+   "fetched_at": "2026-12-16T04:34:43.611044+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "MIT Media Lab (E14)",
@@ -10534,7 +10378,7 @@
    ],
    "url": "https://www.media.mit.edu/events/aha-seminar-grace-liu/"
   },
-  "last_seen": "2026-12-15T07:08:55+00:00",
+  "last_seen": "2026-12-16T04:34:46+00:00",
   "sequence": 0
  },
  "mit_media_lab-aha-seminar-lena-slachmuijlder@harvard-mit-events": {
@@ -10909,7 +10753,7 @@
    "cancelled_marker": null,
    "description": "Monitoring Nucleic Acids for Pandemic Early Warning",
    "end": null,
-   "fetched_at": "2026-12-15T07:08:53.346907+00:00",
+   "fetched_at": "2026-12-16T04:34:43.611523+00:00",
    "is_virtual": false,
    "kind": "defense",
    "location": "MIT Media Lab (E14)",
@@ -10939,7 +10783,7 @@
    ],
    "url": "https://www.media.mit.edu/events/lennart-justen-dissertation-defense/"
   },
-  "last_seen": "2026-12-15T07:08:55+00:00",
+  "last_seen": "2026-12-16T04:34:46+00:00",
   "sequence": 0
  },
  "mit_media_lab-media-lab-immersion-tokyo-2026@harvard-mit-events": {
