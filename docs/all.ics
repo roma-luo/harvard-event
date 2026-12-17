@@ -6,52 +6,10 @@ X-WR-CALNAME:Events - All
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[需确认] VC Breakfast with Underscore
-DTSTART;TZID=America/New_York:20261216T090000
-DTEND;TZID=America/New_York:20261216T120000
-DTSTAMP:20261216T194212Z
-UID:mit_csail-15173@harvard-mit-events
-SEQUENCE:0
-DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
- \n\n摘要：CSAIL Alliances member\, Underscore VC\, is hosting our next 
- VC Breakfast! All members of the CSAIL community are invited to pitch thei
- r technology\, or present on their research.As a largely generalist fund\,
-  this is an excellent opportunity for the community to register and networ
- k\, as Underscore is looking at a very diverse set of areas\, such as AI-n
- ative services\, AI for life sciences\, physical A…\n\n地点：32_D463
- \n活动页：https://www.csail.mit.edu/event/vc-breakfast-underscore\n\n
- 来源：mit_csail｜得分 0｜抓取于 2026-12-16 19:42
-LOCATION:32 Vassar Street\, Cambridge\, MA 02139
-STATUS:CONFIRMED
-URL:https://www.csail.mit.edu/event/vc-breakfast-underscore
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[需确认] Reasoning under Uncertainty in Language Models
-DTSTART;TZID=America/New_York:20261216T100000
-DTEND;TZID=America/New_York:20261216T120000
-DTSTAMP:20261216T194212Z
-UID:mit_csail-15174@harvard-mit-events
-SEQUENCE:0
-DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
- \n\n主讲：Isha Puri (MIT CSAIL) Virtual Link: https://mit.\n\n摘要：
- Speaker: Isha Puri (MIT CSAIL) Virtual Link: https://mit.zoom.us/j/4710687
- 618?omn=93763076087 (https://mit.zoom.us/j/4710687618?omn=93763076087)Loca
- tion: 45-792Abstract:When language models reason\, they sample from a dist
- ribution over possible reasoning trajectories\, but standard training and 
- inference procedures largely use this distribution to identify a single be
- st output. In this thesis\, we a…\n\n活动页：https://www.csail.mit.e
- du/event/reasoning-under-uncertainty-language-models\n\n来源：mit_csail
- ｜得分 -4｜抓取于 2026-12-16 19:42
-LOCATION:32 Vassar Street\, Cambridge\, MA 02139
-STATUS:CONFIRMED
-URL:https://www.csail.mit.edu/event/reasoning-under-uncertainty-language-m
- odels
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[开放] Write Now Wednesdays
 DTSTART;TZID=America/New_York:20261216T130000
 DTEND;TZID=America/New_York:20261216T150000
-DTSTAMP:20261216T194212Z
+DTSTAMP:20261217T160807Z
 UID:gsd_loeb_library-LibCal-4722-18126392@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：开放（无需报名）\n类型：工作坊｜系列
@@ -62,7 +20,7 @@ DESCRIPTION:准入：开放（无需报名）\n类型：工作坊｜系列
  left at the bottom of the stairs and look for our table at the end of the 
  stacks on the left.\n\n地点：Digital Research Studio Space\n活动页
  ：https://libcal.gsd.harvard.edu/event/18126392\n\n来源：gsd_loeb_libr
- ary｜得分 6｜抓取于 2026-12-16 19:42
+ ary｜得分 6｜抓取于 2026-12-17 16:08
 LOCATION:48 Quincy Street\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 URL:https://libcal.gsd.harvard.edu/event/18126392
@@ -71,14 +29,14 @@ BEGIN:VEVENT
 SUMMARY:[需确认] Lennart Justen Dissertation Defense
 DTSTART;TZID=America/New_York:20261217T100000
 DTEND;TZID=America/New_York:20261217T110000
-DTSTAMP:20261216T194212Z
+DTSTAMP:20261217T160807Z
 UID:mit_media_lab-lennart-justen-dissertation-defense@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：需确认（请看活动页要求）\n类型：答辩
  \n\n摘要：Monitoring Nucleic Acids for Pandemic Early Warning\n\n地点
  ：MIT Media Lab (E14)\n活动页：https://www.media.mit.edu/events/lenna
  rt-justen-dissertation-defense/\n\n来源：mit_media_lab｜得分 -5｜
- 抓取于 2026-12-16 19:42
+ 抓取于 2026-12-17 16:08
 LOCATION:75 Amherst Street\, Cambridge\, MA 02139
 STATUS:CONFIRMED
 URL:https://www.media.mit.edu/events/lennart-justen-dissertation-defense/
@@ -87,7 +45,7 @@ BEGIN:VEVENT
 SUMMARY:[开放] Pattern to Prom: Make your own formal pants
 DTSTART;TZID=America/New_York:20270104T100000
 DTEND;TZID=America/New_York:20270104T120000
-DTSTAMP:20261216T194212Z
+DTSTAMP:20261217T160807Z
 UID:mit_all-54568787913890@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
@@ -100,7 +58,7 @@ DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
  oom W41-1402 for the first 2 sessions\; Metropolis makerspace for the rema
  ining sessions.\n活动页：https://calendar.mit.edu/event/pattern-to-pro
  m-make-your-own-formal-pants\n报名：https://mad.mit.edu/events/2027-mad
- -iap\n\n来源：mit_all｜得分 0｜抓取于 2026-12-16 19:42
+ -iap\n\n来源：mit_all｜得分 0｜抓取于 2026-12-17 16:08
 LOCATION:77 Vassar Street\, Cambridge\, MA\, 02139
 STATUS:CONFIRMED
 URL:https://calendar.mit.edu/event/pattern-to-prom-make-your-own-formal-pa

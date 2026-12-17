@@ -10,7 +10,7 @@ SUMMARY:[开放] Taking the Stage—Ancient Greek Performers and Their Mas
  ks
 DTSTART;TZID=America/New_York:20261217T123000
 DTEND;TZID=America/New_York:20261217T130000
-DTSTAMP:20261216T194212Z
+DTSTAMP:20261217T160807Z
 UID:harvard_art_museums-4274@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：开放（无需报名）\n类型：讲座｜系列：
@@ -18,9 +18,29 @@ DESCRIPTION:准入：开放（无需报名）\n类型：讲座｜系列：
  out the relationship between actors and theatrical masks in ancient Medite
  rranean art.\n\n地点：Harvard Art Museums\n活动页：https://harvarda
  rtmuseums.org/event/4274\n\n来源：harvard_art_museums｜得分 15｜抓
- 取于 2026-12-16 19:42
+ 取于 2026-12-17 16:08
 LOCATION:32 Quincy Street\, Cambridge\, MA
 STATUS:CONFIRMED
 URL:https://harvardartmuseums.org/event/4274
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[开放] Stand-Up Comedy Crash Course
+DTSTART;TZID=America/New_York:20270104T140000
+DTEND;TZID=America/New_York:20270104T160000
+DTSTAMP:20261217T160807Z
+UID:mit_all-54805561688735@harvard-mit-events
+SEQUENCE:0
+DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
+ 要：Think you're funny? Want to learn how to be funny and make people la
+ ugh? SHASS and the de Florez Fund for humor invite MIT students\, faculty
+ \, and staff to join comedian Dan Crohn from Last Comic Standing for the S
+ tand-Up Crash Course! Participants will learn the fundamentals of comedy w
+ riting\, performance techniques\, and how to construct their own stand-up 
+ set. Material will be workshopped in a s…\n\n活动页：https://calenda
+ r.mit.edu/event/stand-up-comedy-crash-course-2964\n报名：https://docs.g
+ oogle.com/forms/d/e/1FAIpQLSdh-oNwk5oPlZbu6lafuaXAck37El63Pf5rDvNeF5AOKZ7n
+ JQ/viewform\n\n来源：mit_all｜得分 30｜抓取于 2026-12-17 16:08
+STATUS:CONFIRMED
+URL:https://calendar.mit.edu/event/stand-up-comedy-crash-course-2964
 END:VEVENT
 END:VCALENDAR
