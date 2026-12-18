@@ -581,7 +581,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Art Museums will be closed on Christmas Eve.",
    "end": "2026-12-24T17:00:00-05:00",
-   "fetched_at": "2026-12-17T16:08:04.136316+00:00",
+   "fetched_at": "2026-12-18T15:58:18.341920+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -613,7 +613,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4124"
   },
-  "last_seen": "2026-12-17T16:08:07+00:00",
+  "last_seen": "2026-12-18T15:58:22+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4125@harvard-mit-events": {
@@ -628,7 +628,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Art Museums will be closed on Christmas Day.",
    "end": "2026-12-25T17:00:00-05:00",
-   "fetched_at": "2026-12-17T16:08:04.136451+00:00",
+   "fetched_at": "2026-12-18T15:58:18.342042+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -660,7 +660,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4125"
   },
-  "last_seen": "2026-12-17T16:08:07+00:00",
+  "last_seen": "2026-12-18T15:58:22+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4126@harvard-mit-events": {
@@ -675,7 +675,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Art Museums will be closed on New Year’s Day.",
    "end": "2027-01-01T17:00:00-05:00",
-   "fetched_at": "2026-12-17T16:08:04.136588+00:00",
+   "fetched_at": "2026-12-18T15:58:18.342153+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -707,72 +707,8 @@
    ],
    "url": "https://harvardartmuseums.org/event/4126"
   },
-  "last_seen": "2026-12-17T16:08:07+00:00",
+  "last_seen": "2026-12-18T15:58:22+00:00",
   "sequence": 0
- },
- "harvard_art_museums-4135@harvard-mit-events": {
-  "calendar": null,
-  "content_hash": "5ecaa9ff14b49fe9",
-  "event": {
-   "access": "open",
-   "address": "32 Quincy Street, Cambridge, MA",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "Join us for a pop-up concert of Renaissance music performed by the student group Harvard Viol Consort.",
-   "end": "2026-11-17T14:45:00-05:00",
-   "fetched_at": "2026-11-17T18:49:18.106801+00:00",
-   "is_virtual": false,
-   "kind": "social",
-   "location": "Harvard Art Museums",
-   "raw_facets": {
-    "event_type": "Performance",
-    "exhibition_id": null,
-    "info": [
-     {
-      "label": "Fee",
-      "value": "This is a free event."
-     },
-     {
-      "label": "Where to go",
-      "value": "Calderwood Courtyard; seating is limited."
-     },
-     {
-      "label": "Accessibility accommodations",
-      "value": "If you would like to request accommodations for your visit, please contact Visitor Services at <a href=\"mailto:am_register@harvard.edu\">am_register@harvard.edu</a> or 617-495-9400. For more details about accommodations at the museums, please see the <a href=\"https://harvardartmuseums.org/visit/accessibility/museum-access\">Accessibility</a> page.\n"
-     },
-     {
-      "label": "General info",
-      "value": "The <a href=\"/visit\">museum visit page</a> has general guidelines for your visit."
-     }
-    ],
-    "participation": 3,
-    "start_time": "2:00 PM",
-    "type": 2
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 1,
-   "series": null,
-   "source": "harvard_art_museums",
-   "speaker": null,
-   "start": "2026-11-17T14:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Pop-Up Renaissance Concert",
-   "topics": [
-    "Performance"
-   ],
-   "uid": "harvard_art_museums-4135@harvard-mit-events",
-   "units": [
-    "Harvard Art Museums"
-   ],
-   "url": "https://harvardartmuseums.org/event/4135"
-  },
-  "last_seen": "2026-11-17T18:49:23+00:00",
-  "sequence": 1
  },
  "harvard_art_museums-4138@harvard-mit-events": {
   "calendar": "all",
@@ -1561,70 +1497,6 @@
   },
   "last_seen": "2026-12-13T01:38:14+00:00",
   "sequence": 0
- },
- "harvard_art_museums-4216@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "1c36dd4b0e6c7e43",
-  "event": {
-   "access": "open",
-   "address": "32 Quincy Street, Cambridge, MA",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "In this session, paintings conservator Kate Smith will talk about various philosophical approaches to restoring loss in paintings.",
-   "end": "2026-11-17T13:00:00-05:00",
-   "fetched_at": "2026-11-17T18:49:18.106635+00:00",
-   "is_virtual": false,
-   "kind": "lecture",
-   "location": "Harvard Art Museums",
-   "raw_facets": {
-    "event_type": "Gallery Talk",
-    "exhibition_id": null,
-    "info": [
-     {
-      "label": "How to join",
-      "value": "Check in at the Visitor Services desk; space is limited."
-     },
-     {
-      "label": "Fee",
-      "value": "This is a free event."
-     },
-     {
-      "label": "Accessibility accommodations",
-      "value": "If you would like to request accommodations for your visit, please contact Visitor Services at <a href=\"mailto:am_register@harvard.edu\">am_register@harvard.edu</a> or 617-495-9400. For more details about accommodations at the museums, please see the <a href=\"https://harvardartmuseums.org/visit/accessibility/museum-access\">Accessibility</a> page.\n"
-     },
-     {
-      "label": "General info",
-      "value": "The <a href=\"/visit\">museum visit page</a> has general guidelines for your visit."
-     }
-    ],
-    "participation": 3,
-    "start_time": "12:00 PM",
-    "type": 3
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 1,
-   "series": null,
-   "source": "harvard_art_museums",
-   "speaker": null,
-   "start": "2026-11-17T12:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Art + Science: Inpainting Techniques",
-   "topics": [
-    "Gallery Talk"
-   ],
-   "uid": "harvard_art_museums-4216@harvard-mit-events",
-   "units": [
-    "Harvard Art Museums"
-   ],
-   "url": "https://harvardartmuseums.org/event/4216"
-  },
-  "last_seen": "2026-11-17T18:49:23+00:00",
-  "sequence": 1
  },
  "harvard_art_museums-4217@harvard-mit-events": {
   "calendar": "priority",
@@ -2888,7 +2760,7 @@
    "cancelled_marker": null,
    "description": "J-Term is a period on campus between the fall and spring semesters that allows students to engage in unique academic and extracurricular activities. This concept provides an opportunity for learning experiences that differ from regular course offerings. In the same spirit, the GSD Alumni Council invites you to participate in J-Term Regional Gatherings, extending this [...]",
    "end": "2027-01-07T18:00:00-05:00",
-   "fetched_at": "2026-12-17T16:08:00.373956+00:00",
+   "fetched_at": "2026-12-18T15:58:16.029560+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": null,
@@ -2938,7 +2810,7 @@
    ],
    "url": "https://www.gsd.harvard.edu/event/gsd-j-term-regional-gatherings-2027/"
   },
-  "last_seen": "2026-12-17T16:08:07+00:00",
+  "last_seen": "2026-12-18T15:58:22+00:00",
   "sequence": 1
  },
  "harvard_hbs-41775723018740@harvard-mit-events": {
@@ -3084,7 +2956,7 @@
    "cancelled_marker": null,
    "description": "Join the MBA Admissions team for an engaging campus tour and comprehensive MBA Program information session. We are excited about the opportunity to meet you and assist you in exploring our campus. We hope to see you there!",
    "end": "2026-12-18T17:00:00-05:00",
-   "fetched_at": "2026-12-17T16:08:07.812500+00:00",
+   "fetched_at": "2026-12-18T15:58:22.717443+00:00",
    "is_virtual": false,
    "kind": "admin",
    "location": "Harvard Business School, Room Hawes Hall, 1st Floor",
@@ -3140,7 +3012,7 @@
    "units": [],
    "url": "https://events.hbs.edu/event/mba-program-open-house-9008"
   },
-  "last_seen": "2026-12-17T16:08:07+00:00",
+  "last_seen": "2026-12-18T15:58:22+00:00",
   "sequence": 7
  },
  "harvard_seas-53186351368639@harvard-mit-events": {
@@ -4304,101 +4176,6 @@
   },
   "last_seen": "2026-12-08T21:37:10+00:00",
   "sequence": 0
- },
- "harvard_seas-54426209837379@harvard-mit-events": {
-  "calendar": "priority",
-  "content_hash": "8d98bba58a1bce6b",
-  "event": {
-   "access": "check",
-   "address": null,
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "online",
-   "cancelled_marker": null,
-   "description": "REGISTER FOR THE WEBINAR A Global Energy Transition Talk Series Panel Discussion Speaker: Sumeet Singh, Chief Executive Officer of Pacific Gas and Electric Company (PG&E); Executive Vice President, Energy Delivery Sumeet Singh, Chief Executive Officer of Pacific Gas and Electric Company, previously served as Executive Vice President (EVP), Operations and Chief Operating Officer of PG&E, responsible for the utility’s operations, including gas, electric and generation, as well as the safety, vegetation management, wildfire and emergency operations. Prior to that, he was the EVP, Chief Risk Officer (CRO) and Chief Safety Officer, overseeing the company's integrated workforce health and safety strategy, its safety culture, and management of both operational risks such as wildfires, nuclear, dams, natural gas, natural disasters and non-operational risks such as cybersecurity, pandemic and others. Singh has held other leadership roles within PG&E, including serving as the Senior Vice President, CRO, and Vice President, Asset Management and Community Wildfire Safety Program. Singh also served as Vice President of Portfolio Management & Engineering in PG&E's Gas Operations, responsible for planning, prioritizing and providing oversight of Gas Operations' portfolio of work, and as Vice President, Asset & Risk Management in PG&E's Gas Operations. He joined PG&E in 2000 as an engineer, and also worked in various natural gas distribution and transmission engineering roles, as well as in the Finance and Energy Procurement functions. In 2025, Singh won the Top Chief Operating Officer sponsored by the San Francisco Business Times. Singh holds a Bachelor's Degree in Civil and Environmental Engineering from the University of California, Berkeley; and a Master of Business Administration degree from UCLA Anderson School of Management. In 2024, he completed the Massachusetts Institute of Technology Nuclear Reactor Course for Utility Executives. He is a registered professional Civil En…",
-   "end": "2026-11-18T11:30:00-05:00",
-   "fetched_at": "2026-11-18T18:28:37.204807+00:00",
-   "is_virtual": true,
-   "kind": "lecture",
-   "location": null,
-   "raw_facets": {
-    "all_facet_values": [
-     "Environmental Science & Engineering",
-     "Harvard-China Project Seminars",
-     "Academic Areas",
-     "Environmental Science & Engineering",
-     "Harvard-China Project on Energy, Economy and Environment",
-     "Colloquia / Seminar / Lecture"
-    ],
-    "departments": [],
-    "experience": "virtual",
-    "filters": {
-     "event_academics": [
-      {
-       "id": 30972652562282,
-       "name": "Environmental Science & Engineering"
-      }
-     ],
-     "event_lecture_other_series": [
-      {
-       "id": 30342718138235,
-       "name": "Harvard-China Project Seminars"
-      }
-     ],
-     "event_organization": [
-      {
-       "id": 144066,
-       "name": "Academic Areas"
-      },
-      {
-       "id": 144072,
-       "name": "Environmental Science & Engineering"
-      }
-     ],
-     "event_research_centers_intiatives": [
-      {
-       "id": 30973336803332,
-       "name": "Harvard-China Project on Energy, Economy and Environment"
-      }
-     ],
-     "event_types": [
-      {
-       "id": 30342705740552,
-       "name": "Colloquia / Seminar / Lecture"
-      }
-     ]
-    },
-    "free": false,
-    "has_register": false,
-    "keywords": [],
-    "private": false,
-    "recurring": false
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 1,
-   "series": "Harvard-China Project Seminars",
-   "source": "harvard_seas",
-   "speaker": null,
-   "start": "2026-11-18T10:30:00-05:00",
-   "status": "CONFIRMED",
-   "title": "WEBINAR: The Utility of the Future: Electrification, Innovation and the Energy Transition",
-   "topics": [
-    "Environmental Science & Engineering",
-    "Harvard-China Project on Energy, Economy and Environment"
-   ],
-   "uid": "harvard_seas-54426209837379@harvard-mit-events",
-   "units": [
-    "Academic Areas",
-    "Environmental Science & Engineering",
-    "Harvard-China Project on Energy, Economy and Environment"
-   ],
-   "url": "https://events.seas.harvard.edu/event/the-utility-of-the-future-electrification-innovation-and-the-energy-transition"
-  },
-  "last_seen": "2026-11-18T18:28:38+00:00",
-  "sequence": 1
  },
  "harvard_seas-54444912303259@harvard-mit-events": {
   "calendar": null,
@@ -5735,115 +5512,6 @@
   "last_seen": "2026-11-30T22:58:35+00:00",
   "sequence": 0
  },
- "mit_all-54089472135358@harvard-mit-events": {
-  "calendar": null,
-  "content_hash": "95e80f9a0d02e65c",
-  "event": {
-   "access": "open",
-   "address": "255 Main Street, Cambridge, MA, 02142",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_mit",
-   "cancelled_marker": null,
-   "description": "As the academic year gets underway, the Technology Licensing Office (TLO) is sending our annual reminder on disclosure obligations for federally funded research — with this year's training dates. Our goal is simple: protect MIT's rights, meet our sponsor commitments, and keep your publishing and release timelines on schedule. Timely disclosure is a shared responsibility across faculty, postdocs, students, lab staff, and administrators. Four things to keep in mind this year Disclose early — ideally 6–8 weeks before public release. That means before manuscript submission, pre-prints, conference abstracts, thesis defenses, or public code repositories. Sharing to the public before disclosing to the TLO can affect patent rights, including forfeiture. Early disclosure lets us secure protection without slowing you down.Disclose all inventive outputs — not just patentable ones. Inventions, software code, algorithms, tangible research property/materials, and copyrightable works all require institutional disclosure through the Research@MIT. Open-source releases may require a software disclosure, and TLO can help with confirmation that no sponsor obligation conflicts with the release.Give us complete funding information at disclosure. Under the Bayh-Dole Act, MIT must report each subject invention to the federal funding agency within two months of your written disclosure to the TLO — and failure to report on time can mean MIT loses title to the government entirely. Full award numbers and sponsor details up front are what make accurate, on-time reporting possible.Tell us about outside collaborators. External co-inventors, visiting researchers, subcontractors, and foundation or industry support all affect ownership. All contributors to the ideas behind a disclosure should be named, even non-MIT personnel. Fall Training Federal IP & Disclosures 101 (1 hour) - A practical walk-through of the disclosure process, federal timelines, and sponsor compliance — built for researchers and…",
-   "end": "2026-11-17T17:00:00-05:00",
-   "fetched_at": "2026-11-17T18:49:21.957615+00:00",
-   "is_virtual": true,
-   "kind": "workshop",
-   "location": "Building NE18, Room Kendall Room",
-   "raw_facets": {
-    "all_facet_values": [
-     "Students",
-     "Faculty",
-     "Staff",
-     "Academic",
-     "Entrepreneurship",
-     "Conferences/Seminars/Lectures",
-     "Workshops/Fairs"
-    ],
-    "departments": [],
-    "experience": "hybrid",
-    "filters": {
-     "event_audience": [
-      {
-       "id": 98749,
-       "name": "Students"
-      },
-      {
-       "id": 98751,
-       "name": "Faculty"
-      },
-      {
-       "id": 98752,
-       "name": "Staff"
-      }
-     ],
-     "event_events_by_interest": [
-      {
-       "id": 102751,
-       "name": "Academic"
-      },
-      {
-       "id": 109265,
-       "name": "Entrepreneurship"
-      }
-     ],
-     "event_types": [
-      {
-       "id": 102764,
-       "name": "Conferences/Seminars/Lectures"
-      },
-      {
-       "id": 103222,
-       "name": "Workshops/Fairs"
-      }
-     ]
-    },
-    "free": false,
-    "has_register": false,
-    "keywords": [
-     "research",
-     "inventions",
-     "IP",
-     "invention",
-     "invention education",
-     "TLO Events",
-     "TLO",
-     "research lecture"
-    ],
-    "private": false,
-    "recurring": false
-   },
-   "registration_deadline": null,
-   "registration_url": "https://mit.zoom.us/meeting/register/OPNt-AnfQvautGpXMu07fw",
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "mit_all",
-   "speaker": null,
-   "start": "2026-11-17T16:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Federal IP Disclosure Obligations Training",
-   "topics": [
-    "Academic",
-    "Entrepreneurship",
-    "IP",
-    "TLO",
-    "TLO Events",
-    "invention",
-    "invention education",
-    "inventions",
-    "research",
-    "research lecture"
-   ],
-   "uid": "mit_all-54089472135358@harvard-mit-events",
-   "units": [],
-   "url": "https://calendar.mit.edu/event/disclosure-obligations"
-  },
-  "last_seen": "2026-11-17T18:49:23+00:00",
-  "sequence": 0
- },
  "mit_all-54373561658967@harvard-mit-events": {
   "calendar": null,
   "content_hash": "82a02e14fe5dfa70",
@@ -7052,7 +6720,7 @@
    "cancelled_marker": null,
    "description": "Ever wanted a pair of tailored formal pants, or wondered how the fit differs to off-the-rack? This 4-week IAP activity is for you. We'll explore how 2D patterns affect garment silhouette, draft patterns, and sew formal pants. Whether you prefer a crisp, structured tuxedo look or fluid, high-movement dance pants, we've got you covered. NOTE: To fit within 4 weeks, we will not be covering pockets or belt loops. Most fabric provided will be black. Schedule Week 1 Evaluate textile properties and analyze how 2D pattern geometry translates into a 3D structure and drapeMeasure 10 anatomical metrics and formulate a personalized pattern from scratchWeek 2 Customize design, select fabric, and add mark stitch and basting linesCut fabric panels, plan order of operations, learn and practice sewingWeek 3 Serge, sew, and stitch fabric panels to craft the final garmentInstall zipper, waistband, and any custom design choicesWeek 4 Diagnose fit and drape anomalies in a live fittingMake alterations, stitch hooks, closures, and complete formal pants\"",
    "end": "2027-01-04T12:00:00-05:00",
-   "fetched_at": "2026-12-17T16:08:06.729692+00:00",
+   "fetched_at": "2026-12-18T15:58:20.711061+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building 41, Room W41-1402 for the first 2 sessions; Metropolis makerspace for the remaining sessions.",
@@ -7155,7 +6823,7 @@
    ],
    "url": "https://calendar.mit.edu/event/pattern-to-prom-make-your-own-formal-pants"
   },
-  "last_seen": "2026-12-17T16:08:07+00:00",
+  "last_seen": "2026-12-18T15:58:22+00:00",
   "sequence": 0
  },
  "mit_all-54604838248279@harvard-mit-events": {
@@ -7619,7 +7287,7 @@
    "cancelled_marker": null,
    "description": "In these polarized times, what does it mean to hold a constructive dialogue? This professional development certificate program includes four workshop sessions on \"disagreeing well,” designed to equip you with skills of empathic intelligence for both listening to and speaking with others. We’ll meet over a catered lunch every week, because dialogue is always better over a shared meal. Each session will include both lecture and interactive activities drawing from research-based curricula. Instructors: Nathan Barczi, Nate Otey, and Katie Cist, of the Octet Collaborative This workshop may be taken on its own, or as part of the Dialogue and Collaboration Certificate for graduate students from Career Advising & Professional Development. To earn the certificate, participants also complete the Perspectives curriculum from the Constructive Dialogue Institute. To earn the certificate, please apply here by December 11. There is no application deadline to just participate in the workshop on its own.",
    "end": "2027-01-06T13:00:00-05:00",
-   "fetched_at": "2026-12-17T16:08:06.730425+00:00",
+   "fetched_at": "2026-12-18T15:58:20.711620+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building W11, Room Main Dining Room",
@@ -7727,7 +7395,7 @@
    "units": [],
    "url": "https://calendar.mit.edu/event/disagreeing-well-8296"
   },
-  "last_seen": "2026-12-17T16:08:07+00:00",
+  "last_seen": "2026-12-18T15:58:22+00:00",
   "sequence": 0
  },
  "mit_all-54708605460663@harvard-mit-events": {
@@ -8055,7 +7723,7 @@
    "cancelled_marker": null,
    "description": "Join QuesTek’s ICME experts at SRG 2027 for a two-day workshop featuring the award-winning ICMD® materials design and engineering software. This workshop will provide valuable insights into how the ICMD® platform and Materials by Design® technology can be utilized to design, develop, and deploy materials. During the workshop, attendees will receive an overview of ICME methodologies, engage with ICME experts, view software demonstrations and gain hands-on experience with ICMD®. We will showcase material models that can be leveraged across any industry that requires high-performance alloys. Engineers will see how they can overcome materials challenges, optimize existing alloys and processes, and accelerate deployment of new alloys and processes. QuesTek, a leader in Integrated Computational Materials Engineering (ICME), launched the ICMD® software platform in 2023, ushering in the digital transformation of materials science. The two-day Computational Materials Design Workshop will be on January 6-7, 2027. This short course is hosted by the MIT Materials Research Laboratory (MRL). Registration Link: https://www.eventbrite.ie/e/integrated-computational-materials-design-icmd-short-course-tickets-2004667397149?aff=oddtdtcreator&utm_source=hs_email&utm_medium=email&_hsenc=p2ANqtz--4U_CZf-l1oXdJ2Do9sQqOKvLMW_3CIqNKJRKXZUmMJp6KykjN9b3LQBXSbJejUkeEFYhY",
    "end": "2027-01-06T17:00:00-05:00",
-   "fetched_at": "2026-12-17T16:08:06.730160+00:00",
+   "fetched_at": "2026-12-18T15:58:20.711461+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building 4, Room 013",
@@ -8143,7 +7811,7 @@
    ],
    "url": "https://calendar.mit.edu/event/integrated-computational-materials-design-icmd-course"
   },
-  "last_seen": "2026-12-17T16:08:07+00:00",
+  "last_seen": "2026-12-18T15:58:22+00:00",
   "sequence": 0
  },
  "mit_all-54805561688735@harvard-mit-events": {
@@ -8158,7 +7826,7 @@
    "cancelled_marker": null,
    "description": "Think you're funny? Want to learn how to be funny and make people laugh? SHASS and the de Florez Fund for humor invite MIT students, faculty, and staff to join comedian Dan Crohn from Last Comic Standing for the Stand-Up Crash Course! Participants will learn the fundamentals of comedy writing, performance techniques, and how to construct their own stand-up set. Material will be workshopped in a supportive, constructive environment. The course includes eight workshop sessions and concludes with a final graduation performance on January 29. Participants must commit to regular attendance and to the final performance.",
    "end": "2027-01-04T16:00:00-05:00",
-   "fetched_at": "2026-12-17T16:08:06.729891+00:00",
+   "fetched_at": "2026-12-18T15:58:20.711203+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": null,
@@ -8285,7 +7953,7 @@
    ],
    "url": "https://calendar.mit.edu/event/stand-up-comedy-crash-course-2964"
   },
-  "last_seen": "2026-12-17T16:08:07+00:00",
+  "last_seen": "2026-12-18T15:58:22+00:00",
   "sequence": 0
  },
  "mit_building_e14-54655524021592@harvard-mit-events": {
@@ -8403,50 +8071,6 @@
   "last_seen": "2026-12-08T21:37:10+00:00",
   "sequence": 2
  },
- "mit_csail-15018@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "11d1e0f6a258a156",
-  "event": {
-   "access": "check",
-   "address": "32 Vassar Street, Cambridge, MA 02139",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_mit",
-   "cancelled_marker": null,
-   "description": "Abstract: AI-driven coding agents have opened a new world for building software. But applied in standard ways they are likely to just create a mountain of technical and cognitive debt. How do you take control and produce reliable and maintainable software? This talk, directed both at those who build software and those who are accountable for it, will explain how.Bio:Daniel Jackson is professor of computer science at MIT, and associate director of CSAIL. For his research in software, he won the https://www.csail.mit.edu/event/csail-forum-daniel-jackson-key-agentic-software-development",
-   "end": "2026-11-17T13:00:00-05:00",
-   "fetched_at": "2026-11-17T18:49:19.206815+00:00",
-   "is_virtual": true,
-   "kind": "lecture",
-   "location": "ZOOM",
-   "raw_facets": {
-    "categories": [],
-    "ics_uid": "15018@csail.mit.edu",
-    "ics_url": "https://mit.zoom.us/meeting/register/zEzkg42sSO677D46-2rapA#/registration",
-    "organizer": "",
-    "status": ""
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": "CSAIL FORUM with Daniel Jackson",
-   "source": "mit_csail",
-   "speaker": null,
-   "start": "2026-11-17T12:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "The Key to Agentic Software Development",
-   "topics": [],
-   "uid": "mit_csail-15018@harvard-mit-events",
-   "units": [
-    "MIT CSAIL"
-   ],
-   "url": "https://www.csail.mit.edu/event/csail-forum-daniel-jackson-key-agentic-software-development"
-  },
-  "last_seen": "2026-11-17T18:49:23+00:00",
-  "sequence": 0
- },
  "mit_csail-15065@harvard-mit-events": {
   "calendar": null,
   "content_hash": "305a6c23285e54d4",
@@ -8490,94 +8114,6 @@
   },
   "last_seen": "2026-11-30T22:58:35+00:00",
   "sequence": 1
- },
- "mit_csail-15081@harvard-mit-events": {
-  "calendar": null,
-  "content_hash": "6074b89ca15cd46d",
-  "event": {
-   "access": "check",
-   "address": "32 Vassar Street, Cambridge, MA 02139",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_mit",
-   "cancelled_marker": null,
-   "description": "Speaker: William Hoza (University of Chicago) OpenAI recently announced a proof that L = BPL, a longstanding conjecture in complexity theory. Informally, what this means is that every randomized algorithm can be converted into a deterministic algorithm that does the same job, without increasing the amount of memory the algorithm uses by more than a constant factor. In this talk, I will present an overview of the proof. https://www.csail.mit.edu/event/openais-proof-l-bpl",
-   "end": "2026-11-17T17:15:00-05:00",
-   "fetched_at": "2026-11-17T18:49:19.207091+00:00",
-   "is_virtual": false,
-   "kind": "lecture",
-   "location": "32_G449",
-   "raw_facets": {
-    "categories": [],
-    "ics_uid": "15081@csail.mit.edu",
-    "ics_url": "",
-    "organizer": "",
-    "status": ""
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 1,
-   "series": null,
-   "source": "mit_csail",
-   "speaker": "William Hoza (University of Chicago) OpenAI recently announced a proof that L = BPL, a longstanding conjecture in comple",
-   "start": "2026-11-17T16:15:00-05:00",
-   "status": "CONFIRMED",
-   "title": "OpenAI's Proof That L = BPL",
-   "topics": [],
-   "uid": "mit_csail-15081@harvard-mit-events",
-   "units": [
-    "MIT CSAIL"
-   ],
-   "url": "https://www.csail.mit.edu/event/openais-proof-l-bpl"
-  },
-  "last_seen": "2026-11-17T18:49:23+00:00",
-  "sequence": 1
- },
- "mit_csail-15103@harvard-mit-events": {
-  "calendar": null,
-  "content_hash": "b187f0984e665dce",
-  "event": {
-   "access": "check",
-   "address": "32 Vassar Street, Cambridge, MA 02139",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_mit",
-   "cancelled_marker": null,
-   "description": "Speaker: Max Kreminski (Cornell Tech) Abstract:Creative processes across a wide variety of domains increasingly incorporate AI-based tools, but what are the implications for human authorship? In this three-act talk, I first recap my work on AI-driven homogenization of creative output, the \"dearth of the author\", and recurring interaction dynamics in human-AI co-creativity. Next, I present several related AI-based authoring tools that aim to extend and mutate the practice of authorship in a particular domain (interactive storytelling https://www.csail.mit.edu/event/hci-seminar-max-kreminski-six-fingers-authors-hand",
-   "end": "2026-11-17T17:00:00-05:00",
-   "fetched_at": "2026-11-17T18:49:19.206991+00:00",
-   "is_virtual": false,
-   "kind": "lecture",
-   "location": "32_D463",
-   "raw_facets": {
-    "categories": [],
-    "ics_uid": "15103@csail.mit.edu",
-    "ics_url": "",
-    "organizer": "",
-    "status": ""
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "mit_csail",
-   "speaker": "Max Kreminski (Cornell Tech)",
-   "start": "2026-11-17T16:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "HCI Seminar - Max Kreminski - Six Fingers on the Author’s Hand",
-   "topics": [],
-   "uid": "mit_csail-15103@harvard-mit-events",
-   "units": [
-    "MIT CSAIL"
-   ],
-   "url": "https://www.csail.mit.edu/event/hci-seminar-max-kreminski-six-fingers-authors-hand"
-  },
-  "last_seen": "2026-11-17T18:49:23+00:00",
-  "sequence": 0
  },
  "mit_csail-15104@harvard-mit-events": {
   "calendar": "all",
@@ -8841,94 +8377,6 @@
    "url": "https://www.csail.mit.edu/event/gaussian-source-coresets-diffusion-and-flow-matching-alex-kokot"
   },
   "last_seen": "2026-11-19T18:43:00+00:00",
-  "sequence": 0
- },
- "mit_csail-15118@harvard-mit-events": {
-  "calendar": "priority",
-  "content_hash": "f91fce5d0c1e8d66",
-  "event": {
-   "access": "check",
-   "address": "32 Vassar Street, Cambridge, MA 02139",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_mit",
-   "cancelled_marker": null,
-   "description": "Abstract: Much of the innovation in machine learning has been propelled by high-level, GPU-first automatic differentiation systems that prioritize usability and iteration times as opposed to, e.g., raw speed or memory usage. Existing differentiable graphics systems focus on simulation and light transport, while geometry algorithms remain relatively underexplored. In my talk, I will explore how to bring these same affordances to users of geometry processing algorithms, at last making our tools co https://www.csail.mit.edu/event/visual-computing-seminar-iskra-system-inverse-geometry-processing",
-   "end": "2026-11-17T13:00:00-05:00",
-   "fetched_at": "2026-11-17T18:49:19.206904+00:00",
-   "is_virtual": false,
-   "kind": "lecture",
-   "location": "TBD",
-   "raw_facets": {
-    "categories": [],
-    "ics_uid": "15118@csail.mit.edu",
-    "ics_url": "",
-    "organizer": "",
-    "status": ""
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": "Visual Computing Seminar",
-   "source": "mit_csail",
-   "speaker": null,
-   "start": "2026-11-17T12:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Iskra: A System for Inverse Geometry Processing",
-   "topics": [],
-   "uid": "mit_csail-15118@harvard-mit-events",
-   "units": [
-    "MIT CSAIL"
-   ],
-   "url": "https://www.csail.mit.edu/event/visual-computing-seminar-iskra-system-inverse-geometry-processing"
-  },
-  "last_seen": "2026-11-17T18:49:23+00:00",
-  "sequence": 0
- },
- "mit_csail-15119@harvard-mit-events": {
-  "calendar": null,
-  "content_hash": "bcb379213fa84495",
-  "event": {
-   "access": "check",
-   "address": "32 Vassar Street, Cambridge, MA 02139",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_mit",
-   "cancelled_marker": null,
-   "description": "Speaker: Thomas Hikaru Clark (NYU) RSVP here: https://forms.gle/zqtC5X5CGESiPik17 (https://forms.gle/zqtC5X5CGESiPik17) There is a widespread sense that AI-generated text has recently become harder to understand. In this study, we investigate a set of psycholinguistic features that are known to correlate with human processing difficulty (e.g., object relative clauses, long syntactic dependencies, low-frequency n-grams). Using a novel corpus of AI-generated text across diverse domains, we find that AI models use these difficult f https://www.csail.mit.edu/event/why-ai-generated-language-so-hard-understand",
-   "end": "2026-11-17T19:00:00-05:00",
-   "fetched_at": "2026-11-17T18:49:19.207223+00:00",
-   "is_virtual": false,
-   "kind": "lecture",
-   "location": "56-167",
-   "raw_facets": {
-    "categories": [],
-    "ics_uid": "15119@csail.mit.edu",
-    "ics_url": "",
-    "organizer": "",
-    "status": ""
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "mit_csail",
-   "speaker": "Thomas Hikaru Clark (NYU) RSVP here: https://forms.gle/zqtC5X5CGESiPik17 (https://forms.gle/zqtC5X5CGESiPik17) There is ",
-   "start": "2026-11-17T18:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Why is AI-generated language so hard to understand?",
-   "topics": [],
-   "uid": "mit_csail-15119@harvard-mit-events",
-   "units": [
-    "MIT CSAIL"
-   ],
-   "url": "https://www.csail.mit.edu/event/why-ai-generated-language-so-hard-understand"
-  },
-  "last_seen": "2026-11-17T18:49:23+00:00",
   "sequence": 0
  },
  "mit_csail-15121@harvard-mit-events": {
@@ -10251,6 +9699,50 @@
   "last_seen": "2026-12-16T19:42:12+00:00",
   "sequence": 0
  },
+ "mit_csail-15177@harvard-mit-events": {
+  "calendar": "priority",
+  "content_hash": "a816d895be4850b8",
+  "event": {
+   "access": "check",
+   "address": "32 Vassar Street, Cambridge, MA 02139",
+   "all_day": false,
+   "alt_urls": [],
+   "campus": "cambridge_mit",
+   "cancelled_marker": null,
+   "description": "he Nexus of Games and AI III Sony Interactive Entertainment (SIE), the gaming arm of Sony and the powerhouse behind PlayStation, is back for a third year of IAP (MIT's Independent Activities Period). Curious about the future of games with AI? SIE, as a member of CSAIL Alliances, is offering a month-long, for-credit (3 credits) IAP course, The Nexus of Games and AI, 6.S918. Learn from the best and win awesome prizes! Whether you're a gamer, a creator, a technologist, or simply curious, this https://www.csail.mit.edu/event/mit-iap-nexus-games-and-ai-iii-sony-interactive-entertainment",
+   "end": "2027-01-04T16:00:00-05:00",
+   "fetched_at": "2026-12-18T15:58:19.602301+00:00",
+   "is_virtual": false,
+   "kind": "lecture",
+   "location": "TBD",
+   "raw_facets": {
+    "categories": [],
+    "ics_uid": "15177@csail.mit.edu",
+    "ics_url": "",
+    "organizer": "",
+    "status": ""
+   },
+   "registration_deadline": null,
+   "registration_url": null,
+   "score": 0.0,
+   "score_detail": {},
+   "sequence": 0,
+   "series": null,
+   "source": "mit_csail",
+   "speaker": null,
+   "start": "2027-01-04T14:00:00-05:00",
+   "status": "CONFIRMED",
+   "title": "MIT IAP: The Nexus of Games and AI III with Sony Interactive Entertainment",
+   "topics": [],
+   "uid": "mit_csail-15177@harvard-mit-events",
+   "units": [
+    "MIT CSAIL"
+   ],
+   "url": "https://www.csail.mit.edu/event/mit-iap-nexus-games-and-ai-iii-sony-interactive-entertainment"
+  },
+  "last_seen": "2026-12-18T15:58:22+00:00",
+  "sequence": 0
+ },
  "mit_media_lab-aha-seminar-grace-liu@harvard-mit-events": {
   "calendar": null,
   "content_hash": "a0dff8237c8a95bc",
@@ -10339,51 +9831,6 @@
    "url": "https://www.media.mit.edu/events/aha-seminar-lena-slachmuijlder/"
   },
   "last_seen": "2026-12-03T12:06:51+00:00",
-  "sequence": 0
- },
- "mit_media_lab-angelo-vermeulen-gastronomy-and-beyond@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "92d2b0f6bd180901",
-  "event": {
-   "access": "check",
-   "address": "75 Amherst Street, Cambridge, MA 02139",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_mit",
-   "cancelled_marker": null,
-   "description": "Food Beyond Earth: What Space Can Teach Us About the Future of FoodDrawing on his work in space research and his experience as commander of...",
-   "end": "2026-11-17T13:00:00-05:00",
-   "fetched_at": "2026-11-16T19:54:37.001363+00:00",
-   "is_virtual": false,
-   "kind": "lecture",
-   "location": "MIT Media Lab (E14)",
-   "raw_facets": {
-    "end_date_text": "",
-    "end_time_text": "1:00pm ET",
-    "eyebrow": "Event",
-    "slug": "angelo-vermeulen-gastronomy-and-beyond",
-    "start_date_text": "November 17, 2026",
-    "start_time_text": "12:00pm —"
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "mit_media_lab",
-   "speaker": null,
-   "start": "2026-11-17T12:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Angelo Vermeulen - Gastronomy and Beyond",
-   "topics": [],
-   "uid": "mit_media_lab-angelo-vermeulen-gastronomy-and-beyond@harvard-mit-events",
-   "units": [
-    "MIT Media Lab"
-   ],
-   "url": "https://www.media.mit.edu/events/angelo-vermeulen-gastronomy-and-beyond/"
-  },
-  "last_seen": "2026-11-16T19:54:41+00:00",
   "sequence": 0
  },
  "mit_media_lab-bonus-seminar@harvard-mit-events": {
@@ -10834,6 +10281,51 @@
    "url": "https://www.media.mit.edu/events/noah-jones-dissertation-defense/"
   },
   "last_seen": "2026-12-10T00:24:39+00:00",
+  "sequence": 0
+ },
+ "mit_media_lab-urban-breath-city-science-mit-media-lab-upm@harvard-mit-events": {
+  "calendar": "all",
+  "content_hash": "a48cab221db9979e",
+  "event": {
+   "access": "check",
+   "address": "75 Amherst Street, Cambridge, MA 02139",
+   "all_day": false,
+   "alt_urls": [],
+   "campus": "cambridge_mit",
+   "cancelled_marker": null,
+   "description": "What if we could experience the city through its traces, rhythms, and transformations?On Monday, December 21, we'll present Urban...",
+   "end": "2026-12-21T05:30:00-05:00",
+   "fetched_at": "2026-12-18T15:58:20.068925+00:00",
+   "is_virtual": false,
+   "kind": "lecture",
+   "location": "MIT Media Lab (E14)",
+   "raw_facets": {
+    "end_date_text": "",
+    "end_time_text": "5:30am ET",
+    "eyebrow": "Event",
+    "slug": "urban-breath-city-science-mit-media-lab-upm",
+    "start_date_text": "December 21, 2026",
+    "start_time_text": "3:30am —"
+   },
+   "registration_deadline": null,
+   "registration_url": null,
+   "score": 0.0,
+   "score_detail": {},
+   "sequence": 0,
+   "series": null,
+   "source": "mit_media_lab",
+   "speaker": null,
+   "start": "2026-12-21T03:30:00-05:00",
+   "status": "CONFIRMED",
+   "title": "URBAN BREATH | City Science – MIT Media Lab × UPM",
+   "topics": [],
+   "uid": "mit_media_lab-urban-breath-city-science-mit-media-lab-upm@harvard-mit-events",
+   "units": [
+    "MIT Media Lab"
+   ],
+   "url": "https://www.media.mit.edu/events/urban-breath-city-science-mit-media-lab-upm/"
+  },
+  "last_seen": "2026-12-18T15:58:22+00:00",
   "sequence": 0
  }
 }
