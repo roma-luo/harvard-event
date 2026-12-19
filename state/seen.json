@@ -47,102 +47,6 @@
   "last_seen": "2026-12-07T23:25:56+00:00",
   "sequence": 1
  },
- "gsd_loeb_library-LibCal-4722-17334259@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "18f89826e0406f42",
-  "event": {
-   "access": "open",
-   "address": "48 Quincy Street, Cambridge, MA 02138",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "Don't have time to come browse for books in the library? Want to do a quick drop-off on the way to Chauhaus? Need last-minute research support? No worries because the library's coming to you. Come visit the second floor outer-tray space if you want some inspiration or help for information and/or design! Drop by anytime for however long from 12-1PM!",
-   "end": "2026-11-18T13:00:00-05:00",
-   "fetched_at": "2026-11-18T18:28:33.233968+00:00",
-   "is_virtual": false,
-   "kind": "social",
-   "location": "Gund 2nd: Outer Tray Collaboration Space",
-   "raw_facets": {
-    "categories": [
-     "Community Event"
-    ],
-    "ics_uid": "LibCal-4722-17334259",
-    "ics_url": "https://libcal.gsd.harvard.edu/event/17334259",
-    "organizer": "MAILTO:kai_mcginn@gsd.harvard.edu",
-    "status": ""
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": "Community Event",
-   "source": "gsd_loeb_library",
-   "speaker": null,
-   "start": "2026-11-18T12:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "gsdLibrary in the Trays",
-   "topics": [
-    "Community Event"
-   ],
-   "uid": "gsd_loeb_library-LibCal-4722-17334259@harvard-mit-events",
-   "units": [
-    "Frances Loeb Library"
-   ],
-   "url": "https://libcal.gsd.harvard.edu/event/17334259"
-  },
-  "last_seen": "2026-11-18T18:28:38+00:00",
-  "sequence": 0
- },
- "gsd_loeb_library-LibCal-4722-17707455@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "1a17fc29c6ff6c26",
-  "event": {
-   "access": "open",
-   "address": "48 Quincy Street, Cambridge, MA 02138",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "Drop in with your writing projects for part of the time or the whole two hours of focused work in community. Library writing staff will be on hand if you have questions or want feedback.",
-   "end": "2026-11-18T15:00:00-05:00",
-   "fetched_at": "2026-11-18T18:28:33.233997+00:00",
-   "is_virtual": false,
-   "kind": "workshop",
-   "location": "Gund 516",
-   "raw_facets": {
-    "categories": [
-     "Writing Services"
-    ],
-    "ics_uid": "LibCal-4722-17707455",
-    "ics_url": "https://libcal.gsd.harvard.edu/event/17707455",
-    "organizer": "MAILTO:apasinella@gsd.harvard.edu",
-    "status": ""
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": "Writing Services",
-   "source": "gsd_loeb_library",
-   "speaker": null,
-   "start": "2026-11-18T13:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Write Now Wednesdays",
-   "topics": [
-    "Writing Services"
-   ],
-   "uid": "gsd_loeb_library-LibCal-4722-17707455@harvard-mit-events",
-   "units": [
-    "Frances Loeb Library"
-   ],
-   "url": "https://libcal.gsd.harvard.edu/event/17707455"
-  },
-  "last_seen": "2026-11-18T18:28:38+00:00",
-  "sequence": 0
- },
  "gsd_loeb_library-LibCal-4722-18006929@harvard-mit-events": {
   "calendar": "all",
   "content_hash": "4e047846723778db",
@@ -581,7 +485,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Art Museums will be closed on Christmas Eve.",
    "end": "2026-12-24T17:00:00-05:00",
-   "fetched_at": "2026-12-18T15:58:18.341920+00:00",
+   "fetched_at": "2026-12-19T15:14:18.540033+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -613,7 +517,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4124"
   },
-  "last_seen": "2026-12-18T15:58:22+00:00",
+  "last_seen": "2026-12-19T15:14:21+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4125@harvard-mit-events": {
@@ -628,7 +532,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Art Museums will be closed on Christmas Day.",
    "end": "2026-12-25T17:00:00-05:00",
-   "fetched_at": "2026-12-18T15:58:18.342042+00:00",
+   "fetched_at": "2026-12-19T15:14:18.540198+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -660,7 +564,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4125"
   },
-  "last_seen": "2026-12-18T15:58:22+00:00",
+  "last_seen": "2026-12-19T15:14:21+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4126@harvard-mit-events": {
@@ -675,7 +579,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Art Museums will be closed on New Year’s Day.",
    "end": "2027-01-01T17:00:00-05:00",
-   "fetched_at": "2026-12-18T15:58:18.342153+00:00",
+   "fetched_at": "2026-12-19T15:14:18.540374+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -707,7 +611,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4126"
   },
-  "last_seen": "2026-12-18T15:58:22+00:00",
+  "last_seen": "2026-12-19T15:14:21+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4138@harvard-mit-events": {
@@ -1241,70 +1145,6 @@
   },
   "last_seen": "2026-12-10T00:24:39+00:00",
   "sequence": 0
- },
- "harvard_art_museums-4197@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "7a8fb7b344c962fc",
-  "event": {
-   "access": "open",
-   "address": "32 Quincy Street & 24 Quincy Street, Cambridge, MA",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "Join curators for a tour of two connected exhibitions, beginning at the Harvard Art Museums and ending at the Carpenter Center for Visual Arts",
-   "end": "2026-11-18T13:00:00-05:00",
-   "fetched_at": "2026-11-18T18:28:32.449804+00:00",
-   "is_virtual": false,
-   "kind": "social",
-   "location": "Harvard Art Museums",
-   "raw_facets": {
-    "event_type": "Tour",
-    "exhibition_id": 6696,
-    "info": [
-     {
-      "label": "How to join",
-      "value": "Check in at the Visitor Services desk; space is limited."
-     },
-     {
-      "label": "Fee",
-      "value": "This is a free event."
-     },
-     {
-      "label": "Accessibility accommodations",
-      "value": "If you would like to request accommodations for your visit, please contact Visitor Services at <a href=\"mailto:am_register@harvard.edu\">am_register@harvard.edu</a> or 617-495-9400. For more details about accommodations at the museums, please see the <a href=\"https://harvardartmuseums.org/visit/accessibility/museum-access\">Accessibility</a> page.\n"
-     },
-     {
-      "label": "General info",
-      "value": "The <a href=\"/visit\">museum visit page</a> has general guidelines for your visit."
-     }
-    ],
-    "participation": 3,
-    "start_time": "12:00 PM",
-    "type": 12
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 1,
-   "series": null,
-   "source": "harvard_art_museums",
-   "speaker": null,
-   "start": "2026-11-18T12:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Multi-Site Exhibition Tour: _Alfonso Ossorio: Line and Lineage_ and _Knowledge Is Myth: Chimeric Continuities_",
-   "topics": [
-    "Tour"
-   ],
-   "uid": "harvard_art_museums-4197@harvard-mit-events",
-   "units": [
-    "Harvard Art Museums"
-   ],
-   "url": "https://harvardartmuseums.org/event/4197"
-  },
-  "last_seen": "2026-11-18T18:28:38+00:00",
-  "sequence": 1
  },
  "harvard_art_museums-4204@harvard-mit-events": {
   "calendar": "all",
@@ -2669,6 +2509,74 @@
   "last_seen": "2026-11-30T22:58:35+00:00",
   "sequence": 0
  },
+ "harvard_art_museums-4304@harvard-mit-events": {
+  "calendar": "all",
+  "content_hash": "629239039303b86c",
+  "event": {
+   "access": "open",
+   "address": "32 Quincy Street, Cambridge, MA",
+   "all_day": false,
+   "alt_urls": [],
+   "campus": "cambridge_harvard",
+   "cancelled_marker": null,
+   "description": "Join us for Second Saturdays Story Time, where local librarians read stories in the galleries!",
+   "end": "2027-01-09T11:30:00-05:00",
+   "fetched_at": "2026-12-19T15:14:18.540574+00:00",
+   "is_virtual": false,
+   "kind": "social",
+   "location": "Harvard Art Museums",
+   "raw_facets": {
+    "event_type": "Special Event",
+    "exhibition_id": null,
+    "info": [
+     {
+      "label": "How to join",
+      "value": "Registration not required, but space is limited; check in at the Visitor Services desk."
+     },
+     {
+      "label": "Fee",
+      "value": "This is a free event."
+     },
+     {
+      "label": "Age restrictions",
+      "value": "Ages 3 to 7. Caregivers must be present with their children."
+     },
+     {
+      "label": "Accessibility accommodations",
+      "value": "If you would like to request accommodations for your visit, please contact Visitor Services at <a href=\"mailto:am_register@harvard.edu\">am_register@harvard.edu</a> or 617-495-9400. For more details about accommodations at the museums, please see the <a href=\"https://harvardartmuseums.org/visit/accessibility/museum-access\">Accessibility</a> page."
+     },
+     {
+      "label": "General info",
+      "value": "The <a href=\"/visit\">museum visit page</a> has general guidelines for your visit."
+     }
+    ],
+    "participation": 3,
+    "start_time": "11:00 AM",
+    "type": 7
+   },
+   "registration_deadline": null,
+   "registration_url": null,
+   "score": 0.0,
+   "score_detail": {},
+   "sequence": 0,
+   "series": null,
+   "source": "harvard_art_museums",
+   "speaker": null,
+   "start": "2027-01-09T11:00:00-05:00",
+   "status": "CONFIRMED",
+   "title": "Second Saturdays Story Time",
+   "topics": [
+    "Special Event"
+   ],
+   "uid": "harvard_art_museums-4304@harvard-mit-events",
+   "units": [
+    "Harvard Art Museums"
+   ],
+   "url": "https://harvardartmuseums.org/event/4304"
+  },
+  "last_seen": "2026-12-19T15:14:21+00:00",
+  "sequence": 0
+ },
  "harvard_gsd-2683529@harvard-mit-events": {
   "calendar": "priority",
   "content_hash": "38a78393517204bd",
@@ -2760,7 +2668,7 @@
    "cancelled_marker": null,
    "description": "J-Term is a period on campus between the fall and spring semesters that allows students to engage in unique academic and extracurricular activities. This concept provides an opportunity for learning experiences that differ from regular course offerings. In the same spirit, the GSD Alumni Council invites you to participate in J-Term Regional Gatherings, extending this [...]",
    "end": "2027-01-07T18:00:00-05:00",
-   "fetched_at": "2026-12-18T15:58:16.029560+00:00",
+   "fetched_at": "2026-12-19T15:14:16.648226+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": null,
@@ -2810,7 +2718,7 @@
    ],
    "url": "https://www.gsd.harvard.edu/event/gsd-j-term-regional-gatherings-2027/"
   },
-  "last_seen": "2026-12-18T15:58:22+00:00",
+  "last_seen": "2026-12-19T15:14:21+00:00",
   "sequence": 1
  },
  "harvard_hbs-41775723018740@harvard-mit-events": {
@@ -4374,72 +4282,6 @@
    "url": "https://events.seas.harvard.edu/event/ai-political-freedom"
   },
   "last_seen": "2026-11-19T18:43:00+00:00",
-  "sequence": 0
- },
- "harvard_seas-54445797678674@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "f84408956519b89b",
-  "event": {
-   "access": "check",
-   "address": "1557 Massachusetts Avenue, Cambridge, MA, 02138",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "Who do we become when we take advice from machines? Drawing on insights from BKC Fellow Amelia Miller's research at the Berkman Klein Center and her human-AI relationship coaching practice, this workshop explores how talking to chatbots impacts our capacity to connect with real people. This session is interactive and practical: participants will leave with a better understanding of LLMs’ personality defaults, how to override them, and how to think about when we should and shouldn’t lean on AI for advice. Please note this workshop is in-person only and specific for those with a Harvard ID. Facilitator: Amelia Miller is a researcher, designer, and writer focused on how technology shapes human connection. Learn more about her work in The New York Times, or read about her human-AI relationship coaching in The New Yorker, Bloomberg, NPR or the BKC’s 3 Question series. RSVP",
-   "end": "2026-11-18T18:30:00-05:00",
-   "fetched_at": "2026-11-18T18:28:37.204976+00:00",
-   "is_virtual": false,
-   "kind": "workshop",
-   "location": "Room 5th Floor",
-   "raw_facets": {
-    "all_facet_values": [
-     "Berkman Klein Center for Internet and Society",
-     "Training / Workshop"
-    ],
-    "departments": [],
-    "experience": "inperson",
-    "filters": {
-     "event_research_centers_intiatives": [
-      {
-       "id": 30973320228589,
-       "name": "Berkman Klein Center for Internet and Society"
-      }
-     ],
-     "event_types": [
-      {
-       "id": 30342705746264,
-       "name": "Training / Workshop"
-      }
-     ]
-    },
-    "free": false,
-    "has_register": false,
-    "keywords": [],
-    "private": false,
-    "recurring": false
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "harvard_seas",
-   "speaker": null,
-   "start": "2026-11-18T17:30:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Is Your Relationship With AI Healthy?",
-   "topics": [
-    "Berkman Klein Center for Internet and Society"
-   ],
-   "uid": "harvard_seas-54445797678674@harvard-mit-events",
-   "units": [
-    "Berkman Klein Center for Internet and Society"
-   ],
-   "url": "https://events.seas.harvard.edu/event/is-your-relationship-with-ai-healthy"
-  },
-  "last_seen": "2026-11-18T18:28:38+00:00",
   "sequence": 0
  },
  "harvard_seas-54507055608141@harvard-mit-events": {
@@ -6720,7 +6562,7 @@
    "cancelled_marker": null,
    "description": "Ever wanted a pair of tailored formal pants, or wondered how the fit differs to off-the-rack? This 4-week IAP activity is for you. We'll explore how 2D patterns affect garment silhouette, draft patterns, and sew formal pants. Whether you prefer a crisp, structured tuxedo look or fluid, high-movement dance pants, we've got you covered. NOTE: To fit within 4 weeks, we will not be covering pockets or belt loops. Most fabric provided will be black. Schedule Week 1 Evaluate textile properties and analyze how 2D pattern geometry translates into a 3D structure and drapeMeasure 10 anatomical metrics and formulate a personalized pattern from scratchWeek 2 Customize design, select fabric, and add mark stitch and basting linesCut fabric panels, plan order of operations, learn and practice sewingWeek 3 Serge, sew, and stitch fabric panels to craft the final garmentInstall zipper, waistband, and any custom design choicesWeek 4 Diagnose fit and drape anomalies in a live fittingMake alterations, stitch hooks, closures, and complete formal pants\"",
    "end": "2027-01-04T12:00:00-05:00",
-   "fetched_at": "2026-12-18T15:58:20.711061+00:00",
+   "fetched_at": "2026-12-19T15:14:20.586285+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building 41, Room W41-1402 for the first 2 sessions; Metropolis makerspace for the remaining sessions.",
@@ -6823,7 +6665,7 @@
    ],
    "url": "https://calendar.mit.edu/event/pattern-to-prom-make-your-own-formal-pants"
   },
-  "last_seen": "2026-12-18T15:58:22+00:00",
+  "last_seen": "2026-12-19T15:14:21+00:00",
   "sequence": 0
  },
  "mit_all-54604838248279@harvard-mit-events": {
@@ -7287,7 +7129,7 @@
    "cancelled_marker": null,
    "description": "In these polarized times, what does it mean to hold a constructive dialogue? This professional development certificate program includes four workshop sessions on \"disagreeing well,” designed to equip you with skills of empathic intelligence for both listening to and speaking with others. We’ll meet over a catered lunch every week, because dialogue is always better over a shared meal. Each session will include both lecture and interactive activities drawing from research-based curricula. Instructors: Nathan Barczi, Nate Otey, and Katie Cist, of the Octet Collaborative This workshop may be taken on its own, or as part of the Dialogue and Collaboration Certificate for graduate students from Career Advising & Professional Development. To earn the certificate, participants also complete the Perspectives curriculum from the Constructive Dialogue Institute. To earn the certificate, please apply here by December 11. There is no application deadline to just participate in the workshop on its own.",
    "end": "2027-01-06T13:00:00-05:00",
-   "fetched_at": "2026-12-18T15:58:20.711620+00:00",
+   "fetched_at": "2026-12-19T15:14:20.587099+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building W11, Room Main Dining Room",
@@ -7395,7 +7237,7 @@
    "units": [],
    "url": "https://calendar.mit.edu/event/disagreeing-well-8296"
   },
-  "last_seen": "2026-12-18T15:58:22+00:00",
+  "last_seen": "2026-12-19T15:14:21+00:00",
   "sequence": 0
  },
  "mit_all-54708605460663@harvard-mit-events": {
@@ -7723,7 +7565,7 @@
    "cancelled_marker": null,
    "description": "Join QuesTek’s ICME experts at SRG 2027 for a two-day workshop featuring the award-winning ICMD® materials design and engineering software. This workshop will provide valuable insights into how the ICMD® platform and Materials by Design® technology can be utilized to design, develop, and deploy materials. During the workshop, attendees will receive an overview of ICME methodologies, engage with ICME experts, view software demonstrations and gain hands-on experience with ICMD®. We will showcase material models that can be leveraged across any industry that requires high-performance alloys. Engineers will see how they can overcome materials challenges, optimize existing alloys and processes, and accelerate deployment of new alloys and processes. QuesTek, a leader in Integrated Computational Materials Engineering (ICME), launched the ICMD® software platform in 2023, ushering in the digital transformation of materials science. The two-day Computational Materials Design Workshop will be on January 6-7, 2027. This short course is hosted by the MIT Materials Research Laboratory (MRL). Registration Link: https://www.eventbrite.ie/e/integrated-computational-materials-design-icmd-short-course-tickets-2004667397149?aff=oddtdtcreator&utm_source=hs_email&utm_medium=email&_hsenc=p2ANqtz--4U_CZf-l1oXdJ2Do9sQqOKvLMW_3CIqNKJRKXZUmMJp6KykjN9b3LQBXSbJejUkeEFYhY",
    "end": "2027-01-06T17:00:00-05:00",
-   "fetched_at": "2026-12-18T15:58:20.711461+00:00",
+   "fetched_at": "2026-12-19T15:14:20.586860+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building 4, Room 013",
@@ -7811,7 +7653,7 @@
    ],
    "url": "https://calendar.mit.edu/event/integrated-computational-materials-design-icmd-course"
   },
-  "last_seen": "2026-12-18T15:58:22+00:00",
+  "last_seen": "2026-12-19T15:14:21+00:00",
   "sequence": 0
  },
  "mit_all-54805561688735@harvard-mit-events": {
@@ -7826,7 +7668,7 @@
    "cancelled_marker": null,
    "description": "Think you're funny? Want to learn how to be funny and make people laugh? SHASS and the de Florez Fund for humor invite MIT students, faculty, and staff to join comedian Dan Crohn from Last Comic Standing for the Stand-Up Crash Course! Participants will learn the fundamentals of comedy writing, performance techniques, and how to construct their own stand-up set. Material will be workshopped in a supportive, constructive environment. The course includes eight workshop sessions and concludes with a final graduation performance on January 29. Participants must commit to regular attendance and to the final performance.",
    "end": "2027-01-04T16:00:00-05:00",
-   "fetched_at": "2026-12-18T15:58:20.711203+00:00",
+   "fetched_at": "2026-12-19T15:14:20.586525+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": null,
@@ -7953,7 +7795,7 @@
    ],
    "url": "https://calendar.mit.edu/event/stand-up-comedy-crash-course-2964"
   },
-  "last_seen": "2026-12-18T15:58:22+00:00",
+  "last_seen": "2026-12-19T15:14:21+00:00",
   "sequence": 0
  },
  "mit_building_e14-54655524021592@harvard-mit-events": {
@@ -8114,50 +7956,6 @@
   },
   "last_seen": "2026-11-30T22:58:35+00:00",
   "sequence": 1
- },
- "mit_csail-15104@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "303ccfdc40f4eded",
-  "event": {
-   "access": "check",
-   "address": "32 Vassar Street, Cambridge, MA 02139",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_mit",
-   "cancelled_marker": null,
-   "description": "Speaker: Prashant Pandey (Northeastern) Abstract:GPUs excel at massively parallel computation, but data-intensive workloads still rely on the CPU for memory allocation and fine-grained task scheduling. Operations with unpredictable output sizes, such as string processing, graph kernels, joins, and group-bys, often need extra passes or conservative pre-allocation, and this CPU control path becomes a bottleneck as GPUs get faster and workloads become more dynamic.This talk presents two systems that move these responsibilities onto the G https://www.csail.mit.edu/event/gpu-native-data-management-memory-scheduling-and-beyond",
-   "end": "2026-11-18T14:00:00-05:00",
-   "fetched_at": "2026-11-18T18:28:33.818117+00:00",
-   "is_virtual": true,
-   "kind": "lecture",
-   "location": "32_G882",
-   "raw_facets": {
-    "categories": [],
-    "ics_uid": "15104@csail.mit.edu",
-    "ics_url": "https://mit.zoom.us/j/99186264109",
-    "organizer": "",
-    "status": ""
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "mit_csail",
-   "speaker": "Prashant Pandey (Northeastern)",
-   "start": "2026-11-18T13:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "GPU-Native Data Management: Memory, Scheduling, and Beyond",
-   "topics": [],
-   "uid": "mit_csail-15104@harvard-mit-events",
-   "units": [
-    "MIT CSAIL"
-   ],
-   "url": "https://www.csail.mit.edu/event/gpu-native-data-management-memory-scheduling-and-beyond"
-  },
-  "last_seen": "2026-11-18T18:28:38+00:00",
-  "sequence": 0
  },
  "mit_csail-15111@harvard-mit-events": {
   "calendar": null,
@@ -8377,50 +8175,6 @@
    "url": "https://www.csail.mit.edu/event/gaussian-source-coresets-diffusion-and-flow-matching-alex-kokot"
   },
   "last_seen": "2026-11-19T18:43:00+00:00",
-  "sequence": 0
- },
- "mit_csail-15121@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "22d8818f9da52031",
-  "event": {
-   "access": "check",
-   "address": "32 Vassar Street, Cambridge, MA 02139",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_mit",
-   "cancelled_marker": null,
-   "description": "Speaker: Hidenori Tanaka (Harvard University and NTT Research) Abstract: In physics, \"more is different\" expresses the idea that interactions among many components can give rise to collective behaviors that cannot be understood by studying individual components alone. As AI alignment extends from individual agents to multi-agent systems, we must revisit a fundamental question. What does it mean for a collective of AI agents to be aligned? To explore this question, we present two lines of research that lay the groundwork for a sociology and ecology of AI age https://www.csail.mit.edu/event/more-different-alignment-sociology-and-ecology-ai-agents",
-   "end": "2026-11-18T16:00:00-05:00",
-   "fetched_at": "2026-11-18T18:28:33.818217+00:00",
-   "is_virtual": true,
-   "kind": "lecture",
-   "location": "32_G882",
-   "raw_facets": {
-    "categories": [],
-    "ics_uid": "15121@csail.mit.edu",
-    "ics_url": "https://mit.zoom.us/j/91657947921",
-    "organizer": "",
-    "status": ""
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "mit_csail",
-   "speaker": "Hidenori Tanaka (Harvard University and NTT Research)",
-   "start": "2026-11-18T15:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "More Is Different in Alignment: Sociology and Ecology of AI Agents",
-   "topics": [],
-   "uid": "mit_csail-15121@harvard-mit-events",
-   "units": [
-    "MIT CSAIL"
-   ],
-   "url": "https://www.csail.mit.edu/event/more-different-alignment-sociology-and-ecology-ai-agents"
-  },
-  "last_seen": "2026-11-18T18:28:38+00:00",
   "sequence": 0
  },
  "mit_csail-15122@harvard-mit-events": {
@@ -9711,7 +9465,7 @@
    "cancelled_marker": null,
    "description": "he Nexus of Games and AI III Sony Interactive Entertainment (SIE), the gaming arm of Sony and the powerhouse behind PlayStation, is back for a third year of IAP (MIT's Independent Activities Period). Curious about the future of games with AI? SIE, as a member of CSAIL Alliances, is offering a month-long, for-credit (3 credits) IAP course, The Nexus of Games and AI, 6.S918. Learn from the best and win awesome prizes! Whether you're a gamer, a creator, a technologist, or simply curious, this https://www.csail.mit.edu/event/mit-iap-nexus-games-and-ai-iii-sony-interactive-entertainment",
    "end": "2027-01-04T16:00:00-05:00",
-   "fetched_at": "2026-12-18T15:58:19.602301+00:00",
+   "fetched_at": "2026-12-19T15:14:19.539496+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "TBD",
@@ -9740,7 +9494,7 @@
    ],
    "url": "https://www.csail.mit.edu/event/mit-iap-nexus-games-and-ai-iii-sony-interactive-entertainment"
   },
-  "last_seen": "2026-12-18T15:58:22+00:00",
+  "last_seen": "2026-12-19T15:14:21+00:00",
   "sequence": 0
  },
  "mit_media_lab-aha-seminar-grace-liu@harvard-mit-events": {
@@ -10295,7 +10049,7 @@
    "cancelled_marker": null,
    "description": "What if we could experience the city through its traces, rhythms, and transformations?On Monday, December 21, we'll present Urban...",
    "end": "2026-12-21T05:30:00-05:00",
-   "fetched_at": "2026-12-18T15:58:20.068925+00:00",
+   "fetched_at": "2026-12-19T15:14:19.778363+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "MIT Media Lab (E14)",
@@ -10325,7 +10079,7 @@
    ],
    "url": "https://www.media.mit.edu/events/urban-breath-city-science-mit-media-lab-upm/"
   },
-  "last_seen": "2026-12-18T15:58:22+00:00",
+  "last_seen": "2026-12-19T15:14:21+00:00",
   "sequence": 0
  }
 }
