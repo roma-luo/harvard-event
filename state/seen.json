@@ -485,7 +485,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Art Museums will be closed on Christmas Eve.",
    "end": "2026-12-24T17:00:00-05:00",
-   "fetched_at": "2026-12-19T15:14:18.540033+00:00",
+   "fetched_at": "2026-12-20T15:27:58.648049+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -517,7 +517,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4124"
   },
-  "last_seen": "2026-12-19T15:14:21+00:00",
+  "last_seen": "2026-12-20T15:28:02+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4125@harvard-mit-events": {
@@ -532,7 +532,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Art Museums will be closed on Christmas Day.",
    "end": "2026-12-25T17:00:00-05:00",
-   "fetched_at": "2026-12-19T15:14:18.540198+00:00",
+   "fetched_at": "2026-12-20T15:27:58.648165+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -564,7 +564,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4125"
   },
-  "last_seen": "2026-12-19T15:14:21+00:00",
+  "last_seen": "2026-12-20T15:28:02+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4126@harvard-mit-events": {
@@ -579,7 +579,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Art Museums will be closed on New Year’s Day.",
    "end": "2027-01-01T17:00:00-05:00",
-   "fetched_at": "2026-12-19T15:14:18.540374+00:00",
+   "fetched_at": "2026-12-20T15:27:58.648272+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -611,7 +611,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4126"
   },
-  "last_seen": "2026-12-19T15:14:21+00:00",
+  "last_seen": "2026-12-20T15:28:02+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4138@harvard-mit-events": {
@@ -745,70 +745,6 @@
   },
   "last_seen": "2026-12-04T18:29:55+00:00",
   "sequence": 0
- },
- "harvard_art_museums-4144@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "8576c06c87eba0ea",
-  "event": {
-   "access": "open",
-   "address": "32 Quincy Street, Cambridge, MA",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "Discover the materials 19th-century European artists used—both in the studio and outdoors—to record and represent the landscapes around them.",
-   "end": "2026-11-19T13:00:00-05:00",
-   "fetched_at": "2026-11-19T18:42:55.614512+00:00",
-   "is_virtual": false,
-   "kind": "lecture",
-   "location": "Harvard Art Museums",
-   "raw_facets": {
-    "event_type": "Gallery Talk",
-    "exhibition_id": 6562,
-    "info": [
-     {
-      "label": "How to join",
-      "value": "Check in at the Visitor Services desk; space is limited."
-     },
-     {
-      "label": "Fee",
-      "value": "This is a free event."
-     },
-     {
-      "label": "Accessibility accommodations",
-      "value": "If you would like to request accommodations for your visit, please contact Visitor Services at <a href=\"mailto:am_register@harvard.edu\">am_register@harvard.edu</a> or 617-495-9400. For more details about accommodations at the museums, please see the <a href=\"https://harvardartmuseums.org/visit/accessibility/museum-access\">Accessibility</a> page.\n"
-     },
-     {
-      "label": "General info",
-      "value": "The <a href=\"/visit\">museum visit page</a> has general guidelines for your visit."
-     }
-    ],
-    "participation": 3,
-    "start_time": "12:30 PM",
-    "type": 3
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 1,
-   "series": "Gallery Talk",
-   "source": "harvard_art_museums",
-   "speaker": null,
-   "start": "2026-11-19T12:30:00-05:00",
-   "status": "CONFIRMED",
-   "title": "_On Location: Drawing the Outdoors_",
-   "topics": [
-    "Gallery Talk"
-   ],
-   "uid": "harvard_art_museums-4144@harvard-mit-events",
-   "units": [
-    "Harvard Art Museums"
-   ],
-   "url": "https://harvardartmuseums.org/event/4144"
-  },
-  "last_seen": "2026-11-19T18:43:00+00:00",
-  "sequence": 1
  },
  "harvard_art_museums-4154@harvard-mit-events": {
   "calendar": "all",
@@ -1400,70 +1336,6 @@
    "url": "https://harvardartmuseums.org/event/4217"
   },
   "last_seen": "2026-11-22T17:27:30+00:00",
-  "sequence": 1
- },
- "harvard_art_museums-4229@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "347c3b5acdfbea67",
-  "event": {
-   "access": "open",
-   "address": "29 Kirkland Street, Cambridge, MA",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "Recitals are performed on Harvard’s famous 1958 D. A. Flentrop organ, at Adolphus Busch Hall.",
-   "end": "2026-11-19T12:45:00-05:00",
-   "fetched_at": "2026-11-19T18:42:55.614355+00:00",
-   "is_virtual": false,
-   "kind": "social",
-   "location": "Harvard Art Museums",
-   "raw_facets": {
-    "event_type": "Performance",
-    "exhibition_id": null,
-    "info": [
-     {
-      "label": "How to join",
-      "value": "Drop in."
-     },
-     {
-      "label": "Fee",
-      "value": "This is a free event."
-     },
-     {
-      "label": "Where to go",
-      "value": "Adolphus Busch Hall, 29 Kirkland Street, Cambridge"
-     },
-     {
-      "label": "Accessibility accommodations",
-      "value": "If you would like to request accommodations for your visit, please contact Visitor Services at <a href=\"mailto:am_register@harvard.edu\">am_register@harvard.edu</a> or 617-495-9400. For more details about accommodations at the museums, please see the <a href=\"https://harvardartmuseums.org/visit/accessibility/museum-access\">Accessibility</a> page.\n"
-     }
-    ],
-    "participation": 3,
-    "start_time": "12:15 PM",
-    "type": 2
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 1,
-   "series": null,
-   "source": "harvard_art_museums",
-   "speaker": null,
-   "start": "2026-11-19T12:15:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Midday Organ Recital: Louise Mundinger",
-   "topics": [
-    "Performance"
-   ],
-   "uid": "harvard_art_museums-4229@harvard-mit-events",
-   "units": [
-    "Harvard Art Museums"
-   ],
-   "url": "https://harvardartmuseums.org/event/4229"
-  },
-  "last_seen": "2026-11-19T18:43:00+00:00",
   "sequence": 1
  },
  "harvard_art_museums-4246@harvard-mit-events": {
@@ -2521,7 +2393,7 @@
    "cancelled_marker": null,
    "description": "Join us for Second Saturdays Story Time, where local librarians read stories in the galleries!",
    "end": "2027-01-09T11:30:00-05:00",
-   "fetched_at": "2026-12-19T15:14:18.540574+00:00",
+   "fetched_at": "2026-12-20T15:27:58.648407+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -2574,7 +2446,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4304"
   },
-  "last_seen": "2026-12-19T15:14:21+00:00",
+  "last_seen": "2026-12-20T15:28:02+00:00",
   "sequence": 0
  },
  "harvard_gsd-2683529@harvard-mit-events": {
@@ -2668,7 +2540,7 @@
    "cancelled_marker": null,
    "description": "J-Term is a period on campus between the fall and spring semesters that allows students to engage in unique academic and extracurricular activities. This concept provides an opportunity for learning experiences that differ from regular course offerings. In the same spirit, the GSD Alumni Council invites you to participate in J-Term Regional Gatherings, extending this [...]",
    "end": "2027-01-07T18:00:00-05:00",
-   "fetched_at": "2026-12-19T15:14:16.648226+00:00",
+   "fetched_at": "2026-12-20T15:27:56.484442+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": null,
@@ -2718,7 +2590,7 @@
    ],
    "url": "https://www.gsd.harvard.edu/event/gsd-j-term-regional-gatherings-2027/"
   },
-  "last_seen": "2026-12-19T15:14:21+00:00",
+  "last_seen": "2026-12-20T15:28:02+00:00",
   "sequence": 1
  },
  "harvard_hbs-41775723018740@harvard-mit-events": {
@@ -3215,109 +3087,6 @@
   "last_seen": "2026-11-20T18:04:00+00:00",
   "sequence": 1
  },
- "harvard_seas-53798844781164@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "e53a9ae14719ce2c",
-  "event": {
-   "access": "open",
-   "address": "150 Western Avenue, Boston, MA, 02134",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "PLEASE NOTE THE ROOM CHANGE TO SEC 1.413 FOR THIS TALK Title: Learning Structured Models of a Dynamic World from Video Speaker: Qianqian Wang, Assistant Professor of Computer Science at Harvard SEAS Abstract: To act in the physical world, an AI system first has to perceive it: to recover from video where things are, how they move, and what may happen next. All of this must be inferred from incomplete evidence, as viewpoints change and objects move in and out of view. In this talk, I will present our work on learning structured models of a dynamic world. A central question is how to represent both what persists and what changes, building models that connect observations over time and support reasoning about what is hidden. I will first show how a stream of partial observations can be integrated into a persistent state, reconstructing a scene online and inferring geometry that has not yet been seen. I will then turn to motion: how to track points densely through occlusion, and how to recover dense 3D motion from a single camera by estimating rotations and translations at each point. I will close with a brief look at where this leads, from estimating motion to generating it, across scenes, people, and robots. Together, these works explore how structured representations of geometry and motion can help AI systems perceive, anticipate, and eventually act in a changing physical world. The Computer Science Colloquium Series will be held weekly on Thursdays at 2:30pm in SEC LL2.224. There will be refreshments before the talk at 2:15pm.",
-   "end": "2026-11-19T15:30:00-05:00",
-   "fetched_at": "2026-11-19T18:42:59.770981+00:00",
-   "is_virtual": false,
-   "kind": "lecture",
-   "location": "Science and Engineering Complex (SEC), Room 1.413",
-   "raw_facets": {
-    "all_facet_values": [
-     "Computer Science",
-     "Computer Science Lecture Series",
-     "Academic Areas",
-     "Computer Science",
-     "General Public",
-     "Harvard Community",
-     "SEAS Community",
-     "Colloquia / Seminar / Lecture"
-    ],
-    "departments": [],
-    "experience": "inperson",
-    "filters": {
-     "event_academics": [
-      {
-       "id": 30972648855535,
-       "name": "Computer Science"
-      }
-     ],
-     "event_lecture_other_series": [
-      {
-       "id": 30342718139330,
-       "name": "Computer Science Lecture Series"
-      }
-     ],
-     "event_organization": [
-      {
-       "id": 144066,
-       "name": "Academic Areas"
-      },
-      {
-       "id": 144068,
-       "name": "Computer Science"
-      }
-     ],
-     "event_target_audience": [
-      {
-       "id": 30342713163845,
-       "name": "General Public"
-      },
-      {
-       "id": 31159497714108,
-       "name": "Harvard Community"
-      },
-      {
-       "id": 31159499317000,
-       "name": "SEAS Community"
-      }
-     ],
-     "event_types": [
-      {
-       "id": 30342705740552,
-       "name": "Colloquia / Seminar / Lecture"
-      }
-     ]
-    },
-    "free": false,
-    "has_register": false,
-    "keywords": [],
-    "private": false,
-    "recurring": false
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 1,
-   "series": "Computer Science Lecture Series",
-   "source": "harvard_seas",
-   "speaker": null,
-   "start": "2026-11-19T14:30:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Learning Structured Models of a Dynamic World from Video",
-   "topics": [
-    "Computer Science"
-   ],
-   "uid": "harvard_seas-53798844781164@harvard-mit-events",
-   "units": [
-    "Academic Areas",
-    "Computer Science"
-   ],
-   "url": "https://events.seas.harvard.edu/event/computer-science-colloquium-series-qianqian-wang-harvard-seas"
-  },
-  "last_seen": "2026-11-19T18:43:00+00:00",
-  "sequence": 1
- },
  "harvard_seas-53798856771528@harvard-mit-events": {
   "calendar": "all",
   "content_hash": "3387b538a533e45f",
@@ -3467,100 +3236,6 @@
   },
   "last_seen": "2026-11-20T18:04:00+00:00",
   "sequence": 0
- },
- "harvard_seas-53973941907153@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "4af11260c7dbbdd2",
-  "event": {
-   "access": "check",
-   "address": "150 Western Avenue, Boston, MA, 02134",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "Jessica Stark (Massachusetts Institute of Technology) Dr. Jessica Stark is an Assistant Professor in the departments of Biological and Chemical Engineering and an intramural member of the Koch Institute for Integrative Cancer Research at MIT. The Stark Lab is developing biological technologies to realize the largely untapped potential of glycans for immunological discovery and immunotherapy. The lab’s work has been recognized with the Burroughs Wellcome Fund Career Award at the Scientific Interface, the Society for Immunotherapy of Cancer Rosenberg Scholar Award, a V Scholar Award from The V Foundation, and a Pershing Square Sohn Cancer Prize. Jessica’s postdoctoral work with Prof. Carolyn Bertozzi at Stanford University established a new class of protein therapeutics that makes it possible to target glycans for cancer immunotherapy. This technology is in translation to the clinic via her co-founded company, Valora Therapeutics. During her PhD with Prof. Michael Jewett at Northwestern University, Jessica developed cell-free technologies for protein therapeutic and vaccine production that promise to enable portable and personalized medicine. Previously, she received her B.S. in Chemical and Biomolecular Engineering from Cornell University and worked at Genentech, Inc. in process development and research and development roles. The Stark Lab is working to train the next generation of scientists and engineers through mentoring, outreach, and service activities. To support this work, Jessica co-developed and commercialized BioBits® educational kits that promise to increase access to high-quality biology education by facilitating hands-on learning.",
-   "end": "2026-11-19T17:30:00-05:00",
-   "fetched_at": "2026-11-17T18:49:22.810058+00:00",
-   "is_virtual": false,
-   "kind": "lecture",
-   "location": "Science and Engineering Complex (SEC), Room 1.413",
-   "raw_facets": {
-    "all_facet_values": [
-     "Bioengineering",
-     "Topics in Bioengineering",
-     "Academic Areas",
-     "Bioengineering",
-     "SEAS Community",
-     "Colloquia / Seminar / Lecture"
-    ],
-    "departments": [],
-    "experience": "inperson",
-    "filters": {
-     "event_academics": [
-      {
-       "id": 30972647357149,
-       "name": "Bioengineering"
-      }
-     ],
-     "event_lecture_other_series": [
-      {
-       "id": 30342718152607,
-       "name": "Topics in Bioengineering"
-      }
-     ],
-     "event_organization": [
-      {
-       "id": 144066,
-       "name": "Academic Areas"
-      },
-      {
-       "id": 144069,
-       "name": "Bioengineering"
-      }
-     ],
-     "event_target_audience": [
-      {
-       "id": 31159499317000,
-       "name": "SEAS Community"
-      }
-     ],
-     "event_types": [
-      {
-       "id": 30342705740552,
-       "name": "Colloquia / Seminar / Lecture"
-      }
-     ]
-    },
-    "free": false,
-    "has_register": false,
-    "keywords": [],
-    "private": false,
-    "recurring": false
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 1,
-   "series": "Topics in Bioengineering",
-   "source": "harvard_seas",
-   "speaker": null,
-   "start": "2026-11-19T16:30:00-05:00",
-   "status": "CANCELLED",
-   "title": "Learning from glycobiology to engineer immunity",
-   "topics": [
-    "Bioengineering"
-   ],
-   "uid": "harvard_seas-53973941907153@harvard-mit-events",
-   "units": [
-    "Academic Areas",
-    "Bioengineering"
-   ],
-   "url": "https://events.seas.harvard.edu/event/learning-from-glycobiology-to-engineer-immunity"
-  },
-  "ghost": true,
-  "last_seen": "2026-11-17T18:49:23+00:00",
-  "sequence": 1
  },
  "harvard_seas-54072458134372@harvard-mit-events": {
   "calendar": null,
@@ -3973,72 +3648,6 @@
   "last_seen": "2026-11-20T18:04:00+00:00",
   "sequence": 0
  },
- "harvard_seas-54303761065434@harvard-mit-events": {
-  "calendar": null,
-  "content_hash": "dd89432df990e28d",
-  "event": {
-   "access": "check",
-   "address": "1557 Massachusetts Avenue, Cambridge, MA, 02138",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "As AI becomes increasingly embedded in our lives, it has taken on roles as a therapist, a friend, even a lover. When we allow AI systems into our communities and our closest circles, what happens to our agency, our inner lives, and our ability to form relationships with other people? Join MIT professor and author Sherry Turkle and podcaster and tech & culture critic Bridget Todd for a conversation about what we gain and lose when we delegate acts of attention and companionship to systems designed to be available and responsive in our times of need. What does the evidence show about human-AI relationships? What about human-AI emotional reliance? Where do we draw the line? Is there even a line to be drawn? Moderated by Dean Sean Kelly, Turkle and Todd will bring their personal experiences and research findings to bear on an emerging field with little consensus — and very high stakes. This conversation will consider how engagement with AI is reshaping what we expect from friendship, family, and community, and what responsibilities belong to technology companies, public institutions, and each of us as users of technology and creatures of belonging. In-person RSVP Zoom RSVP",
-   "end": "2026-11-19T18:30:00-05:00",
-   "fetched_at": "2026-11-19T18:42:59.771295+00:00",
-   "is_virtual": true,
-   "kind": "lecture",
-   "location": "Lewis Hall, Room 5th floor",
-   "raw_facets": {
-    "all_facet_values": [
-     "Berkman Klein Center for Internet and Society",
-     "Colloquia / Seminar / Lecture"
-    ],
-    "departments": [],
-    "experience": "hybrid",
-    "filters": {
-     "event_research_centers_intiatives": [
-      {
-       "id": 30973320228589,
-       "name": "Berkman Klein Center for Internet and Society"
-      }
-     ],
-     "event_types": [
-      {
-       "id": 30342705740552,
-       "name": "Colloquia / Seminar / Lecture"
-      }
-     ]
-    },
-    "free": false,
-    "has_register": false,
-    "keywords": [],
-    "private": false,
-    "recurring": false
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "harvard_seas",
-   "speaker": null,
-   "start": "2026-11-19T17:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Crutch or Catalyst? How AI Is Changing the Ways We Relate",
-   "topics": [
-    "Berkman Klein Center for Internet and Society"
-   ],
-   "uid": "harvard_seas-54303761065434@harvard-mit-events",
-   "units": [
-    "Berkman Klein Center for Internet and Society"
-   ],
-   "url": "https://events.seas.harvard.edu/event/crutch-or-catalyst-how-ai-is-changing-the-ways-we-relate"
-  },
-  "last_seen": "2026-11-19T18:43:00+00:00",
-  "sequence": 0
- },
  "harvard_seas-54373764799098@harvard-mit-events": {
   "calendar": null,
   "content_hash": "65b29f7f401b215f",
@@ -4083,205 +3692,6 @@
    "url": "https://events.seas.harvard.edu/event/calling-all-harvard-student-founders-apply-for-the-2027-presidents-innovation-challenge-today"
   },
   "last_seen": "2026-12-08T21:37:10+00:00",
-  "sequence": 0
- },
- "harvard_seas-54444912303259@harvard-mit-events": {
-  "calendar": null,
-  "content_hash": "8acde0631135d71a",
-  "event": {
-   "access": "restricted",
-   "address": "33 Oxford Street, Cambridge, MA, 02138",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "Harvard Widely Applied Mathematics Seminar Thursday, November 19 3:00 - 4:00PM Maxwell Dworkin 119 \"Mechanical Screening: From Metamaterials to Anomalous Mechanics in Disordered Solids\" Professor Michael Moshe Hebrew University Abstract: Defects play a central role in understanding crystalline materials, from plasticity and melting to self-assembly. In disordered solids such as glasses, however, the absence of crystalline order makes conventional definitions of structural defects inapplicable. Several alternative notions of defects have therefore been proposed to extend defect-based descriptions to disordered solids. This raises the question of whether defects can provide a useful description of mechanics in the absence of an ordered reference structure. In this talk, I will introduce an order-independent definition of defects and show how these defects emerge in disordered solids. Interpreting them as geometric charges extends the analogy between mechanics and electromagnetism and provides a framework for describing mechanical screening. I will illustrate this framework through two examples: nonlinear screening in perforated metamaterials, with parallels to nonlinear optics, and a hierarchy of screening regimes in glasses, analogous to those associated with two-dimensional crystal melting. The latter illustrates a sequential breakdown of geometric conservation laws. Drawing on experiments and numerical simulations, I will discuss how this hierarchy predicts anomalous mechanical responses and suggests a possible new state of matter in three-dimensional glasses. Evidence will include simulations of model Cu–Zr metallic glasses and various tabletop experiments on disordered granular assemblies. Bio: Michael Moshe is an Associate Professor at the Racah Institute of Physics at the Hebrew University of Jerusalem, where he also received his Ph.D. in Physics. His research explores the interplay between geometry and mechanics in a broad range of physical systems and phenom…",
-   "end": "2026-11-19T16:00:00-05:00",
-   "fetched_at": "2026-11-19T18:42:59.771167+00:00",
-   "is_virtual": false,
-   "kind": "lecture",
-   "location": "Maxwell Dworkin, Room MD 119",
-   "raw_facets": {
-    "all_facet_values": [
-     "Applied Mathematics",
-     "Widely Applied Mathematics Seminars",
-     "Academic Areas",
-     "Applied Mathematics",
-     "Alumni",
-     "Faculty",
-     "General Public",
-     "Graduate Students",
-     "Researchers / Postdocs",
-     "Staff",
-     "Undergraduate Students",
-     "Harvard Community",
-     "SEAS Community",
-     "Colloquia / Seminar / Lecture"
-    ],
-    "departments": [],
-    "experience": "inperson",
-    "filters": {
-     "event_academics": [
-      {
-       "id": 30972643721220,
-       "name": "Applied Mathematics"
-      }
-     ],
-     "event_lecture_other_series": [
-      {
-       "id": 30342718153145,
-       "name": "Widely Applied Mathematics Seminars"
-      }
-     ],
-     "event_organization": [
-      {
-       "id": 144066,
-       "name": "Academic Areas"
-      },
-      {
-       "id": 144074,
-       "name": "Applied Mathematics"
-      }
-     ],
-     "event_target_audience": [
-      {
-       "id": 30342713159047,
-       "name": "Alumni"
-      },
-      {
-       "id": 30342713163767,
-       "name": "Faculty"
-      },
-      {
-       "id": 30342713163845,
-       "name": "General Public"
-      },
-      {
-       "id": 30342713164233,
-       "name": "Graduate Students"
-      },
-      {
-       "id": 30342713165957,
-       "name": "Researchers / Postdocs"
-      },
-      {
-       "id": 30342713166237,
-       "name": "Staff"
-      },
-      {
-       "id": 30342713167364,
-       "name": "Undergraduate Students"
-      },
-      {
-       "id": 31159497714108,
-       "name": "Harvard Community"
-      },
-      {
-       "id": 31159499317000,
-       "name": "SEAS Community"
-      }
-     ],
-     "event_types": [
-      {
-       "id": 30342705740552,
-       "name": "Colloquia / Seminar / Lecture"
-      }
-     ]
-    },
-    "free": false,
-    "has_register": false,
-    "keywords": [],
-    "private": false,
-    "recurring": false
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": "Widely Applied Mathematics Seminars",
-   "source": "harvard_seas",
-   "speaker": null,
-   "start": "2026-11-19T15:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Mechanical Screening: From Metamaterials to Anomalous Mechanics in Disordered Solids",
-   "topics": [
-    "Applied Mathematics"
-   ],
-   "uid": "harvard_seas-54444912303259@harvard-mit-events",
-   "units": [
-    "Academic Areas",
-    "Applied Mathematics"
-   ],
-   "url": "https://events.seas.harvard.edu/event/mechanical-screening-from-metamaterials-to-anomalous-mechanics-in-disordered-solids"
-  },
-  "last_seen": "2026-11-19T18:43:00+00:00",
-  "sequence": 0
- },
- "harvard_seas-54445537849303@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "88a6aee9e019bd4c",
-  "event": {
-   "access": "check",
-   "address": "1557 Massachusetts Avenue, Lexington, MA, 02420",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "The present moment is defined by both the emergence of powerful artificial intelligence and a deepening crisis of liberal democracy. Must they be opposing forces? Theoretically, AI could strengthen civic participation, enable more effective governance, and expand citizens' capacity to hold powerful institutions to account. Yet, as we have seen, it can also place unprecedented pressure on democratic institutions, proliferate misinformation, and entrench corporate—and authoritarian—power in ways that prove difficult to reverse. Anthropic researcher and neuroscientist Matt Botvinick examines these possibilities in his new book, AI and Political Freedom: The Risk to Democracy and How to Respond, a subject he never imagined confronting when building his first neural network in the 1990s. Join Botvinick in conversation with Chinmayi Arun, director of the Yale Project on Information and Society, where Botvinick is also a fellow, to explore how AI might alter the balance of power between citizens and the governments that represent them, and which direction those scales might tip. Drawing on perspectives from technology, law, and global governance, the duo will consider the interconnected short- and long-term risks to political freedom, as well as opportunities to harnessing technology for greater public participation. As AI advances amid growing strains on democratic institutions, what will determine whether it becomes an instrument of liberation, subjugation, or both?",
-   "end": "2026-11-19T13:30:00-05:00",
-   "fetched_at": "2026-11-19T18:42:59.770838+00:00",
-   "is_virtual": true,
-   "kind": "workshop",
-   "location": "The Berkman Klein Center for Internet & Society, Room MPR (515)",
-   "raw_facets": {
-    "all_facet_values": [
-     "Berkman Klein Center for Internet and Society",
-     "Training / Workshop"
-    ],
-    "departments": [],
-    "experience": "hybrid",
-    "filters": {
-     "event_research_centers_intiatives": [
-      {
-       "id": 30973320228589,
-       "name": "Berkman Klein Center for Internet and Society"
-      }
-     ],
-     "event_types": [
-      {
-       "id": 30342705746264,
-       "name": "Training / Workshop"
-      }
-     ]
-    },
-    "free": false,
-    "has_register": false,
-    "keywords": [],
-    "private": false,
-    "recurring": false
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "harvard_seas",
-   "speaker": null,
-   "start": "2026-11-19T12:20:00-05:00",
-   "status": "CONFIRMED",
-   "title": "AI & Political Freedom",
-   "topics": [
-    "Berkman Klein Center for Internet and Society"
-   ],
-   "uid": "harvard_seas-54445537849303@harvard-mit-events",
-   "units": [
-    "Berkman Klein Center for Internet and Society"
-   ],
-   "url": "https://events.seas.harvard.edu/event/ai-political-freedom"
-  },
-  "last_seen": "2026-11-19T18:43:00+00:00",
   "sequence": 0
  },
  "harvard_seas-54507055608141@harvard-mit-events": {
@@ -5354,257 +4764,6 @@
   "last_seen": "2026-11-30T22:58:35+00:00",
   "sequence": 0
  },
- "mit_all-54373561658967@harvard-mit-events": {
-  "calendar": null,
-  "content_hash": "82a02e14fe5dfa70",
-  "event": {
-   "access": "restricted",
-   "address": "50 Vassar Street, Cambridge, MA, 02139",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_mit",
-   "cancelled_marker": null,
-   "description": "Curious how to build a career in climate and sustainability? Join us for an evening with practitioners from diverse industries who will share their insights on where the field is headed, what skills matter most, and how they got started. This program begins with a moderated panel discussion on career pathways and practical ways to make an impact, with time for audience questions. It continues with an informal networking reception, during which students can connect with panelists and employers. This panel program is the kick-off event for the The Salata Institute Climate and Sustainability Career Expo, taking place on Friday, November 20. The Salata Institute Climate and Sustainability Career Expo is a collaborative effort across Harvard schools and MIT to connect students and postdocs with organizations focused on climate, sustainability, and the environment. More information about the Expo including participating organizations, time, location can be found on the Expo webpage. MIT students, postdocs and alumni interested in attending should register here. For any questions about the Nov 19 Panel Discussion or Expo on Nov 20, please reach out to MIT Career Advising & Professional Development at hiremit@mit.edu.",
-   "end": "2026-11-19T20:00:00-05:00",
-   "fetched_at": "2026-11-19T18:42:58.625263+00:00",
-   "is_virtual": false,
-   "kind": "workshop",
-   "location": "Building 34, Room Grier Room (34-401), 50 Vassar Street, Cambridge, Massachusetts 02139, United States",
-   "raw_facets": {
-    "all_facet_values": [
-     "Students",
-     "Alumni",
-     "Career Development",
-     "Climate & Sustainability",
-     "School of Engineering (SoE)",
-     "Sloan School of Management (Sloan)",
-     "School of Science",
-     "School of Architecture and Planning (SA+P)",
-     "School of Humanities, Arts, and Social Sciences (SHASS)",
-     "Schwarzman College of Computing",
-     "Workshops/Fairs",
-     "Career Development"
-    ],
-    "departments": [],
-    "experience": "inperson",
-    "filters": {
-     "event_audience": [
-      {
-       "id": 98749,
-       "name": "Students"
-      },
-      {
-       "id": 98750,
-       "name": "Alumni"
-      }
-     ],
-     "event_events_by_interest": [
-      {
-       "id": 102753,
-       "name": "Career Development"
-      },
-      {
-       "id": 38872173453349,
-       "name": "Climate & Sustainability"
-      }
-     ],
-     "event_events_by_school": [
-      {
-       "id": 103363,
-       "name": "School of Engineering (SoE)"
-      },
-      {
-       "id": 103365,
-       "name": "Sloan School of Management (Sloan)"
-      },
-      {
-       "id": 103366,
-       "name": "School of Science"
-      },
-      {
-       "id": 103362,
-       "name": "School of Architecture and Planning (SA+P)"
-      },
-      {
-       "id": 103364,
-       "name": "School of Humanities, Arts, and Social Sciences (SHASS)"
-      },
-      {
-       "id": 32644254173713,
-       "name": "Schwarzman College of Computing"
-      }
-     ],
-     "event_types": [
-      {
-       "id": 103222,
-       "name": "Workshops/Fairs"
-      },
-      {
-       "id": 106275,
-       "name": "Career Development"
-      }
-     ]
-    },
-    "free": false,
-    "has_register": false,
-    "keywords": [
-     "Sustainability",
-     "Climate"
-    ],
-    "private": false,
-    "recurring": false
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "mit_all",
-   "speaker": null,
-   "start": "2026-11-19T18:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Careers in Climate & Sustainability Panel Discussion (in 34-401)",
-   "topics": [
-    "Career Development",
-    "Climate",
-    "Climate & Sustainability",
-    "Sustainability"
-   ],
-   "uid": "mit_all-54373561658967@harvard-mit-events",
-   "units": [
-    "School of Architecture and Planning (SA+P)",
-    "School of Engineering (SoE)",
-    "School of Humanities, Arts, and Social Sciences (SHASS)",
-    "School of Science",
-    "Schwarzman College of Computing",
-    "Sloan School of Management (Sloan)"
-   ],
-   "url": "https://calendar.mit.edu/event/careers-in-climate-sustainability-panel-discussion-in-34-401"
-  },
-  "last_seen": "2026-11-19T18:43:00+00:00",
-  "sequence": 0
- },
- "mit_all-54418502536520@harvard-mit-events": {
-  "calendar": null,
-  "content_hash": "62fbf8e2609816e8",
-  "event": {
-   "access": "open",
-   "address": "222 Memorial Drive, Cambridge, MA, 02142",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_mit",
-   "cancelled_marker": null,
-   "description": "Radius has historically supported MIT students’ ethical self-reflection, partnering over the decades with groups like Science for the People and MIT Students Against War. We are now pleased to support a new initiative called the AI Pause Coalition, which is petitioning for recognition as a student organization and whose leaders are actively involved in Radius programming. Do you have concerns about the speed of AI development? Are you concerned about the environmental footprint, the privacy and surveillance implications, concentration of power, or risks of catastrophic outcomes or extinction? Join us at the AI Pause Coalition’s first meeting to: Discuss recent developments in AI policy in Massachusetts and around the country Discuss the possibility of a pause on new frontier training runs Give your own perspective, hear from the community, and develop a shared understanding of key issues Join working groups to research policy and take action on AI issues Pizza will be provided!",
-   "end": "2026-11-19T19:00:00-05:00",
-   "fetched_at": "2026-11-19T18:42:58.625089+00:00",
-   "is_virtual": false,
-   "kind": "workshop",
-   "location": "Building 10, Room 105",
-   "raw_facets": {
-    "all_facet_values": [
-     "Students",
-     "Academic",
-     "Career Development",
-     "Entrepreneurship",
-     "General",
-     "Climate & Sustainability",
-     "Energy",
-     "Conferences/Seminars/Lectures",
-     "Meetings/Gatherings",
-     "Workshops/Fairs",
-     "Career Development"
-    ],
-    "departments": [
-     "Office of Religious, Spiritual, and Ethical Life"
-    ],
-    "experience": "inperson",
-    "filters": {
-     "event_audience": [
-      {
-       "id": 98749,
-       "name": "Students"
-      }
-     ],
-     "event_events_by_interest": [
-      {
-       "id": 102751,
-       "name": "Academic"
-      },
-      {
-       "id": 102753,
-       "name": "Career Development"
-      },
-      {
-       "id": 109265,
-       "name": "Entrepreneurship"
-      },
-      {
-       "id": 109266,
-       "name": "General"
-      },
-      {
-       "id": 38872173453349,
-       "name": "Climate & Sustainability"
-      },
-      {
-       "id": 51896321338741,
-       "name": "Energy"
-      }
-     ],
-     "event_types": [
-      {
-       "id": 102764,
-       "name": "Conferences/Seminars/Lectures"
-      },
-      {
-       "id": 103221,
-       "name": "Meetings/Gatherings"
-      },
-      {
-       "id": 103222,
-       "name": "Workshops/Fairs"
-      },
-      {
-       "id": 106275,
-       "name": "Career Development"
-      }
-     ]
-    },
-    "free": false,
-    "has_register": false,
-    "keywords": [],
-    "private": false,
-    "recurring": false
-   },
-   "registration_deadline": null,
-   "registration_url": "https://forms.gle/xiEpZ7ebxiggikSc6",
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "mit_all",
-   "speaker": null,
-   "start": "2026-11-19T17:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Discussion Night: AI Issues, Policy, & Potential Pause",
-   "topics": [
-    "Academic",
-    "Career Development",
-    "Climate & Sustainability",
-    "Energy",
-    "Entrepreneurship",
-    "General"
-   ],
-   "uid": "mit_all-54418502536520@harvard-mit-events",
-   "units": [
-    "Office of Religious, Spiritual, and Ethical Life"
-   ],
-   "url": "https://calendar.mit.edu/event/discussion-night-ai"
-  },
-  "last_seen": "2026-11-19T18:43:00+00:00",
-  "sequence": 0
- },
  "mit_all-54505705069769@harvard-mit-events": {
   "calendar": "all",
   "content_hash": "f754d1560ce06a01",
@@ -6562,7 +5721,7 @@
    "cancelled_marker": null,
    "description": "Ever wanted a pair of tailored formal pants, or wondered how the fit differs to off-the-rack? This 4-week IAP activity is for you. We'll explore how 2D patterns affect garment silhouette, draft patterns, and sew formal pants. Whether you prefer a crisp, structured tuxedo look or fluid, high-movement dance pants, we've got you covered. NOTE: To fit within 4 weeks, we will not be covering pockets or belt loops. Most fabric provided will be black. Schedule Week 1 Evaluate textile properties and analyze how 2D pattern geometry translates into a 3D structure and drapeMeasure 10 anatomical metrics and formulate a personalized pattern from scratchWeek 2 Customize design, select fabric, and add mark stitch and basting linesCut fabric panels, plan order of operations, learn and practice sewingWeek 3 Serge, sew, and stitch fabric panels to craft the final garmentInstall zipper, waistband, and any custom design choicesWeek 4 Diagnose fit and drape anomalies in a live fittingMake alterations, stitch hooks, closures, and complete formal pants\"",
    "end": "2027-01-04T12:00:00-05:00",
-   "fetched_at": "2026-12-19T15:14:20.586285+00:00",
+   "fetched_at": "2026-12-20T15:28:01.297504+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building 41, Room W41-1402 for the first 2 sessions; Metropolis makerspace for the remaining sessions.",
@@ -6665,7 +5824,7 @@
    ],
    "url": "https://calendar.mit.edu/event/pattern-to-prom-make-your-own-formal-pants"
   },
-  "last_seen": "2026-12-19T15:14:21+00:00",
+  "last_seen": "2026-12-20T15:28:02+00:00",
   "sequence": 0
  },
  "mit_all-54604838248279@harvard-mit-events": {
@@ -7129,7 +6288,7 @@
    "cancelled_marker": null,
    "description": "In these polarized times, what does it mean to hold a constructive dialogue? This professional development certificate program includes four workshop sessions on \"disagreeing well,” designed to equip you with skills of empathic intelligence for both listening to and speaking with others. We’ll meet over a catered lunch every week, because dialogue is always better over a shared meal. Each session will include both lecture and interactive activities drawing from research-based curricula. Instructors: Nathan Barczi, Nate Otey, and Katie Cist, of the Octet Collaborative This workshop may be taken on its own, or as part of the Dialogue and Collaboration Certificate for graduate students from Career Advising & Professional Development. To earn the certificate, participants also complete the Perspectives curriculum from the Constructive Dialogue Institute. To earn the certificate, please apply here by December 11. There is no application deadline to just participate in the workshop on its own.",
    "end": "2027-01-06T13:00:00-05:00",
-   "fetched_at": "2026-12-19T15:14:20.587099+00:00",
+   "fetched_at": "2026-12-20T15:28:01.297998+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building W11, Room Main Dining Room",
@@ -7237,7 +6396,7 @@
    "units": [],
    "url": "https://calendar.mit.edu/event/disagreeing-well-8296"
   },
-  "last_seen": "2026-12-19T15:14:21+00:00",
+  "last_seen": "2026-12-20T15:28:02+00:00",
   "sequence": 0
  },
  "mit_all-54708605460663@harvard-mit-events": {
@@ -7565,7 +6724,7 @@
    "cancelled_marker": null,
    "description": "Join QuesTek’s ICME experts at SRG 2027 for a two-day workshop featuring the award-winning ICMD® materials design and engineering software. This workshop will provide valuable insights into how the ICMD® platform and Materials by Design® technology can be utilized to design, develop, and deploy materials. During the workshop, attendees will receive an overview of ICME methodologies, engage with ICME experts, view software demonstrations and gain hands-on experience with ICMD®. We will showcase material models that can be leveraged across any industry that requires high-performance alloys. Engineers will see how they can overcome materials challenges, optimize existing alloys and processes, and accelerate deployment of new alloys and processes. QuesTek, a leader in Integrated Computational Materials Engineering (ICME), launched the ICMD® software platform in 2023, ushering in the digital transformation of materials science. The two-day Computational Materials Design Workshop will be on January 6-7, 2027. This short course is hosted by the MIT Materials Research Laboratory (MRL). Registration Link: https://www.eventbrite.ie/e/integrated-computational-materials-design-icmd-short-course-tickets-2004667397149?aff=oddtdtcreator&utm_source=hs_email&utm_medium=email&_hsenc=p2ANqtz--4U_CZf-l1oXdJ2Do9sQqOKvLMW_3CIqNKJRKXZUmMJp6KykjN9b3LQBXSbJejUkeEFYhY",
    "end": "2027-01-06T17:00:00-05:00",
-   "fetched_at": "2026-12-19T15:14:20.586860+00:00",
+   "fetched_at": "2026-12-20T15:28:01.297827+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building 4, Room 013",
@@ -7653,7 +6812,7 @@
    ],
    "url": "https://calendar.mit.edu/event/integrated-computational-materials-design-icmd-course"
   },
-  "last_seen": "2026-12-19T15:14:21+00:00",
+  "last_seen": "2026-12-20T15:28:02+00:00",
   "sequence": 0
  },
  "mit_all-54805561688735@harvard-mit-events": {
@@ -7668,7 +6827,7 @@
    "cancelled_marker": null,
    "description": "Think you're funny? Want to learn how to be funny and make people laugh? SHASS and the de Florez Fund for humor invite MIT students, faculty, and staff to join comedian Dan Crohn from Last Comic Standing for the Stand-Up Crash Course! Participants will learn the fundamentals of comedy writing, performance techniques, and how to construct their own stand-up set. Material will be workshopped in a supportive, constructive environment. The course includes eight workshop sessions and concludes with a final graduation performance on January 29. Participants must commit to regular attendance and to the final performance.",
    "end": "2027-01-04T16:00:00-05:00",
-   "fetched_at": "2026-12-19T15:14:20.586525+00:00",
+   "fetched_at": "2026-12-20T15:28:01.297636+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": null,
@@ -7795,7 +6954,7 @@
    ],
    "url": "https://calendar.mit.edu/event/stand-up-comedy-crash-course-2964"
   },
-  "last_seen": "2026-12-19T15:14:21+00:00",
+  "last_seen": "2026-12-20T15:28:02+00:00",
   "sequence": 0
  },
  "mit_building_e14-54655524021592@harvard-mit-events": {
@@ -7957,50 +7116,6 @@
   "last_seen": "2026-11-30T22:58:35+00:00",
   "sequence": 1
  },
- "mit_csail-15111@harvard-mit-events": {
-  "calendar": null,
-  "content_hash": "3feb4b1085736a98",
-  "event": {
-   "access": "check",
-   "address": "32 Vassar Street, Cambridge, MA 02139",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_mit",
-   "cancelled_marker": null,
-   "description": "Speaker: Mandar Juvekar (Boston University) We show the surprising power of combining the following two well-studied assumptions from cryptography and proof complexity:(Cryptography) there exists a subexponentially secure indistinguishability obfuscator, and(Proof Complexity) there are no subexponentially optimal propositional proof systems in the sense of Cook and Reckhow (J. Symb. Log. 1979).The first assumption allows one to hide the inner workings of a given algorithm in a certainweak sense. The second assumption is a “constructive� https://www.csail.mit.edu/event/synergies-between-proof-complexity-and-cryptography",
-   "end": "2026-11-19T17:00:00-05:00",
-   "fetched_at": "2026-11-19T18:42:57.161150+00:00",
-   "is_virtual": false,
-   "kind": "lecture",
-   "location": "32_G575",
-   "raw_facets": {
-    "categories": [],
-    "ics_uid": "15111@csail.mit.edu",
-    "ics_url": "",
-    "organizer": "",
-    "status": ""
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "mit_csail",
-   "speaker": "Mandar Juvekar (Boston University) We show the surprising power of combining the following two well-studied assumptions ",
-   "start": "2026-11-19T16:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Synergies Between Proof Complexity and Cryptography",
-   "topics": [],
-   "uid": "mit_csail-15111@harvard-mit-events",
-   "units": [
-    "MIT CSAIL"
-   ],
-   "url": "https://www.csail.mit.edu/event/synergies-between-proof-complexity-and-cryptography"
-  },
-  "last_seen": "2026-11-19T18:43:00+00:00",
-  "sequence": 0
- },
  "mit_csail-15112@harvard-mit-events": {
   "calendar": "priority",
   "content_hash": "53561ddeb242d8df",
@@ -8131,94 +7246,6 @@
    "url": "https://www.csail.mit.edu/event/advancing-precision-surgery-through-image-guided-navigation-robotics-and-ai"
   },
   "last_seen": "2026-12-02T07:20:41+00:00",
-  "sequence": 0
- },
- "mit_csail-15117@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "6f43b3ab5c62014e",
-  "event": {
-   "access": "check",
-   "address": "32 Vassar Street, Cambridge, MA 02139",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_mit",
-   "cancelled_marker": null,
-   "description": "Abstract: We develop a rigorous framework for choosing Gaussian mixture sources for diffusion and flow matching. A Gaussian mixture centered on the observations can be sampled directly near the data, leaving only finer denoising to learn. We characterize this source as the minimum of an entropy-regularized transport objective and relate it to the final part of a Gaussian-to-data Brownian entropic bridge. To retain fewer mixture components, we select a sparse source that preserves the resulting https://www.csail.mit.edu/event/gaussian-source-coresets-diffusion-and-flow-matching-alex-kokot",
-   "end": "2026-11-19T13:00:00-05:00",
-   "fetched_at": "2026-11-19T18:42:57.160940+00:00",
-   "is_virtual": false,
-   "kind": "lecture",
-   "location": "32_D463",
-   "raw_facets": {
-    "categories": [],
-    "ics_uid": "15117@csail.mit.edu",
-    "ics_url": "",
-    "organizer": "",
-    "status": ""
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "mit_csail",
-   "speaker": null,
-   "start": "2026-11-19T12:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Gaussian Source Coresets for Diffusion and Flow Matching (Alex Kokot)",
-   "topics": [],
-   "uid": "mit_csail-15117@harvard-mit-events",
-   "units": [
-    "MIT CSAIL"
-   ],
-   "url": "https://www.csail.mit.edu/event/gaussian-source-coresets-diffusion-and-flow-matching-alex-kokot"
-  },
-  "last_seen": "2026-11-19T18:43:00+00:00",
-  "sequence": 0
- },
- "mit_csail-15122@harvard-mit-events": {
-  "calendar": null,
-  "content_hash": "2335044f037bc939",
-  "event": {
-   "access": "check",
-   "address": "32 Vassar Street, Cambridge, MA 02139",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_mit",
-   "cancelled_marker": null,
-   "description": "Speaker: Andy Barry (Generalist) Speaker: Andy Barry Topic: Foundation Models in Robotics Date: Thursday, Nov 19 Time: 1 PM (ET) Zoom: https://mit.zoom.us/j/91697262920 (password: mitmlscale) Abstract: Andy Barry, CTO and co-founder of Generalist, discusses the current state of the art in physical AI and robotics. Making the same graphs as in the language model field, we draw comparisons between the fields' arcs and predict what's next for robotics, physical in-context learning, and generally useful general https://www.csail.mit.edu/event/scaleml-andy-barry-generalist-foundation-models-robotics",
-   "end": "2026-11-19T14:00:00-05:00",
-   "fetched_at": "2026-11-19T18:42:57.161024+00:00",
-   "is_virtual": true,
-   "kind": "lecture",
-   "location": "TBD",
-   "raw_facets": {
-    "categories": [],
-    "ics_uid": "15122@csail.mit.edu",
-    "ics_url": "https://mit.zoom.us/j/91697262920",
-    "organizer": "",
-    "status": ""
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "mit_csail",
-   "speaker": "Andy Barry (Generalist) Speaker: Andy Barry Topic: Foundation Models in Robotics Date: Thursday, Nov 19 Time: 1 PM (ET)",
-   "start": "2026-11-19T13:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "[ScaleML] Andy Barry (Generalist): Foundation Models in Robotics",
-   "topics": [],
-   "uid": "mit_csail-15122@harvard-mit-events",
-   "units": [
-    "MIT CSAIL"
-   ],
-   "url": "https://www.csail.mit.edu/event/scaleml-andy-barry-generalist-foundation-models-robotics"
-  },
-  "last_seen": "2026-11-19T18:43:00+00:00",
   "sequence": 0
  },
  "mit_csail-15125@harvard-mit-events": {
@@ -9465,7 +8492,7 @@
    "cancelled_marker": null,
    "description": "he Nexus of Games and AI III Sony Interactive Entertainment (SIE), the gaming arm of Sony and the powerhouse behind PlayStation, is back for a third year of IAP (MIT's Independent Activities Period). Curious about the future of games with AI? SIE, as a member of CSAIL Alliances, is offering a month-long, for-credit (3 credits) IAP course, The Nexus of Games and AI, 6.S918. Learn from the best and win awesome prizes! Whether you're a gamer, a creator, a technologist, or simply curious, this https://www.csail.mit.edu/event/mit-iap-nexus-games-and-ai-iii-sony-interactive-entertainment",
    "end": "2027-01-04T16:00:00-05:00",
-   "fetched_at": "2026-12-19T15:14:19.539496+00:00",
+   "fetched_at": "2026-12-20T15:27:59.939574+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "TBD",
@@ -9494,7 +8521,7 @@
    ],
    "url": "https://www.csail.mit.edu/event/mit-iap-nexus-games-and-ai-iii-sony-interactive-entertainment"
   },
-  "last_seen": "2026-12-19T15:14:21+00:00",
+  "last_seen": "2026-12-20T15:28:02+00:00",
   "sequence": 0
  },
  "mit_media_lab-aha-seminar-grace-liu@harvard-mit-events": {
@@ -9812,51 +8839,6 @@
   "last_seen": "2026-12-02T07:20:41+00:00",
   "sequence": 0
  },
- "mit_media_lab-introducing-impactbench@harvard-mit-events": {
-  "calendar": null,
-  "content_hash": "b04dfb9c5fc3fe0d",
-  "event": {
-   "access": "check",
-   "address": "75 Amherst Street, Cambridge, MA 02139",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_mit",
-   "cancelled_marker": null,
-   "description": "Join us for our online seminar series event hosted by MIT Media Lab’s Advancing Humans with AI (AHA) research program! This event feat...",
-   "end": "2026-11-19T17:00:00-05:00",
-   "fetched_at": "2026-11-19T18:42:57.600649+00:00",
-   "is_virtual": false,
-   "kind": "lecture",
-   "location": "MIT Media Lab (E14)",
-   "raw_facets": {
-    "end_date_text": "",
-    "end_time_text": "5:00pm ET",
-    "eyebrow": "Event",
-    "slug": "introducing-impactbench",
-    "start_date_text": "November 19, 2026",
-    "start_time_text": "4:00pm —"
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": "AHA Seminar",
-   "source": "mit_media_lab",
-   "speaker": null,
-   "start": "2026-11-19T16:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Introducing ImpactBench and AI Nutrition Labels | Chayapatr ‘Pub’ Archiwaranguprok, Rachel Poonsiriwong, Krystal Kirkland",
-   "topics": [],
-   "uid": "mit_media_lab-introducing-impactbench@harvard-mit-events",
-   "units": [
-    "MIT Media Lab"
-   ],
-   "url": "https://www.media.mit.edu/events/introducing-impactbench/"
-  },
-  "last_seen": "2026-11-19T18:43:00+00:00",
-  "sequence": 0
- },
  "mit_media_lab-lennart-justen-dissertation-defense@harvard-mit-events": {
   "calendar": "all",
   "content_hash": "0da9d2d53c0831b9",
@@ -10049,7 +9031,7 @@
    "cancelled_marker": null,
    "description": "What if we could experience the city through its traces, rhythms, and transformations?On Monday, December 21, we'll present Urban...",
    "end": "2026-12-21T05:30:00-05:00",
-   "fetched_at": "2026-12-19T15:14:19.778363+00:00",
+   "fetched_at": "2026-12-20T15:28:00.349599+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "MIT Media Lab (E14)",
@@ -10079,7 +9061,7 @@
    ],
    "url": "https://www.media.mit.edu/events/urban-breath-city-science-mit-media-lab-upm/"
   },
-  "last_seen": "2026-12-19T15:14:21+00:00",
+  "last_seen": "2026-12-20T15:28:02+00:00",
   "sequence": 0
  }
 }
