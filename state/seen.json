@@ -354,78 +354,6 @@
   "last_seen": "2026-12-03T12:06:51+00:00",
   "sequence": 0
  },
- "harvard_art_museums-4120@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "6e8732522c667438",
-  "event": {
-   "access": "open",
-   "address": "32 Quincy Street, Cambridge, MA",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "Explore the intimate connections between models, molds, and casts in this hands-on workshop led by research curator Francesca Bewer.",
-   "end": "2026-11-20T16:30:00-05:00",
-   "fetched_at": "2026-11-20T18:03:54.730910+00:00",
-   "is_virtual": false,
-   "kind": "workshop",
-   "location": "Harvard Art Museums",
-   "raw_facets": {
-    "event_type": "Workshop",
-    "exhibition_id": null,
-    "info": [
-     {
-      "label": "How to join",
-      "value": "<a href=\"https://secure.touchnet.net/C20832_ustores/web/store_cat.jsp?STOREID=99&CATID=290&SINGLESTORE=true\">Register here</a>."
-     },
-     {
-      "label": "Fee",
-      "value": "Note new pricing as of July 1, 2026: $75 paid at registration; $60 for current <a href=\"https://harvardartmuseums.org/support\">Fellows, Friends and Partners</a>, paid at registration. Materials are included. Your purchase helps support the educational mission of the Harvard Art Museums. "
-     },
-     {
-      "label": "Age restrictions",
-      "value": "Age 14 and older"
-     },
-     {
-      "label": "Where to go",
-      "value": "Materials Lab, Lower Level"
-     },
-     {
-      "label": "Accessibility accommodations",
-      "value": "If you would like to request accommodations for your visit, please contact Visitor Services at <a href=\"mailto:am_register@harvard.edu\">am_register@harvard.edu</a> or 617-495-9400. For more details about accommodations at the museums, please see the <a href=\"https://harvardartmuseums.org/visit/accessibility/museum-access\">Accessibility</a> page."
-     },
-     {
-      "label": "General info",
-      "value": "The <a href=\"/visit\">museum visit page</a> has general guidelines for your visit."
-     }
-    ],
-    "participation": 3,
-    "start_time": "1:00 PM",
-    "type": 11
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 1,
-   "series": "Materials Lab Workshop",
-   "source": "harvard_art_museums",
-   "speaker": null,
-   "start": "2026-11-20T13:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Casting Connections—Molds, Replicas, and Questions of Authorship",
-   "topics": [
-    "Workshop"
-   ],
-   "uid": "harvard_art_museums-4120@harvard-mit-events",
-   "units": [
-    "Harvard Art Museums"
-   ],
-   "url": "https://harvardartmuseums.org/event/4120"
-  },
-  "last_seen": "2026-11-20T18:04:00+00:00",
-  "sequence": 1
- },
  "harvard_art_museums-4123@harvard-mit-events": {
   "calendar": null,
   "content_hash": "beb655c7df318457",
@@ -485,7 +413,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Art Museums will be closed on Christmas Eve.",
    "end": "2026-12-24T17:00:00-05:00",
-   "fetched_at": "2026-12-20T15:27:58.648049+00:00",
+   "fetched_at": "2026-12-21T19:35:09.087041+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -517,7 +445,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4124"
   },
-  "last_seen": "2026-12-20T15:28:02+00:00",
+  "last_seen": "2026-12-21T19:35:15+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4125@harvard-mit-events": {
@@ -532,7 +460,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Art Museums will be closed on Christmas Day.",
    "end": "2026-12-25T17:00:00-05:00",
-   "fetched_at": "2026-12-20T15:27:58.648165+00:00",
+   "fetched_at": "2026-12-21T19:35:09.087206+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -564,7 +492,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4125"
   },
-  "last_seen": "2026-12-20T15:28:02+00:00",
+  "last_seen": "2026-12-21T19:35:15+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4126@harvard-mit-events": {
@@ -579,7 +507,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Art Museums will be closed on New Year’s Day.",
    "end": "2027-01-01T17:00:00-05:00",
-   "fetched_at": "2026-12-20T15:27:58.648272+00:00",
+   "fetched_at": "2026-12-21T19:35:09.087360+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -611,7 +539,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4126"
   },
-  "last_seen": "2026-12-20T15:28:02+00:00",
+  "last_seen": "2026-12-21T19:35:15+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4138@harvard-mit-events": {
@@ -2393,7 +2321,7 @@
    "cancelled_marker": null,
    "description": "Join us for Second Saturdays Story Time, where local librarians read stories in the galleries!",
    "end": "2027-01-09T11:30:00-05:00",
-   "fetched_at": "2026-12-20T15:27:58.648407+00:00",
+   "fetched_at": "2026-12-21T19:35:09.087589+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -2446,7 +2374,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4304"
   },
-  "last_seen": "2026-12-20T15:28:02+00:00",
+  "last_seen": "2026-12-21T19:35:15+00:00",
   "sequence": 0
  },
  "harvard_gsd-2683529@harvard-mit-events": {
@@ -2540,7 +2468,7 @@
    "cancelled_marker": null,
    "description": "J-Term is a period on campus between the fall and spring semesters that allows students to engage in unique academic and extracurricular activities. This concept provides an opportunity for learning experiences that differ from regular course offerings. In the same spirit, the GSD Alumni Council invites you to participate in J-Term Regional Gatherings, extending this [...]",
    "end": "2027-01-07T18:00:00-05:00",
-   "fetched_at": "2026-12-20T15:27:56.484442+00:00",
+   "fetched_at": "2026-12-21T19:35:06.982827+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": null,
@@ -2590,7 +2518,7 @@
    ],
    "url": "https://www.gsd.harvard.edu/event/gsd-j-term-regional-gatherings-2027/"
   },
-  "last_seen": "2026-12-20T15:28:02+00:00",
+  "last_seen": "2026-12-21T19:35:15+00:00",
   "sequence": 1
  },
  "harvard_hbs-41775723018740@harvard-mit-events": {
@@ -2994,99 +2922,6 @@
   "last_seen": "2026-12-04T18:29:55+00:00",
   "sequence": 0
  },
- "harvard_seas-53568282850892@harvard-mit-events": {
-  "calendar": "priority",
-  "content_hash": "183a30d90e2f76ee",
-  "event": {
-   "access": "check",
-   "address": "29 Oxford Street, Cambridge, MA, 02138",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "David Krabbenhoft - Senior Research Scientist (emeritus) with the U.S. Geological Survey Starting in the mid-to-late 1980’s, researchers from a limited number of locations in the US and northern Europe observed what seemed to be inconceivably elevated levels of mercury in fish tissues from remote locations with no known proximal sources. Contemporaneous with these fish-contamination observations was the development of new sampling and analytical methods that allowed for the inclusion of water and air in environmental mercury studies. Soon after the first complete conceptual models for mercury cycling in the environment were advanced, which included a mixture of anthropogenic and natural mercury releases to the atmosphere, global-scale transport, subsequent deposition to land and water, and finally uptake and accumulation in food webs – including humans! Since those early days, prolific growth of the number of mercury researchers led to substantial improvements to our scientific understanding of mercury-contamination levels across the globe. While a more complete global understanding was indeed a monumental achievement of the scientific community, the overall essence of the environmental mercury cycling model remained largely static until the mid 2010’s when two new methodologies, mercury isotope measurements and metagenomics, arrived on the scene. With these new tools, questions that could never be asked (let alone answered) previously quickly brought into question the accuracy of the well accepted dogmas in the mercury research community, and as a result there has probably been more advancement in our understanding of mercury in the environment in the last ten years than the previous three decades. This presentation will highlight those changes in understanding, how they affect our perceptions, and a reminder to all researchers that science is never static, our previous work was never (or rarely) perfect, and the ever-present realization that we should always view…",
-   "end": "2026-11-20T13:00:00-05:00",
-   "fetched_at": "2026-11-20T18:03:59.531805+00:00",
-   "is_virtual": true,
-   "kind": "lecture",
-   "location": "Pierce Hall, Room 100F",
-   "raw_facets": {
-    "all_facet_values": [
-     "Environmental Science & Engineering",
-     "ESE Seminar Series",
-     "Academic Areas",
-     "Environmental Science & Engineering",
-     "SEAS Community",
-     "Colloquia / Seminar / Lecture"
-    ],
-    "departments": [],
-    "experience": "hybrid",
-    "filters": {
-     "event_academics": [
-      {
-       "id": 30972652562282,
-       "name": "Environmental Science & Engineering"
-      }
-     ],
-     "event_lecture_other_series": [
-      {
-       "id": 50604268925145,
-       "name": "ESE Seminar Series"
-      }
-     ],
-     "event_organization": [
-      {
-       "id": 144066,
-       "name": "Academic Areas"
-      },
-      {
-       "id": 144072,
-       "name": "Environmental Science & Engineering"
-      }
-     ],
-     "event_target_audience": [
-      {
-       "id": 31159499317000,
-       "name": "SEAS Community"
-      }
-     ],
-     "event_types": [
-      {
-       "id": 30342705740552,
-       "name": "Colloquia / Seminar / Lecture"
-      }
-     ]
-    },
-    "free": false,
-    "has_register": false,
-    "keywords": [],
-    "private": false,
-    "recurring": false
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 1,
-   "series": "ESE Seminar Series",
-   "source": "harvard_seas",
-   "speaker": null,
-   "start": "2026-11-20T12:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Mercurial Science: Forty Years of Searching for Consistent Paradigms and Conceptual Models of Mercury Contamination of the Environment",
-   "topics": [
-    "Environmental Science & Engineering"
-   ],
-   "uid": "harvard_seas-53568282850892@harvard-mit-events",
-   "units": [
-    "Academic Areas",
-    "Environmental Science & Engineering"
-   ],
-   "url": "https://events.seas.harvard.edu/event/mercurial-science-forty-years-of-searching-for-consistent-paradigms-and-conceptual-models-of-mercury-contamination-of-the-environment"
-  },
-  "last_seen": "2026-11-20T18:04:00+00:00",
-  "sequence": 1
- },
  "harvard_seas-53798856771528@harvard-mit-events": {
   "calendar": "all",
   "content_hash": "3387b538a533e45f",
@@ -3190,52 +3025,6 @@
   "ghost": true,
   "last_seen": "2026-11-29T18:21:22+00:00",
   "sequence": 1
- },
- "harvard_seas-53947358039121@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "7e0e3cad37a8a6f8",
-  "event": {
-   "access": "check",
-   "address": "20 Western Avenue, Boston, MA, 02134",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "The Harvard Climate and Sustainability Expo will bring undergraduates, master’s, and PhD students and recent alumni together with employers to discuss opportunities in climate, sustainability, energy, environmental protection, resilience, and related fields. This event is open to all Harvard University and MIT students and alumni. Students: Register Here",
-   "end": "2026-11-20T16:30:00-05:00",
-   "fetched_at": "2026-11-20T18:03:59.531930+00:00",
-   "is_virtual": false,
-   "kind": "other",
-   "location": "David Rubenstein Treehouse",
-   "raw_facets": {
-    "all_facet_values": [],
-    "departments": [],
-    "experience": "inperson",
-    "filters": {},
-    "free": false,
-    "has_register": false,
-    "keywords": [],
-    "private": false,
-    "recurring": false
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "harvard_seas",
-   "speaker": null,
-   "start": "2026-11-20T13:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Harvard Climate and Sustainability Career Expo",
-   "topics": [],
-   "uid": "harvard_seas-53947358039121@harvard-mit-events",
-   "units": [],
-   "url": "https://events.seas.harvard.edu/event/harvard-climate-and-sustainability-career-expo"
-  },
-  "last_seen": "2026-11-20T18:04:00+00:00",
-  "sequence": 0
  },
  "harvard_seas-54072458134372@harvard-mit-events": {
   "calendar": null,
@@ -3541,111 +3330,6 @@
    "url": "https://events.seas.harvard.edu/event/summer-opportunities-funding-fair"
   },
   "last_seen": "2026-12-08T21:37:10+00:00",
-  "sequence": 0
- },
- "harvard_seas-54302133952471@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "77f60392abe5fb90",
-  "event": {
-   "access": "open",
-   "address": "33 Oxford Street, Cambridge, MA, 02138",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "Hybrid Skins are an emerging type of conformable interface that operates at various scales of human experience. These interfaces uniquely integrate technological functions with social and cultural perspectives, merging traditional crafts with miniaturized robotics, machines, and materials in their development. The resulting Hybrid Skins can serve social, cultural, and technological purposes, while supporting the formation of individual identities. This seminar explores recent work from the Hybrid Body Lab in designing Hybrid Skins through under-explored approaches such as textile robotics, bio-fluid sensing, modular flexible electronics, and the exploration of sustainable, biological materials. With their seamless and conformable design, Hybrid Skins provide unprecedented intimacy in the human experience and an opportunity for us to carefully rethink and redesign how our relationship with technology can, should, or should not be. By blending engineering, design, and active engagement with diverse communities, Kao and her lab aim to create opportunities for exploring a wide range of possible futures for wearable technology that celebrate, rather than restrict, the richness of human experiences. Bio: Dr. Cindy Hsin-Liu Kao is a computer scientist, interdisciplinary designer, and Associate Professor at Cornell University, where she founded and directs the Hybrid Body Lab. She is also the 2026-2027 Carl and Lily Pforzheimer Foundation Fellow at Harvard Radcliffe Institute. Kao’s research centers on Hybrid Skins—culturally inspired, conformable, wearable interfaces that merge traditional crafts with cutting-edge miniaturized technology. Her accolades include the National Science Foundation CAREER Award, the ACM International Symposium on Wearable Computers (ISWC) Test-of-Time 10-Year Impact Award, and multiple Best Paper and Honorable Mention awards from leading ACM computer science conferences. As an interdisciplinary designer, Kao has exhibited her work internationall…",
-   "end": "2026-11-20T13:00:00-05:00",
-   "fetched_at": "2026-11-20T18:03:59.531329+00:00",
-   "is_virtual": true,
-   "kind": "lecture",
-   "location": "Maxwell Dworkin, Room G115",
-   "raw_facets": {
-    "all_facet_values": [
-     "Applied Physics",
-     "Materials Science & Mechanical Engineering",
-     "Applied Physics and Applied Mechanics Colloquia",
-     "Academic Areas",
-     "Applied Physics",
-     "Materials Science & Mechanical Engineering",
-     "Harvard Community",
-     "Colloquia / Seminar / Lecture"
-    ],
-    "departments": [],
-    "experience": "hybrid",
-    "filters": {
-     "event_academics": [
-      {
-       "id": 30972645182218,
-       "name": "Applied Physics"
-      },
-      {
-       "id": 30972654027111,
-       "name": "Materials Science & Mechanical Engineering"
-      }
-     ],
-     "event_lecture_other_series": [
-      {
-       "id": 44959343168724,
-       "name": "Applied Physics and Applied Mechanics Colloquia"
-      }
-     ],
-     "event_organization": [
-      {
-       "id": 144066,
-       "name": "Academic Areas"
-      },
-      {
-       "id": 144070,
-       "name": "Applied Physics"
-      },
-      {
-       "id": 144073,
-       "name": "Materials Science & Mechanical Engineering"
-      }
-     ],
-     "event_target_audience": [
-      {
-       "id": 31159497714108,
-       "name": "Harvard Community"
-      }
-     ],
-     "event_types": [
-      {
-       "id": 30342705740552,
-       "name": "Colloquia / Seminar / Lecture"
-      }
-     ]
-    },
-    "free": false,
-    "has_register": false,
-    "keywords": [],
-    "private": false,
-    "recurring": false
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": "Applied Physics and Applied Mechanics Colloquia",
-   "source": "harvard_seas",
-   "speaker": null,
-   "start": "2026-11-20T12:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Cindy Hsin-Liu Kao: Designing Hybrid Skins",
-   "topics": [
-    "Applied Physics",
-    "Materials Science & Mechanical Engineering"
-   ],
-   "uid": "harvard_seas-54302133952471@harvard-mit-events",
-   "units": [
-    "Academic Areas",
-    "Applied Physics",
-    "Materials Science & Mechanical Engineering"
-   ],
-   "url": "https://events.seas.harvard.edu/event/cindy-hsin-liu-kao-designing-hybrid-skins"
-  },
-  "last_seen": "2026-11-20T18:04:00+00:00",
   "sequence": 0
  },
  "harvard_seas-54373764799098@harvard-mit-events": {
@@ -4527,137 +4211,6 @@
    "url": "https://events.seas.harvard.edu/event/thinking-like-a-rogue-agent"
   },
   "last_seen": "2026-12-14T01:25:51+00:00",
-  "sequence": 0
- },
- "mit_all-50959151399445@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "b69ef8e10d30e92a",
-  "event": {
-   "access": "restricted",
-   "address": "Cambridge, MA, 02138",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_mit",
-   "cancelled_marker": null,
-   "description": "Interested in climate and sustainability and curious where you can make a difference? Attend the Climate and Sustainability Career Expo to learn about research, internships, and careers in climate. Salata Institute Climate and Sustainability Career Expo - Friday November 20, 2026; 1:00-4:30pm at Harvard's The David Rubenstein Treehouse, 20 Western Avenue, Boston, MA 02134 Action Steps to Attend 1. Register for the event using this form 2. Register to enter the Rubenstein Treehouse prior to attending using this form, Shuttle transportation will be available, making continuous loops between the main campus and Harvard's The David Rubenstein Treehouse, 20 Western Avenue, Boston, MA 02134 from 12:30 to 5:00 p.m. To take the shuttle, meet at the steps of 77 Mass. ----------------------------------------------------------------------- How is a career expo different from a career fair? This event is intended to be an opportunity that encourages employers to showcase their work in the climate and sustainability space even if their full-time or internship opportunities are not yet posted. During the Career Expo employers will promote upcoming jobs, internships, research experiences, and projects at their organizations. While some employers may have roles posted by the event on November 1st, many employers will open applications over the winter or in the spring. This event is open to MIT undergraduates, graduate students, and alumni. For updated MIT information, please visit https://capd.mit.edu/mit-partnership-with-the-harvard-salat-institute-climate-and-sustainability-career-expo-candidate-information/. Please indicate any accommodation needs by completing the following survey: https://airtable.com/shrfsjcovcoDIN0da The partnership is supported by these MIT Departments: Chemical Engineering, Civil and Environmental Engineering, Climate Education, Earth, Atmospheric and Planetary Science, Mechanical Engineering, Sloan Climate Sustainability, Nuclear Engineering, Undergradua…",
-   "end": "2026-11-20T16:30:00-05:00",
-   "fetched_at": "2026-11-20T18:03:57.673744+00:00",
-   "is_virtual": false,
-   "kind": "workshop",
-   "location": null,
-   "raw_facets": {
-    "all_facet_values": [
-     "Students",
-     "Alumni",
-     "Career Development",
-     "Climate & Sustainability",
-     "School of Engineering (SoE)",
-     "Sloan School of Management (Sloan)",
-     "School of Science",
-     "School of Architecture and Planning (SA+P)",
-     "School of Humanities, Arts, and Social Sciences (SHASS)",
-     "Schwarzman College of Computing",
-     "Workshops/Fairs",
-     "Career Development"
-    ],
-    "departments": [],
-    "experience": "inperson",
-    "filters": {
-     "event_audience": [
-      {
-       "id": 98749,
-       "name": "Students"
-      },
-      {
-       "id": 98750,
-       "name": "Alumni"
-      }
-     ],
-     "event_events_by_interest": [
-      {
-       "id": 102753,
-       "name": "Career Development"
-      },
-      {
-       "id": 38872173453349,
-       "name": "Climate & Sustainability"
-      }
-     ],
-     "event_events_by_school": [
-      {
-       "id": 103363,
-       "name": "School of Engineering (SoE)"
-      },
-      {
-       "id": 103365,
-       "name": "Sloan School of Management (Sloan)"
-      },
-      {
-       "id": 103366,
-       "name": "School of Science"
-      },
-      {
-       "id": 103362,
-       "name": "School of Architecture and Planning (SA+P)"
-      },
-      {
-       "id": 103364,
-       "name": "School of Humanities, Arts, and Social Sciences (SHASS)"
-      },
-      {
-       "id": 32644254173713,
-       "name": "Schwarzman College of Computing"
-      }
-     ],
-     "event_types": [
-      {
-       "id": 103222,
-       "name": "Workshops/Fairs"
-      },
-      {
-       "id": 106275,
-       "name": "Career Development"
-      }
-     ]
-    },
-    "free": false,
-    "has_register": false,
-    "keywords": [
-     "Sustainability",
-     "Climate"
-    ],
-    "private": false,
-    "recurring": false
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "mit_all",
-   "speaker": null,
-   "start": "2026-11-20T13:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "MIT Partnership w/ Harvard Salata Institute Climate and Sustainability Career Expo",
-   "topics": [
-    "Career Development",
-    "Climate",
-    "Climate & Sustainability",
-    "Sustainability"
-   ],
-   "uid": "mit_all-50959151399445@harvard-mit-events",
-   "units": [
-    "School of Architecture and Planning (SA+P)",
-    "School of Engineering (SoE)",
-    "School of Humanities, Arts, and Social Sciences (SHASS)",
-    "School of Science",
-    "Schwarzman College of Computing",
-    "Sloan School of Management (Sloan)"
-   ],
-   "url": "https://calendar.mit.edu/event/mit-partnership-w-harvard-salata-institute-climate-and-sustainability-career-expo"
-  },
-  "last_seen": "2026-11-20T18:04:00+00:00",
   "sequence": 0
  },
  "mit_all-51216903804041@harvard-mit-events": {
@@ -5721,7 +5274,7 @@
    "cancelled_marker": null,
    "description": "Ever wanted a pair of tailored formal pants, or wondered how the fit differs to off-the-rack? This 4-week IAP activity is for you. We'll explore how 2D patterns affect garment silhouette, draft patterns, and sew formal pants. Whether you prefer a crisp, structured tuxedo look or fluid, high-movement dance pants, we've got you covered. NOTE: To fit within 4 weeks, we will not be covering pockets or belt loops. Most fabric provided will be black. Schedule Week 1 Evaluate textile properties and analyze how 2D pattern geometry translates into a 3D structure and drapeMeasure 10 anatomical metrics and formulate a personalized pattern from scratchWeek 2 Customize design, select fabric, and add mark stitch and basting linesCut fabric panels, plan order of operations, learn and practice sewingWeek 3 Serge, sew, and stitch fabric panels to craft the final garmentInstall zipper, waistband, and any custom design choicesWeek 4 Diagnose fit and drape anomalies in a live fittingMake alterations, stitch hooks, closures, and complete formal pants\"",
    "end": "2027-01-04T12:00:00-05:00",
-   "fetched_at": "2026-12-20T15:28:01.297504+00:00",
+   "fetched_at": "2026-12-21T19:35:11.835455+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building 41, Room W41-1402 for the first 2 sessions; Metropolis makerspace for the remaining sessions.",
@@ -5824,7 +5377,7 @@
    ],
    "url": "https://calendar.mit.edu/event/pattern-to-prom-make-your-own-formal-pants"
   },
-  "last_seen": "2026-12-20T15:28:02+00:00",
+  "last_seen": "2026-12-21T19:35:15+00:00",
   "sequence": 0
  },
  "mit_all-54604838248279@harvard-mit-events": {
@@ -6288,7 +5841,7 @@
    "cancelled_marker": null,
    "description": "In these polarized times, what does it mean to hold a constructive dialogue? This professional development certificate program includes four workshop sessions on \"disagreeing well,” designed to equip you with skills of empathic intelligence for both listening to and speaking with others. We’ll meet over a catered lunch every week, because dialogue is always better over a shared meal. Each session will include both lecture and interactive activities drawing from research-based curricula. Instructors: Nathan Barczi, Nate Otey, and Katie Cist, of the Octet Collaborative This workshop may be taken on its own, or as part of the Dialogue and Collaboration Certificate for graduate students from Career Advising & Professional Development. To earn the certificate, participants also complete the Perspectives curriculum from the Constructive Dialogue Institute. To earn the certificate, please apply here by December 11. There is no application deadline to just participate in the workshop on its own.",
    "end": "2027-01-06T13:00:00-05:00",
-   "fetched_at": "2026-12-20T15:28:01.297998+00:00",
+   "fetched_at": "2026-12-21T19:35:11.836268+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building W11, Room Main Dining Room",
@@ -6396,7 +5949,7 @@
    "units": [],
    "url": "https://calendar.mit.edu/event/disagreeing-well-8296"
   },
-  "last_seen": "2026-12-20T15:28:02+00:00",
+  "last_seen": "2026-12-21T19:35:15+00:00",
   "sequence": 0
  },
  "mit_all-54708605460663@harvard-mit-events": {
@@ -6724,7 +6277,7 @@
    "cancelled_marker": null,
    "description": "Join QuesTek’s ICME experts at SRG 2027 for a two-day workshop featuring the award-winning ICMD® materials design and engineering software. This workshop will provide valuable insights into how the ICMD® platform and Materials by Design® technology can be utilized to design, develop, and deploy materials. During the workshop, attendees will receive an overview of ICME methodologies, engage with ICME experts, view software demonstrations and gain hands-on experience with ICMD®. We will showcase material models that can be leveraged across any industry that requires high-performance alloys. Engineers will see how they can overcome materials challenges, optimize existing alloys and processes, and accelerate deployment of new alloys and processes. QuesTek, a leader in Integrated Computational Materials Engineering (ICME), launched the ICMD® software platform in 2023, ushering in the digital transformation of materials science. The two-day Computational Materials Design Workshop will be on January 6-7, 2027. This short course is hosted by the MIT Materials Research Laboratory (MRL). Registration Link: https://www.eventbrite.ie/e/integrated-computational-materials-design-icmd-short-course-tickets-2004667397149?aff=oddtdtcreator&utm_source=hs_email&utm_medium=email&_hsenc=p2ANqtz--4U_CZf-l1oXdJ2Do9sQqOKvLMW_3CIqNKJRKXZUmMJp6KykjN9b3LQBXSbJejUkeEFYhY",
    "end": "2027-01-06T17:00:00-05:00",
-   "fetched_at": "2026-12-20T15:28:01.297827+00:00",
+   "fetched_at": "2026-12-21T19:35:11.836027+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building 4, Room 013",
@@ -6812,7 +6365,7 @@
    ],
    "url": "https://calendar.mit.edu/event/integrated-computational-materials-design-icmd-course"
   },
-  "last_seen": "2026-12-20T15:28:02+00:00",
+  "last_seen": "2026-12-21T19:35:15+00:00",
   "sequence": 0
  },
  "mit_all-54805561688735@harvard-mit-events": {
@@ -6827,7 +6380,7 @@
    "cancelled_marker": null,
    "description": "Think you're funny? Want to learn how to be funny and make people laugh? SHASS and the de Florez Fund for humor invite MIT students, faculty, and staff to join comedian Dan Crohn from Last Comic Standing for the Stand-Up Crash Course! Participants will learn the fundamentals of comedy writing, performance techniques, and how to construct their own stand-up set. Material will be workshopped in a supportive, constructive environment. The course includes eight workshop sessions and concludes with a final graduation performance on January 29. Participants must commit to regular attendance and to the final performance.",
    "end": "2027-01-04T16:00:00-05:00",
-   "fetched_at": "2026-12-20T15:28:01.297636+00:00",
+   "fetched_at": "2026-12-21T19:35:11.835708+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": null,
@@ -6954,7 +6507,7 @@
    ],
    "url": "https://calendar.mit.edu/event/stand-up-comedy-crash-course-2964"
   },
-  "last_seen": "2026-12-20T15:28:02+00:00",
+  "last_seen": "2026-12-21T19:35:15+00:00",
   "sequence": 0
  },
  "mit_building_e14-54655524021592@harvard-mit-events": {
@@ -8492,7 +8045,7 @@
    "cancelled_marker": null,
    "description": "he Nexus of Games and AI III Sony Interactive Entertainment (SIE), the gaming arm of Sony and the powerhouse behind PlayStation, is back for a third year of IAP (MIT's Independent Activities Period). Curious about the future of games with AI? SIE, as a member of CSAIL Alliances, is offering a month-long, for-credit (3 credits) IAP course, The Nexus of Games and AI, 6.S918. Learn from the best and win awesome prizes! Whether you're a gamer, a creator, a technologist, or simply curious, this https://www.csail.mit.edu/event/mit-iap-nexus-games-and-ai-iii-sony-interactive-entertainment",
    "end": "2027-01-04T16:00:00-05:00",
-   "fetched_at": "2026-12-20T15:27:59.939574+00:00",
+   "fetched_at": "2026-12-21T19:35:10.722356+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "TBD",
@@ -8521,7 +8074,7 @@
    ],
    "url": "https://www.csail.mit.edu/event/mit-iap-nexus-games-and-ai-iii-sony-interactive-entertainment"
   },
-  "last_seen": "2026-12-20T15:28:02+00:00",
+  "last_seen": "2026-12-21T19:35:15+00:00",
   "sequence": 0
  },
  "mit_media_lab-aha-seminar-grace-liu@harvard-mit-events": {
