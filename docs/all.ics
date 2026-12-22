@@ -9,21 +9,22 @@ BEGIN:VEVENT
 SUMMARY:[开放] Pattern to Prom: Make your own formal pants
 DTSTART;TZID=America/New_York:20270104T100000
 DTEND;TZID=America/New_York:20270104T120000
-DTSTAMP:20261221T193515Z
+DTSTAMP:20261222T171711Z
 UID:mit_all-54568787913890@harvard-mit-events
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
  要：Ever wanted a pair of tailored formal pants\, or wondered how the fi
  t differs to off-the-rack? This 4-week IAP activity is for you. We'll expl
  ore how 2D patterns affect garment silhouette\, draft patterns\, and sew f
  ormal pants. Whether you prefer a crisp\, structured tuxedo look or fluid
  \, high-movement dance pants\, we've got you covered. NOTE: To fit within 
- 4 weeks\, we will not be covering pockets o…\n\n地点：Building 41\, R
- oom W41-1402 for the first 2 sessions\; Metropolis makerspace for the rema
- ining sessions.\n活动页：https://calendar.mit.edu/event/pattern-to-pro
- m-make-your-own-formal-pants\n报名：https://mad.mit.edu/events/2027-mad
- -iap\n\n来源：mit_all｜得分 0｜抓取于 2026-12-21 19:35
-LOCATION:77 Vassar Street\, Cambridge\, MA\, 02139
+ 4 weeks\, we will not be covering pockets o…\n\n地点：Building W41 (M
+ ET Warehouse)\, Room W41-1402 for the first 2 sessions\; Metropolis makers
+ pace for the remaining sessions.\n活动页：https://calendar.mit.edu/eve
+ nt/pattern-to-prom-make-your-own-formal-pants\n报名：https://mad.mit.ed
+ u/events/2027-mad-iap\n\n来源：mit_all｜得分 0｜抓取于 2026-12-2
+ 2 17:17
+LOCATION:3 Vassar Street\, Cambridge\, MA\, 02139
 STATUS:CONFIRMED
 URL:https://calendar.mit.edu/event/pattern-to-prom-make-your-own-formal-pa
  nts
@@ -32,14 +33,14 @@ BEGIN:VEVENT
 SUMMARY:[开放] Second Saturdays Story Time
 DTSTART;TZID=America/New_York:20270109T110000
 DTEND;TZID=America/New_York:20270109T113000
-DTSTAMP:20261221T193515Z
+DTSTAMP:20261222T171711Z
 UID:harvard_art_museums-4304@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：开放（无需报名）\n类型：社交\n\n摘要
  ：Join us for Second Saturdays Story Time\, where local librarians read s
  tories in the galleries!\n\n地点：Harvard Art Museums\n活动页：http
  s://harvardartmuseums.org/event/4304\n\n来源：harvard_art_museums｜得
- 分 2｜抓取于 2026-12-21 19:35
+ 分 2｜抓取于 2026-12-22 17:17
 LOCATION:32 Quincy Street\, Cambridge\, MA
 STATUS:CONFIRMED
 URL:https://harvardartmuseums.org/event/4304

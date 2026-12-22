@@ -9,7 +9,7 @@ BEGIN:VEVENT
 SUMMARY:[开放] Stand-Up Comedy Crash Course
 DTSTART;TZID=America/New_York:20270104T140000
 DTEND;TZID=America/New_York:20270104T160000
-DTSTAMP:20261221T193515Z
+DTSTAMP:20261222T171711Z
 UID:mit_all-54805561688735@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
@@ -21,7 +21,7 @@ DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
  set. Material will be workshopped in a s…\n\n活动页：https://calenda
  r.mit.edu/event/stand-up-comedy-crash-course-2964\n报名：https://docs.g
  oogle.com/forms/d/e/1FAIpQLSdh-oNwk5oPlZbu6lafuaXAck37El63Pf5rDvNeF5AOKZ7n
- JQ/viewform\n\n来源：mit_all｜得分 30｜抓取于 2026-12-21 19:35
+ JQ/viewform\n\n来源：mit_all｜得分 30｜抓取于 2026-12-22 17:17
 STATUS:CONFIRMED
 URL:https://calendar.mit.edu/event/stand-up-comedy-crash-course-2964
 END:VEVENT
@@ -30,19 +30,19 @@ SUMMARY:[需确认] MIT IAP: The Nexus of Games and AI III with Sony Inter
  active Entertainment
 DTSTART;TZID=America/New_York:20270104T140000
 DTEND;TZID=America/New_York:20270104T160000
-DTSTAMP:20261221T193515Z
+DTSTAMP:20261222T171711Z
 UID:mit_csail-15177@harvard-mit-events
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
- \n\n摘要：he Nexus of Games and AI III Sony Interactive Entertainment (
- SIE)\, the gaming arm of Sony and the powerhouse behind PlayStation\, is b
- ack for a third year of IAP (MIT's Independent Activities Period). Curious
-  about the future of games with AI? SIE\, as a member of CSAIL Alliances\,
-  is offering a month-long\, for-credit (3 credits) IAP course\, The Nexus 
- of Games and AI\, 6.S918. Learn from the best and…\n\n地点：TBD\n活
- 动页：https://www.csail.mit.edu/event/mit-iap-nexus-games-and-ai-iii-so
- ny-interactive-entertainment\n\n来源：mit_csail｜得分 14｜抓取于
-  2026-12-21 19:35
+ \n\n摘要：The Nexus of Games and AI III Sony Interactive Entertainment 
+ (SIE)\, the gaming arm of Sony and the powerhouse behind PlayStation\, is 
+ back for a third year of IAP (MIT's Independent Activities Period). Curiou
+ s about the future of games with AI? SIE\, as a member of CSAIL Alliances
+ \, is offering a month-long\, for-credit (3 credits) IAP course\, The Nexu
+ s of Games and AI\, 6.S918. Learn from the best an…\n\n活动页：https
+ ://www.csail.mit.edu/event/mit-iap-nexus-games-and-ai-iii-sony-interactive
+ -entertainment\n\n来源：mit_csail｜得分 14｜抓取于 2026-12-22 17
+ :17
 LOCATION:32 Vassar Street\, Cambridge\, MA 02139
 STATUS:CONFIRMED
 URL:https://www.csail.mit.edu/event/mit-iap-nexus-games-and-ai-iii-sony-in
