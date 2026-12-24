@@ -47,54 +47,6 @@
   "last_seen": "2026-12-07T23:25:56+00:00",
   "sequence": 1
  },
- "gsd_loeb_library-LibCal-4722-18006929@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "4e047846723778db",
-  "event": {
-   "access": "open",
-   "address": "48 Quincy Street, Cambridge, MA 02138",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "online",
-   "cancelled_marker": null,
-   "description": "Hoping to make your ETD submission as easy as possible? Curious about copyright, publishing, and what it means to share your dissertation openly? Join Frances Loeb Librarians and special guest Colin Lukens, Senior Repository Manager, Harvard Library Open Scholarship and Research Data Services (OSRDS), for a session where you will: Explore your options when navigating the ETD submission process in ProQuest Understand embargo policies and procedures Discover the benefits of sharing your work in DASH, the University’s open access repository Learn what to consider as you approach your ETD submission deadline and get your questions answered. We’re here to help you confidently complete the last steps of your dissertation process! We encourage registration but please feel free to drop-in as well! Zoom link here: https://harvard.zoom.us/j/95201046847",
-   "end": "2026-11-23T17:00:00-05:00",
-   "fetched_at": "2026-11-24T20:24:22.286274+00:00",
-   "is_virtual": true,
-   "kind": "workshop",
-   "location": null,
-   "raw_facets": {
-    "categories": [
-     "Research Support"
-    ],
-    "ics_uid": "LibCal-4722-18006929",
-    "ics_url": "https://libcal.gsd.harvard.edu/event/18006929",
-    "organizer": "MAILTO:kai_mcginn@gsd.harvard.edu",
-    "status": ""
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 1,
-   "series": "Research Support",
-   "source": "gsd_loeb_library",
-   "speaker": null,
-   "start": "2026-11-23T16:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "DASH to the Finish With Your Electronic Theses and Dissertations (ETDs): Submission Dos and Don'ts",
-   "topics": [
-    "Research Support"
-   ],
-   "uid": "gsd_loeb_library-LibCal-4722-18006929@harvard-mit-events",
-   "units": [
-    "Frances Loeb Library"
-   ],
-   "url": "https://libcal.gsd.harvard.edu/event/18006929"
-  },
-  "last_seen": "2026-11-24T20:24:27+00:00",
-  "sequence": 1
- },
  "gsd_loeb_library-LibCal-4722-18126390@harvard-mit-events": {
   "calendar": "all",
   "content_hash": "035960cc8368b060",
@@ -413,7 +365,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Art Museums will be closed on Christmas Eve.",
    "end": "2026-12-24T17:00:00-05:00",
-   "fetched_at": "2026-12-23T16:55:13.623864+00:00",
+   "fetched_at": "2026-12-24T16:54:12.188759+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -445,7 +397,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4124"
   },
-  "last_seen": "2026-12-23T16:55:17+00:00",
+  "last_seen": "2026-12-24T16:54:15+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4125@harvard-mit-events": {
@@ -460,7 +412,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Art Museums will be closed on Christmas Day.",
    "end": "2026-12-25T17:00:00-05:00",
-   "fetched_at": "2026-12-23T16:55:13.624022+00:00",
+   "fetched_at": "2026-12-24T16:54:12.188881+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -492,7 +444,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4125"
   },
-  "last_seen": "2026-12-23T16:55:17+00:00",
+  "last_seen": "2026-12-24T16:54:15+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4126@harvard-mit-events": {
@@ -507,7 +459,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Art Museums will be closed on New Year’s Day.",
    "end": "2027-01-01T17:00:00-05:00",
-   "fetched_at": "2026-12-23T16:55:13.624169+00:00",
+   "fetched_at": "2026-12-24T16:54:12.188994+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -539,7 +491,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4126"
   },
-  "last_seen": "2026-12-23T16:55:17+00:00",
+  "last_seen": "2026-12-24T16:54:15+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4138@harvard-mit-events": {
@@ -1086,7 +1038,7 @@
    "cancelled_marker": null,
    "description": "Join staff as they discuss and activate this experimental device from 1930 by Bauhaus pioneer László Moholy-Nagy.",
    "end": "2027-01-14T13:00:00-05:00",
-   "fetched_at": "2026-12-23T16:55:13.624567+00:00",
+   "fetched_at": "2026-12-24T16:54:12.189266+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "Harvard Art Museums",
@@ -1135,7 +1087,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4205"
   },
-  "last_seen": "2026-12-23T16:55:17+00:00",
+  "last_seen": "2026-12-24T16:54:15+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4207@harvard-mit-events": {
@@ -2321,7 +2273,7 @@
    "cancelled_marker": null,
    "description": "Join us for Second Saturdays Story Time, where local librarians read stories in the galleries!",
    "end": "2027-01-09T11:30:00-05:00",
-   "fetched_at": "2026-12-23T16:55:13.624385+00:00",
+   "fetched_at": "2026-12-24T16:54:12.189134+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -2374,86 +2326,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4304"
   },
-  "last_seen": "2026-12-23T16:55:17+00:00",
-  "sequence": 0
- },
- "harvard_gsd-2683529@harvard-mit-events": {
-  "calendar": "priority",
-  "content_hash": "38a78393517204bd",
-  "event": {
-   "access": "open",
-   "address": "48 Quincy Street, Cambridge, MA 02138",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "LIVESTREAM INFO A live stream for this event will be available on this page at the scheduled start time. Closed captioning is available by clicking the “CC” icon at the bottom of the player window. About this Event This lecture, “Architecture After Fire,” argues that the rise of American architectural modernism was inseparable from the [...]",
-   "end": "2026-11-23T20:00:00-05:00",
-   "fetched_at": "2026-11-23T21:46:53.757720+00:00",
-   "is_virtual": false,
-   "kind": "lecture",
-   "location": "Piper Auditorium",
-   "raw_facets": {
-    "class_list": [
-     "post-2683529",
-     "event",
-     "type-event",
-     "status-publish",
-     "has-post-thumbnail",
-     "hentry",
-     "event_type-lecture",
-     "event_series-carl-m-sapers-ethics-in-practice-lecture",
-     "public_lecture_series-fall-2026"
-    ],
-    "is_public_program": true,
-    "meta": {
-     "additional information": [
-      "AIA Continuing Education Credits: This event is approved for 1.5 LU|Elective credits through the American Institute of Architects. For attendees wishing to register for credit, a form will be available at the end of the event.",
-      "Lecture Carl M. Sapers Ethics in Practice Lecture"
-     ],
-     "date & time": [
-      "Nov. 23, 2026 6:30 – 8 p.m. EST",
-      "Free and open to the public"
-     ],
-     "event links": [
-      "Register Now"
-     ],
-     "event location": [
-      "Piper Auditorium"
-     ],
-     "host": [
-      "Sarah M. Whiting"
-     ],
-     "lecturer": [
-      "Sylvia Lavin"
-     ]
-    },
-    "post_type": "event",
-    "time_labels": [
-     "Nov. 23, 2026 6:30 – 8 p.m. EST"
-    ]
-   },
-   "registration_deadline": null,
-   "registration_url": "https://www.eventbrite.com/e/sylvia-lavin-architecture-after-fire-tickets-1998435432174?aff=oddtdtcreator",
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": "carl m sapers ethics in practice lecture",
-   "source": "harvard_gsd",
-   "speaker": "Sylvia Lavin",
-   "start": "2026-11-23T18:30:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Sylvia Lavin “Architecture After Fire”",
-   "topics": [
-    "carl m sapers ethics in practice lecture"
-   ],
-   "uid": "harvard_gsd-2683529@harvard-mit-events",
-   "units": [
-    "GSD"
-   ],
-   "url": "https://www.gsd.harvard.edu/event/architecture-after-fire/"
-  },
-  "last_seen": "2026-11-23T21:47:00+00:00",
+  "last_seen": "2026-12-24T16:54:15+00:00",
   "sequence": 0
  },
  "harvard_gsd-2690872@harvard-mit-events": {
@@ -2468,7 +2341,7 @@
    "cancelled_marker": null,
    "description": "J-Term is a period on campus between the fall and spring semesters that allows students to engage in unique academic and extracurricular activities. This concept provides an opportunity for learning experiences that differ from regular course offerings. In the same spirit, the GSD Alumni Council invites you to participate in J-Term Regional Gatherings, extending this [...]",
    "end": "2027-01-07T18:00:00-05:00",
-   "fetched_at": "2026-12-23T16:55:11.778172+00:00",
+   "fetched_at": "2026-12-24T16:54:10.254826+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": null,
@@ -2518,7 +2391,7 @@
    ],
    "url": "https://www.gsd.harvard.edu/event/gsd-j-term-regional-gatherings-2027/"
   },
-  "last_seen": "2026-12-23T16:55:17+00:00",
+  "last_seen": "2026-12-24T16:54:15+00:00",
   "sequence": 1
  },
  "harvard_hbs-41775723018740@harvard-mit-events": {
@@ -3726,61 +3599,6 @@
   "last_seen": "2026-12-04T18:29:55+00:00",
   "sequence": 0
  },
- "harvard_seas-54550471180390@harvard-mit-events": {
-  "calendar": "priority",
-  "content_hash": "52c16e027b893ae4",
-  "event": {
-   "access": "check",
-   "address": "1557 Massachusetts Avenue, Cambridge, MA, 02138",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "What does it mean to run an AI agent? What does it mean to run a lot of agents? Join the teaching staff of Agentic Legal Engineering for a “botluck” — a gathering of humans and agents to solve a shared problem. We will introduce the core techniques for working with agents, and use them to explore Transparency Hub, a trove of the internet’s fine print that we all move through every day online.",
-   "end": "2026-11-23T13:20:00-05:00",
-   "fetched_at": "2026-11-23T21:46:59.851888+00:00",
-   "is_virtual": false,
-   "kind": "workshop",
-   "location": "1557 Massachusetts Ave 4th Floor, Cambridge, MA 02138, Room 515",
-   "raw_facets": {
-    "all_facet_values": [
-     "Training / Workshop"
-    ],
-    "departments": [],
-    "experience": "inperson",
-    "filters": {
-     "event_types": [
-      {
-       "id": 30342705746264,
-       "name": "Training / Workshop"
-      }
-     ]
-    },
-    "free": true,
-    "has_register": false,
-    "keywords": [],
-    "private": false,
-    "recurring": false
-   },
-   "registration_deadline": null,
-   "registration_url": "https://docs.google.com/forms/d/e/1FAIpQLSc8TnSbi_m6APbUSnBohJ0pMYhXzbAylK9g6qpsuJ_UNr8N-w/viewform?usp=header",
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "harvard_seas",
-   "speaker": null,
-   "start": "2026-11-23T12:20:00-05:00",
-   "status": "CONFIRMED",
-   "title": "What is a Botluck? Introduction to Legal Engineering with Agent Swarms",
-   "topics": [],
-   "uid": "harvard_seas-54550471180390@harvard-mit-events",
-   "units": [],
-   "url": "https://events.seas.harvard.edu/event/what-is-a-botluck-introduction-to-legal-engineering-with-agent-swarms"
-  },
-  "last_seen": "2026-11-23T21:47:00+00:00",
-  "sequence": 0
- },
  "harvard_seas-54594387968070@harvard-mit-events": {
   "calendar": "all",
   "content_hash": "a85620cb1ec61424",
@@ -4177,6 +3995,180 @@
    "url": "https://calendar.mit.edu/event/global-languages-pre-reg-fair-9202"
   },
   "last_seen": "2026-11-30T22:58:35+00:00",
+  "sequence": 0
+ },
+ "mit_all-51251276953629@harvard-mit-events": {
+  "calendar": null,
+  "content_hash": "73135a20d5ab64a4",
+  "event": {
+   "access": "restricted",
+   "address": "292 Main Street, Cambridge, MA, 02142",
+   "all_day": false,
+   "alt_urls": [],
+   "campus": "cambridge_mit",
+   "cancelled_marker": null,
+   "description": "Build for Ukraine Join us for a jproject-based course to work with organizational and institutional stakeholders and end-users to analyze challenges and develop solutions for Ukraine. All those interested in participating should register at https://sites.mit.edu/build4ukraine/. (Optional - available as a 6-unit IAP course, EC.S01 U/EC.S11 G. Must register for Course Credit.) Student teams will work directly with expert and user groups from Ukraine, the United States, and other locations. Challenge problems will include projects within three general categories: Participatory Democracy, Civil Defense and Societal Resilience. See website for more details. The class is open to everyone, with in-person class meetings on MIT campus and a remote Zoom option.",
+   "end": "2027-01-13T14:00:00-05:00",
+   "fetched_at": "2026-12-24T16:54:14.589254+00:00",
+   "is_virtual": true,
+   "kind": "workshop",
+   "location": "Building E38 (MIT Welcome Center), Room E38-579",
+   "raw_facets": {
+    "all_facet_values": [
+     "Public",
+     "MIT Community",
+     "Students",
+     "Alumni",
+     "Faculty",
+     "Staff",
+     "Academic",
+     "IAP: Global and Multicultural",
+     "IAP: Engineering/Technology/Computation",
+     "IAP: Innovation/Entrepreneurship",
+     "School of Architecture and Planning (SA+P)",
+     "School of Engineering (SoE)",
+     "School of Humanities, Arts, and Social Sciences (SHASS)",
+     "Sloan School of Management (Sloan)",
+     "School of Science",
+     "Schwarzman College of Computing",
+     "Workshops/Fairs",
+     "IAP (Independent Activities Period)"
+    ],
+    "departments": [
+     "Edgerton Center",
+     "Center for International Studies"
+    ],
+    "experience": "hybrid",
+    "filters": {
+     "event_audience": [
+      {
+       "id": 98747,
+       "name": "Public"
+      },
+      {
+       "id": 98748,
+       "name": "MIT Community"
+      },
+      {
+       "id": 98749,
+       "name": "Students"
+      },
+      {
+       "id": 98750,
+       "name": "Alumni"
+      },
+      {
+       "id": 98751,
+       "name": "Faculty"
+      },
+      {
+       "id": 98752,
+       "name": "Staff"
+      }
+     ],
+     "event_events_by_interest": [
+      {
+       "id": 102751,
+       "name": "Academic"
+      },
+      {
+       "id": 54383499650942,
+       "name": "IAP: Global and Multicultural"
+      },
+      {
+       "id": 54383499652991,
+       "name": "IAP: Engineering/Technology/Computation"
+      },
+      {
+       "id": 54383499661187,
+       "name": "IAP: Innovation/Entrepreneurship"
+      }
+     ],
+     "event_events_by_school": [
+      {
+       "id": 103362,
+       "name": "School of Architecture and Planning (SA+P)"
+      },
+      {
+       "id": 103363,
+       "name": "School of Engineering (SoE)"
+      },
+      {
+       "id": 103364,
+       "name": "School of Humanities, Arts, and Social Sciences (SHASS)"
+      },
+      {
+       "id": 103365,
+       "name": "Sloan School of Management (Sloan)"
+      },
+      {
+       "id": 103366,
+       "name": "School of Science"
+      },
+      {
+       "id": 32644254173713,
+       "name": "Schwarzman College of Computing"
+      }
+     ],
+     "event_types": [
+      {
+       "id": 103222,
+       "name": "Workshops/Fairs"
+      },
+      {
+       "id": 54383479048500,
+       "name": "IAP (Independent Activities Period)"
+      }
+     ]
+    },
+    "free": false,
+    "has_register": false,
+    "keywords": [
+     "design",
+     "technology",
+     "Ukraine",
+     "MIT-Ukraine Program",
+     "Mission Innovation X"
+    ],
+    "private": false,
+    "recurring": true
+   },
+   "registration_deadline": null,
+   "registration_url": null,
+   "score": 0.0,
+   "score_detail": {},
+   "sequence": 0,
+   "series": null,
+   "source": "mit_all",
+   "speaker": null,
+   "start": "2027-01-13T10:00:00-05:00",
+   "status": "CONFIRMED",
+   "title": "Build for Ukraine 2027 (EC.S01/EC.S11)",
+   "topics": [
+    "Academic",
+    "IAP: Engineering/Technology/Computation",
+    "IAP: Global and Multicultural",
+    "IAP: Innovation/Entrepreneurship",
+    "MIT-Ukraine Program",
+    "Mission Innovation X",
+    "Ukraine",
+    "design",
+    "technology"
+   ],
+   "uid": "mit_all-51251276953629@harvard-mit-events",
+   "units": [
+    "Center for International Studies",
+    "Edgerton Center",
+    "School of Architecture and Planning (SA+P)",
+    "School of Engineering (SoE)",
+    "School of Humanities, Arts, and Social Sciences (SHASS)",
+    "School of Science",
+    "Schwarzman College of Computing",
+    "Sloan School of Management (Sloan)"
+   ],
+   "url": "https://calendar.mit.edu/event/build-for-ukraine-2026-ecs01ecs11"
+  },
+  "last_seen": "2026-12-24T16:54:15+00:00",
   "sequence": 0
  },
  "mit_all-54505705069769@harvard-mit-events": {
@@ -5136,7 +5128,7 @@
    "cancelled_marker": null,
    "description": "Ever wanted a pair of tailored formal pants, or wondered how the fit differs to off-the-rack? This 4-week IAP activity is for you. We'll explore how 2D patterns affect garment silhouette, draft patterns, and sew formal pants. Whether you prefer a crisp, structured tuxedo look or fluid, high-movement dance pants, we've got you covered. NOTE: To fit within 4 weeks, we will not be covering pockets or belt loops. Most fabric provided will be black. Schedule Week 1 Evaluate textile properties and analyze how 2D pattern geometry translates into a 3D structure and drapeMeasure 10 anatomical metrics and formulate a personalized pattern from scratchWeek 2 Customize design, select fabric, and add mark stitch and basting linesCut fabric panels, plan order of operations, learn and practice sewingWeek 3 Serge, sew, and stitch fabric panels to craft the final garmentInstall zipper, waistband, and any custom design choicesWeek 4 Diagnose fit and drape anomalies in a live fittingMake alterations, stitch hooks, closures, and complete formal pants\"",
    "end": "2027-01-04T12:00:00-05:00",
-   "fetched_at": "2026-12-23T16:55:16.837407+00:00",
+   "fetched_at": "2026-12-24T16:54:14.588212+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building W41 (MET Warehouse), Room W41-1402 for the first 2 sessions; Metropolis makerspace for the remaining sessions.",
@@ -5239,7 +5231,7 @@
    ],
    "url": "https://calendar.mit.edu/event/pattern-to-prom-make-your-own-formal-pants"
   },
-  "last_seen": "2026-12-23T16:55:17+00:00",
+  "last_seen": "2026-12-24T16:54:15+00:00",
   "sequence": 1
  },
  "mit_all-54603701512458@harvard-mit-events": {
@@ -5254,7 +5246,7 @@
    "cancelled_marker": null,
    "description": "Interested in submitting a short video for the \"MIT in 3:00\" competition, but want to learn more about filmmaking? Join filmmaker Lucie McCormick for a 1-day workshop during IAP! Learn about storytelling through film. This hands-on workshop will be an overview of the audiovisual elements of filmmaking: story development, basic camera work and frame composition, and techniques for video editing. Participants will use their personal smartphones to capture footage in teams, and begin editing content into a short film for presentation at the end of the day. Registration required. Bring your smartphone for filming, and your own laptop. Information about necessary software will be communicated in advance of the workshop. Lunch will be available for workshop participants. This session is made possible by the Chris Pomiecko Memorial Fund and the Morningside Academic for Design IAP Mini-grant program, and is limited to 20 participants. About the Competition Inspired by Antje Ehmann’s and Harun Farocki’s world-wide video project “Labour in a Single Shot,” which explored the subject of work through short video clips, MIT in 3:00 asks competitors — What is your MIT? And can you show it in 3 minutes?",
    "end": "2027-01-12T17:00:00-05:00",
-   "fetched_at": "2026-12-23T16:55:16.838840+00:00",
+   "fetched_at": "2026-12-24T16:54:14.589129+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building 14, Room 14E-304",
@@ -5339,7 +5331,7 @@
    ],
    "url": "https://calendar.mit.edu/event/mit-in-3-2027-filmmaking-workshop"
   },
-  "last_seen": "2026-12-23T16:55:17+00:00",
+  "last_seen": "2026-12-24T16:54:15+00:00",
   "sequence": 0
  },
  "mit_all-54604838248279@harvard-mit-events": {
@@ -5803,7 +5795,7 @@
    "cancelled_marker": null,
    "description": "In these polarized times, what does it mean to hold a constructive dialogue? This professional development certificate program includes four workshop sessions on \"disagreeing well,” designed to equip you with skills of empathic intelligence for both listening to and speaking with others. We’ll meet over a catered lunch every week, because dialogue is always better over a shared meal. Each session will include both lecture and interactive activities drawing from research-based curricula. Instructors: Nathan Barczi, Nate Otey, and Katie Cist, of the Octet Collaborative This workshop may be taken on its own, or as part of the Dialogue and Collaboration Certificate for graduate students from Career Advising & Professional Development. To earn the certificate, participants also complete the Perspectives curriculum from the Constructive Dialogue Institute. To earn the certificate, please apply here by December 11. There is no application deadline to just participate in the workshop on its own.",
    "end": "2027-01-06T13:00:00-05:00",
-   "fetched_at": "2026-12-23T16:55:16.838304+00:00",
+   "fetched_at": "2026-12-24T16:54:14.588794+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building W11, Room Main Dining Room",
@@ -5911,7 +5903,7 @@
    "units": [],
    "url": "https://calendar.mit.edu/event/disagreeing-well-8296"
   },
-  "last_seen": "2026-12-23T16:55:17+00:00",
+  "last_seen": "2026-12-24T16:54:15+00:00",
   "sequence": 0
  },
  "mit_all-54708605460663@harvard-mit-events": {
@@ -6158,7 +6150,7 @@
    "cancelled_marker": null,
    "description": "Join IBM experts for a two-day immersive workshop, exploring agentic AI for complex system challenges! This intensive two-day immersion brings together MIT students and IBM experts to explore how Agentic AI can be applied to complex engineering, operational, and organizational challenges. You'll work in multidisciplinary teams to evaluate real-world industry problems, design AI-enabled solutions, and develop proof-of-concept recommendations with guidance from IBM practitioners. Everyone will get hands-on experience with IBM Bob, an AI coding agent. And you'll exchange knowledge and insights with participants from a wide range of technical and industry backgrounds. This experience is designed for MIT students and alumni of all levels and backgrounds. We will review registrations to confirm you're a member of the MIT community. The program will run from 9 AM to 5 PM at the MIT iHQ Hacker Reactor on Monday, January 11 and Tuesday, January 12. A detailed schedule will be provided to registrants upon arrival. Lunch will be provided on both days. The program host is MIT System Design and Management, the Institute's program in engineering and management focusing on professional education for technical leadership.",
    "end": "2027-01-11T17:00:00-05:00",
-   "fetched_at": "2026-12-23T16:55:16.838563+00:00",
+   "fetched_at": "2026-12-24T16:54:14.588952+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building E38 (MIT Welcome Center), Room Hacker Reactor, 7th Floor",
@@ -6277,12 +6269,12 @@
    ],
    "url": "https://calendar.mit.edu/event/agentic-ai-for-complex-systems-ibm-x-sdm-2027"
   },
-  "last_seen": "2026-12-23T16:55:17+00:00",
+  "last_seen": "2026-12-24T16:54:15+00:00",
   "sequence": 0
  },
  "mit_all-54745127413093@harvard-mit-events": {
   "calendar": "all",
-  "content_hash": "170a4430c8d3e1aa",
+  "content_hash": "7c76bfe5c509ddc4",
   "event": {
    "access": "open",
    "address": null,
@@ -6290,9 +6282,9 @@
    "alt_urls": [],
    "campus": "online",
    "cancelled_marker": null,
-   "description": "This workshop will introduce the PubShield suite of tools and review their use in your research, scholarship, and publishing workflows. PubShield is a collection of tools intended to complement your writing and submission processes for scholarly works, research articles and proposals, increasing your impact and effectiveness by checking for unintended errors or oversights prior to publication submission. You can access these tools through PubShield: RefGuard: Analyzes manuscript references for integrity and reliability risks iThenticate: Detects text similarity and potential originality concernsProofigAI: Scans scientific images for duplications, inconsistencies, and manipulations Use PubShield to reduce retraction risks, insure image integrity, and enhance submission excellence. PubShield will be available to MIT graduate students, postdoctoral fellows, and employees. MIT Libraries and the Research Integrity team in the Office of the Vice President for Research are partnering to provide this service to authors and to assist authors in meeting their needs. Register: Dec. 15, 12-1pm session Jan. 13, 12-1pm session",
-   "end": "2026-12-15T13:00:00-05:00",
-   "fetched_at": "2026-12-16T04:34:45.222170+00:00",
+   "description": "This workshop will introduce the PubShield suite of tools and review their use in your research, scholarship, and publishing workflows. PubShield is a collection of tools intended to complement your writing and submission processes for scholarly works, research articles and proposals, increasing your impact and effectiveness by checking for unintended errors or oversights prior to publication submission. You can access these tools through PubShield: RefGuard: Analyzes manuscript references for integrity and reliability risks iThenticate: Detects text similarity and potential originality concernsProofigAI: Scans scientific images for duplications, inconsistencies, and manipulations Use PubShield to reduce retraction risks, insure image integrity, and enhance submission excellence. PubShield will be available to MIT graduate students, postdoctoral fellows, and employees. MIT Libraries and the Research Integrity team in the Office of the Vice President for Research are partnering to provide this service to authors and to assist authors in meeting their needs. Register for Jan. 13, 12-1pm session",
+   "end": "2027-01-13T13:00:00-05:00",
+   "fetched_at": "2026-12-24T16:54:14.589402+00:00",
    "is_virtual": true,
    "kind": "workshop",
    "location": null,
@@ -6338,14 +6330,14 @@
     "recurring": false
    },
    "registration_deadline": null,
-   "registration_url": "https://libcal.mit.edu/calendar/events/pubshield_20261215",
+   "registration_url": "https://libcal.mit.edu/event/18034265",
    "score": 0.0,
    "score_detail": {},
-   "sequence": 0,
+   "sequence": 1,
    "series": null,
    "source": "mit_all",
    "speaker": null,
-   "start": "2026-12-15T12:00:00-05:00",
+   "start": "2027-01-13T12:00:00-05:00",
    "status": "CONFIRMED",
    "title": "PubShield@MIT: Enhancing Submission Excellence",
    "topics": [
@@ -6358,8 +6350,8 @@
    ],
    "url": "https://calendar.mit.edu/event/pubshieldmit-enhancing-submission-excellence"
   },
-  "last_seen": "2026-12-16T04:34:46+00:00",
-  "sequence": 0
+  "last_seen": "2026-12-24T16:54:15+00:00",
+  "sequence": 1
  },
  "mit_all-54747012434599@harvard-mit-events": {
   "calendar": null,
@@ -6373,7 +6365,7 @@
    "cancelled_marker": null,
    "description": "Join QuesTek’s ICME experts at SRG 2027 for a two-day workshop featuring the award-winning ICMD® materials design and engineering software. This workshop will provide valuable insights into how the ICMD® platform and Materials by Design® technology can be utilized to design, develop, and deploy materials. During the workshop, attendees will receive an overview of ICME methodologies, engage with ICME experts, view software demonstrations and gain hands-on experience with ICMD®. We will showcase material models that can be leveraged across any industry that requires high-performance alloys. Engineers will see how they can overcome materials challenges, optimize existing alloys and processes, and accelerate deployment of new alloys and processes. QuesTek, a leader in Integrated Computational Materials Engineering (ICME), launched the ICMD® software platform in 2023, ushering in the digital transformation of materials science. The two-day Computational Materials Design Workshop will be on January 6-7, 2027. This short course is hosted by the MIT Materials Research Laboratory (MRL). Registration Link: https://www.eventbrite.ie/e/integrated-computational-materials-design-icmd-short-course-tickets-2004667397149?aff=oddtdtcreator&utm_source=hs_email&utm_medium=email&_hsenc=p2ANqtz--4U_CZf-l1oXdJ2Do9sQqOKvLMW_3CIqNKJRKXZUmMJp6KykjN9b3LQBXSbJejUkeEFYhY",
    "end": "2027-01-06T17:00:00-05:00",
-   "fetched_at": "2026-12-23T16:55:16.838013+00:00",
+   "fetched_at": "2026-12-24T16:54:14.588625+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building 4, Room 013",
@@ -6461,7 +6453,7 @@
    ],
    "url": "https://calendar.mit.edu/event/integrated-computational-materials-design-icmd-course"
   },
-  "last_seen": "2026-12-23T16:55:17+00:00",
+  "last_seen": "2026-12-24T16:54:15+00:00",
   "sequence": 0
  },
  "mit_all-54805561688735@harvard-mit-events": {
@@ -6476,7 +6468,7 @@
    "cancelled_marker": null,
    "description": "Think you're funny? Want to learn how to be funny and make people laugh? SHASS and the de Florez Fund for humor invite MIT students, faculty, and staff to join comedian Dan Crohn from Last Comic Standing for the Stand-Up Crash Course! Participants will learn the fundamentals of comedy writing, performance techniques, and how to construct their own stand-up set. Material will be workshopped in a supportive, constructive environment. The course includes eight workshop sessions and concludes with a final graduation performance on January 29. Participants must commit to regular attendance and to the final performance.",
    "end": "2027-01-04T16:00:00-05:00",
-   "fetched_at": "2026-12-23T16:55:16.837662+00:00",
+   "fetched_at": "2026-12-24T16:54:14.588380+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": null,
@@ -6603,7 +6595,7 @@
    ],
    "url": "https://calendar.mit.edu/event/stand-up-comedy-crash-course-2964"
   },
-  "last_seen": "2026-12-23T16:55:17+00:00",
+  "last_seen": "2026-12-24T16:54:15+00:00",
   "sequence": 0
  },
  "mit_building_e14-54655524021592@harvard-mit-events": {
@@ -6983,50 +6975,6 @@
    "url": "https://www.csail.mit.edu/event/sony-student-street-takeover"
   },
   "last_seen": "2026-12-02T07:20:41+00:00",
-  "sequence": 0
- },
- "mit_csail-15127@harvard-mit-events": {
-  "calendar": "priority",
-  "content_hash": "896b3b934dfc6966",
-  "event": {
-   "access": "check",
-   "address": "32 Vassar Street, Cambridge, MA 02139",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_mit",
-   "cancelled_marker": null,
-   "description": "Speaker: Sridevi Navulur (Tenstorrent) Developing a verification environment from a written specification involves translating requirements into test plans, checkers, stimulus, and coverage goals. This talk describes an AI-assisted Spec-to-DV flow that uses AI agents to extract requirements, draft verification plans, generate assertions and reference models, build testbench components and tests, and analyze failures and coverage gaps. Compile, lint, simulation, and formal checks are used to evaluate the generated work. Engineers revi https://www.csail.mit.edu/event/ai-assisted-spec-dv-specification-verification-closure",
-   "end": "2026-11-23T16:00:00-05:00",
-   "fetched_at": "2026-11-23T21:46:57.118379+00:00",
-   "is_virtual": false,
-   "kind": "lecture",
-   "location": "32_G882",
-   "raw_facets": {
-    "categories": [],
-    "ics_uid": "15127@csail.mit.edu",
-    "ics_url": "",
-    "organizer": "",
-    "status": ""
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "mit_csail",
-   "speaker": "Sridevi Navulur (Tenstorrent) Developing a verification environment from a written specification involves translating re",
-   "start": "2026-11-23T15:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "AI-Assisted Spec-to-DV: From Specification to Verification Closure",
-   "topics": [],
-   "uid": "mit_csail-15127@harvard-mit-events",
-   "units": [
-    "MIT CSAIL"
-   ],
-   "url": "https://www.csail.mit.edu/event/ai-assisted-spec-dv-specification-verification-closure"
-  },
-  "last_seen": "2026-11-23T21:47:00+00:00",
   "sequence": 0
  },
  "mit_csail-15135@harvard-mit-events": {
@@ -8141,7 +8089,7 @@
    "cancelled_marker": null,
    "description": "The Nexus of Games and AI III Sony Interactive Entertainment (SIE), the gaming arm of Sony and the powerhouse behind PlayStation, is back for a third year of IAP (MIT's Independent Activities Period). Curious about the future of games with AI? SIE, as a member of CSAIL Alliances, is offering a month-long, for-credit (3 credits) IAP course, The Nexus of Games and AI, 6.S918. Learn from the best and win awesome prizes! Whether you're a gamer, a creator, a technologist, or simply curious, thi https://www.csail.mit.edu/event/mit-iap-nexus-games-and-ai-iii-sony-interactive-entertainment",
    "end": "2027-01-04T16:00:00-05:00",
-   "fetched_at": "2026-12-23T16:55:14.905291+00:00",
+   "fetched_at": "2026-12-24T16:54:13.425211+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": null,
@@ -8170,7 +8118,7 @@
    ],
    "url": "https://www.csail.mit.edu/event/mit-iap-nexus-games-and-ai-iii-sony-interactive-entertainment"
   },
-  "last_seen": "2026-12-23T16:55:17+00:00",
+  "last_seen": "2026-12-24T16:54:15+00:00",
   "sequence": 1
  },
  "mit_media_lab-aha-seminar-grace-liu@harvard-mit-events": {
@@ -8306,51 +8254,6 @@
    "url": "https://www.media.mit.edu/events/bonus-seminar/"
   },
   "last_seen": "2026-11-24T20:24:27+00:00",
-  "sequence": 0
- },
- "mit_media_lab-boulez-at-100-gloria-cheng-and-ralph-van-raat@harvard-mit-events": {
-  "calendar": "all",
-  "content_hash": "0072ecc50992d449",
-  "event": {
-   "access": "check",
-   "address": "75 Amherst Street, Cambridge, MA 02139",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_mit",
-   "cancelled_marker": null,
-   "description": "Reimagining Boulez at 100 through performance, technology, and dialogue.",
-   "end": "2026-11-23T21:00:00-05:00",
-   "fetched_at": "2026-11-23T21:46:57.575219+00:00",
-   "is_virtual": false,
-   "kind": "lecture",
-   "location": "MIT Media Lab (E14)",
-   "raw_facets": {
-    "end_date_text": "",
-    "end_time_text": "9:00pm ET",
-    "eyebrow": "Event",
-    "slug": "boulez-at-100-gloria-cheng-and-ralph-van-raat",
-    "start_date_text": "November 23, 2026",
-    "start_time_text": "7:30pm —"
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "mit_media_lab",
-   "speaker": null,
-   "start": "2026-11-23T19:30:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Boulez at 100: Celebrating the Musical Legacy of Pierre Boulez with Gloria Cheng, Ralph van Raat & Tod Machover",
-   "topics": [],
-   "uid": "mit_media_lab-boulez-at-100-gloria-cheng-and-ralph-van-raat@harvard-mit-events",
-   "units": [
-    "MIT Media Lab"
-   ],
-   "url": "https://www.media.mit.edu/events/boulez-at-100-gloria-cheng-and-ralph-van-raat/"
-  },
-  "last_seen": "2026-11-23T21:47:00+00:00",
   "sequence": 0
  },
  "mit_media_lab-charles-spence-gastronomy-and-beyond@harvard-mit-events": {
@@ -8500,7 +8403,7 @@
    "cancelled_marker": null,
    "description": "Human Touch is a one-day software hackathon on how people and AI can think together. Hosted by the MIT Media Lab's Advancing Humans with AI...",
    "end": "2027-01-14T17:00:00-05:00",
-   "fetched_at": "2026-12-23T16:55:15.319808+00:00",
+   "fetched_at": "2026-12-24T16:54:13.675326+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "MIT Media Lab (E14)",
@@ -8530,7 +8433,7 @@
    ],
    "url": "https://www.media.mit.edu/events/human-touch-mit-media-lab-hackathon-sponsored-by-google-deepmind/"
   },
-  "last_seen": "2026-12-23T16:55:17+00:00",
+  "last_seen": "2026-12-24T16:54:15+00:00",
   "sequence": 0
  },
  "mit_media_lab-lennart-justen-dissertation-defense@harvard-mit-events": {

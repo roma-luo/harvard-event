@@ -9,7 +9,7 @@ BEGIN:VEVENT
 SUMMARY:[开放] Pattern to Prom: Make your own formal pants
 DTSTART;TZID=America/New_York:20270104T100000
 DTEND;TZID=America/New_York:20270104T120000
-DTSTAMP:20261223T165517Z
+DTSTAMP:20261224T165415Z
 UID:mit_all-54568787913890@harvard-mit-events
 SEQUENCE:1
 DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
@@ -23,7 +23,7 @@ DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
  pace for the remaining sessions.\n活动页：https://calendar.mit.edu/eve
  nt/pattern-to-prom-make-your-own-formal-pants\n报名：https://mad.mit.ed
  u/events/2027-mad-iap\n\n来源：mit_all｜得分 0｜抓取于 2026-12-2
- 3 16:55
+ 4 16:54
 LOCATION:3 Vassar Street\, Cambridge\, MA\, 02139
 STATUS:CONFIRMED
 URL:https://calendar.mit.edu/event/pattern-to-prom-make-your-own-formal-pa
@@ -33,14 +33,14 @@ BEGIN:VEVENT
 SUMMARY:[开放] Second Saturdays Story Time
 DTSTART;TZID=America/New_York:20270109T110000
 DTEND;TZID=America/New_York:20270109T113000
-DTSTAMP:20261223T165517Z
+DTSTAMP:20261224T165415Z
 UID:harvard_art_museums-4304@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：开放（无需报名）\n类型：社交\n\n摘要
  ：Join us for Second Saturdays Story Time\, where local librarians read s
  tories in the galleries!\n\n地点：Harvard Art Museums\n活动页：http
  s://harvardartmuseums.org/event/4304\n\n来源：harvard_art_museums｜得
- 分 2｜抓取于 2026-12-23 16:55
+ 分 2｜抓取于 2026-12-24 16:54
 LOCATION:32 Quincy Street\, Cambridge\, MA
 STATUS:CONFIRMED
 URL:https://harvardartmuseums.org/event/4304
@@ -49,7 +49,7 @@ BEGIN:VEVENT
 SUMMARY:[开放] "MIT in 3:00" Filmmaking Workshop
 DTSTART;TZID=America/New_York:20270112T093000
 DTEND;TZID=America/New_York:20270112T170000
-DTSTAMP:20261223T165517Z
+DTSTAMP:20261224T165415Z
 UID:mit_all-54603701512458@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
@@ -61,25 +61,46 @@ DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
  \, and techniques for video editing. P…\n\n地点：Building 14\, Room 1
  4E-304\n活动页：https://calendar.mit.edu/event/mit-in-3-2027-filmmakin
  g-workshop\n报名：https://airtable.com/appyHRs321eeXDok7/pagy8OuuwmBegx
- njK/form\n\n来源：mit_all｜得分 0｜抓取于 2026-12-23 16:55
+ njK/form\n\n来源：mit_all｜得分 0｜抓取于 2026-12-24 16:54
 LOCATION:474-160 Memorial Drive\, Cambridge\, MA\, 02139
 STATUS:CONFIRMED
 URL:https://calendar.mit.edu/event/mit-in-3-2027-filmmaking-workshop
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[开放] PubShield@MIT: Enhancing Submission Excellence
+DTSTART;TZID=America/New_York:20270113T120000
+DTEND;TZID=America/New_York:20270113T130000
+DTSTAMP:20261224T165415Z
+UID:mit_all-54745127413093@harvard-mit-events
+SEQUENCE:1
+DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
+ 要：This workshop will introduce the PubShield suite of tools and review
+  their use in your research\, scholarship\, and publishing workflows. PubS
+ hield is a collection of tools intended to complement your writing and sub
+ mission processes for scholarly works\, research articles and proposals\, 
+ increasing your impact and effectiveness by checking for unintended errors
+  or oversights prior to publication sub…\n\n活动页：https://calendar
+ .mit.edu/event/pubshieldmit-enhancing-submission-excellence\n报名：http
+ s://libcal.mit.edu/event/18034265\n\n来源：mit_all｜得分 1｜抓取
+ 于 2026-12-24 16:54
+STATUS:CONFIRMED
+URL:https://calendar.mit.edu/event/pubshieldmit-enhancing-submission-excel
+ lence
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[开放] Activation of Moholy-Nagy’s _Light Prop for an Electric
   Stage_
 DTSTART;TZID=America/New_York:20270114T003000
 DTEND;TZID=America/New_York:20270114T130000
-DTSTAMP:20261223T165517Z
+DTSTAMP:20261224T165415Z
 UID:harvard_art_museums-4205@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：开放（无需报名）\n类型：讲座｜系列：
  Gallery Talk\n\n摘要：Join staff as they discuss and activate this expe
  rimental device from 1930 by Bauhaus pioneer László Moholy-Nagy.\n\n地
  点：Harvard Art Museums\n活动页：https://harvardartmuseums.org/event
- /4205\n\n来源：harvard_art_museums｜得分 2｜抓取于 2026-12-23 16
- :55
+ /4205\n\n来源：harvard_art_museums｜得分 2｜抓取于 2026-12-24 16
+ :54
 LOCATION:32 Quincy Street\, Cambridge\, MA
 STATUS:CONFIRMED
 URL:https://harvardartmuseums.org/event/4205
