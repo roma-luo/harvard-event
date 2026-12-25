@@ -9,7 +9,7 @@ BEGIN:VEVENT
 SUMMARY:[开放] Pattern to Prom: Make your own formal pants
 DTSTART;TZID=America/New_York:20270104T100000
 DTEND;TZID=America/New_York:20270104T120000
-DTSTAMP:20261224T165415Z
+DTSTAMP:20261225T165515Z
 UID:mit_all-54568787913890@harvard-mit-events
 SEQUENCE:1
 DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
@@ -23,7 +23,7 @@ DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
  pace for the remaining sessions.\n活动页：https://calendar.mit.edu/eve
  nt/pattern-to-prom-make-your-own-formal-pants\n报名：https://mad.mit.ed
  u/events/2027-mad-iap\n\n来源：mit_all｜得分 0｜抓取于 2026-12-2
- 4 16:54
+ 5 16:55
 LOCATION:3 Vassar Street\, Cambridge\, MA\, 02139
 STATUS:CONFIRMED
 URL:https://calendar.mit.edu/event/pattern-to-prom-make-your-own-formal-pa
@@ -33,14 +33,14 @@ BEGIN:VEVENT
 SUMMARY:[开放] Second Saturdays Story Time
 DTSTART;TZID=America/New_York:20270109T110000
 DTEND;TZID=America/New_York:20270109T113000
-DTSTAMP:20261224T165415Z
+DTSTAMP:20261225T165515Z
 UID:harvard_art_museums-4304@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：开放（无需报名）\n类型：社交\n\n摘要
  ：Join us for Second Saturdays Story Time\, where local librarians read s
  tories in the galleries!\n\n地点：Harvard Art Museums\n活动页：http
  s://harvardartmuseums.org/event/4304\n\n来源：harvard_art_museums｜得
- 分 2｜抓取于 2026-12-24 16:54
+ 分 2｜抓取于 2026-12-25 16:55
 LOCATION:32 Quincy Street\, Cambridge\, MA
 STATUS:CONFIRMED
 URL:https://harvardartmuseums.org/event/4304
@@ -49,7 +49,7 @@ BEGIN:VEVENT
 SUMMARY:[开放] "MIT in 3:00" Filmmaking Workshop
 DTSTART;TZID=America/New_York:20270112T093000
 DTEND;TZID=America/New_York:20270112T170000
-DTSTAMP:20261224T165415Z
+DTSTAMP:20261225T165515Z
 UID:mit_all-54603701512458@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
@@ -61,7 +61,7 @@ DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
  \, and techniques for video editing. P…\n\n地点：Building 14\, Room 1
  4E-304\n活动页：https://calendar.mit.edu/event/mit-in-3-2027-filmmakin
  g-workshop\n报名：https://airtable.com/appyHRs321eeXDok7/pagy8OuuwmBegx
- njK/form\n\n来源：mit_all｜得分 0｜抓取于 2026-12-24 16:54
+ njK/form\n\n来源：mit_all｜得分 0｜抓取于 2026-12-25 16:55
 LOCATION:474-160 Memorial Drive\, Cambridge\, MA\, 02139
 STATUS:CONFIRMED
 URL:https://calendar.mit.edu/event/mit-in-3-2027-filmmaking-workshop
@@ -70,7 +70,7 @@ BEGIN:VEVENT
 SUMMARY:[开放] PubShield@MIT: Enhancing Submission Excellence
 DTSTART;TZID=America/New_York:20270113T120000
 DTEND;TZID=America/New_York:20270113T130000
-DTSTAMP:20261224T165415Z
+DTSTAMP:20261225T165515Z
 UID:mit_all-54745127413093@harvard-mit-events
 SEQUENCE:1
 DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
@@ -82,7 +82,7 @@ DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
   or oversights prior to publication sub…\n\n活动页：https://calendar
  .mit.edu/event/pubshieldmit-enhancing-submission-excellence\n报名：http
  s://libcal.mit.edu/event/18034265\n\n来源：mit_all｜得分 1｜抓取
- 于 2026-12-24 16:54
+ 于 2026-12-25 16:55
 STATUS:CONFIRMED
 URL:https://calendar.mit.edu/event/pubshieldmit-enhancing-submission-excel
  lence
@@ -92,17 +92,55 @@ SUMMARY:[开放] Activation of Moholy-Nagy’s _Light Prop for an Electric
   Stage_
 DTSTART;TZID=America/New_York:20270114T003000
 DTEND;TZID=America/New_York:20270114T130000
-DTSTAMP:20261224T165415Z
+DTSTAMP:20261225T165515Z
 UID:harvard_art_museums-4205@harvard-mit-events
 SEQUENCE:0
 DESCRIPTION:准入：开放（无需报名）\n类型：讲座｜系列：
  Gallery Talk\n\n摘要：Join staff as they discuss and activate this expe
  rimental device from 1930 by Bauhaus pioneer László Moholy-Nagy.\n\n地
  点：Harvard Art Museums\n活动页：https://harvardartmuseums.org/event
- /4205\n\n来源：harvard_art_museums｜得分 2｜抓取于 2026-12-24 16
- :54
+ /4205\n\n来源：harvard_art_museums｜得分 2｜抓取于 2026-12-25 16
+ :55
 LOCATION:32 Quincy Street\, Cambridge\, MA
 STATUS:CONFIRMED
 URL:https://harvardartmuseums.org/event/4205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[开放] Visual Sensemaking
+DTSTART;TZID=America/New_York:20270114T090000
+DTEND;TZID=America/New_York:20270115T043000
+DTSTAMP:20261225T165515Z
+UID:mit_all-54789289301105@harvard-mit-events
+SEQUENCE:0
+DESCRIPTION:准入：开放（无需报名）\n类型：工作坊\n\n摘
+ 要：In an age of increasing complexity\, the ability to make sense of ou
+ r experiences and find direction has never been more needed. Visual Sensem
+ aking (VS) is a practice that engages our creative capacities to reveal pa
+ tterns\, make meaning\, and discover new possibilities. It serves as both 
+ mirror and compass in times of change. This exploratory\, hands-on worksho
+ p introduces Visual Sensemaking as an e…\n\n地点：Building E62\, Room
+  176\n活动页：https://calendar.mit.edu/event/visual-sensemaking\n报
+ 名：https://www.visual-practice.com/mit2027iap\n\n来源：mit_all｜得
+ 分 0｜抓取于 2026-12-25 16:55
+LOCATION:100 Main Street\, Cambridge\, MA\, 02142
+STATUS:CONFIRMED
+URL:https://calendar.mit.edu/event/visual-sensemaking
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[需确认] The “Choose To Be Human” Kickoff
+DTSTART;TZID=America/New_York:20270116T083000
+DTEND;TZID=America/New_York:20270116T133000
+DTSTAMP:20261225T165515Z
+UID:mit_media_lab-the-choose-to-be-human-kickoff@harvard-mit-events
+SEQUENCE:0
+DESCRIPTION:准入：需确认（请看活动页要求）\n类型：讲座
+ \n\n摘要：The “Choose To Be Human” Kickoff EventThe Octet Collabora
+ tive is launching a new three-year "Choose To Be Human" initiative to help
+  yo...\n\n地点：MIT Media Lab (E14)\n活动页：https://www.media.mit.
+ edu/events/the-choose-to-be-human-kickoff/\n\n来源：mit_media_lab｜得
+ 分 0｜抓取于 2026-12-25 16:55
+LOCATION:75 Amherst Street\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+URL:https://www.media.mit.edu/events/the-choose-to-be-human-kickoff/
 END:VEVENT
 END:VCALENDAR
