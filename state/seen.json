@@ -306,53 +306,6 @@
   "last_seen": "2026-12-03T12:06:51+00:00",
   "sequence": 0
  },
- "harvard_art_museums-4123@harvard-mit-events": {
-  "calendar": null,
-  "content_hash": "beb655c7df318457",
-  "event": {
-   "access": "open",
-   "address": "32 Quincy Street, Cambridge, MA",
-   "all_day": false,
-   "alt_urls": [],
-   "campus": "cambridge_harvard",
-   "cancelled_marker": null,
-   "description": "The Harvard Art Museums will be closed for Thanksgiving.",
-   "end": "2026-11-26T17:00:00-05:00",
-   "fetched_at": "2026-11-26T19:19:12.865037+00:00",
-   "is_virtual": false,
-   "kind": "social",
-   "location": "Harvard Art Museums",
-   "raw_facets": {
-    "event_type": "Special Event",
-    "exhibition_id": null,
-    "info": [],
-    "participation": null,
-    "start_time": "10:00 AM",
-    "type": 7
-   },
-   "registration_deadline": null,
-   "registration_url": null,
-   "score": 0.0,
-   "score_detail": {},
-   "sequence": 0,
-   "series": null,
-   "source": "harvard_art_museums",
-   "speaker": null,
-   "start": "2026-11-26T10:00:00-05:00",
-   "status": "CONFIRMED",
-   "title": "Museums Closed",
-   "topics": [
-    "Special Event"
-   ],
-   "uid": "harvard_art_museums-4123@harvard-mit-events",
-   "units": [
-    "Harvard Art Museums"
-   ],
-   "url": "https://harvardartmuseums.org/event/4123"
-  },
-  "last_seen": "2026-11-26T19:19:15+00:00",
-  "sequence": 0
- },
  "harvard_art_museums-4124@harvard-mit-events": {
   "calendar": null,
   "content_hash": "00b93b7e760b0ead",
@@ -459,7 +412,7 @@
    "cancelled_marker": null,
    "description": "The Harvard Art Museums will be closed on New Year’s Day.",
    "end": "2027-01-01T17:00:00-05:00",
-   "fetched_at": "2026-12-25T16:55:11.852433+00:00",
+   "fetched_at": "2026-12-26T15:57:13.031377+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -491,7 +444,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4126"
   },
-  "last_seen": "2026-12-25T16:55:15+00:00",
+  "last_seen": "2026-12-26T15:57:15+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4138@harvard-mit-events": {
@@ -556,6 +509,70 @@
    "url": "https://harvardartmuseums.org/event/4138"
   },
   "last_seen": "2026-12-13T01:38:14+00:00",
+  "sequence": 0
+ },
+ "harvard_art_museums-4139@harvard-mit-events": {
+  "calendar": "all",
+  "content_hash": "ac4be62903fb1b7e",
+  "event": {
+   "access": "open",
+   "address": "32 Quincy Street, Cambridge, MA",
+   "all_day": false,
+   "alt_urls": [],
+   "campus": "cambridge_harvard",
+   "cancelled_marker": null,
+   "description": "Join us for an in-depth tour of the special exhibition On Location: Drawing the Outdoors , led by exhibition curator Joachim Homann.",
+   "end": "2027-01-16T13:00:00-05:00",
+   "fetched_at": "2026-12-26T15:57:13.031772+00:00",
+   "is_virtual": false,
+   "kind": "social",
+   "location": "Harvard Art Museums",
+   "raw_facets": {
+    "event_type": "Tour",
+    "exhibition_id": 6562,
+    "info": [
+     {
+      "label": "How to join",
+      "value": "Check in at the Visitor Services desk; space is limited."
+     },
+     {
+      "label": "Fee",
+      "value": "This is a free event."
+     },
+     {
+      "label": "Accessibility accommodations",
+      "value": "If you would like to request accommodations for your visit, please contact Visitor Services at <a href=\"mailto:am_register@harvard.edu\">am_register@harvard.edu</a> or 617-495-9400. For more details about accommodations at the museums, please see the <a href=\"https://harvardartmuseums.org/visit/accessibility/museum-access\">Accessibility</a> page.\n"
+     },
+     {
+      "label": "General info",
+      "value": "The <a href=\"/visit\">museum visit page</a> has general guidelines for your visit."
+     }
+    ],
+    "participation": 3,
+    "start_time": "12:00 PM",
+    "type": 12
+   },
+   "registration_deadline": null,
+   "registration_url": null,
+   "score": 0.0,
+   "score_detail": {},
+   "sequence": 0,
+   "series": null,
+   "source": "harvard_art_museums",
+   "speaker": null,
+   "start": "2027-01-16T12:00:00-05:00",
+   "status": "CONFIRMED",
+   "title": "Exhibition Tour: _On Location: Drawing the Outdoors_",
+   "topics": [
+    "Tour"
+   ],
+   "uid": "harvard_art_museums-4139@harvard-mit-events",
+   "units": [
+    "Harvard Art Museums"
+   ],
+   "url": "https://harvardartmuseums.org/event/4139"
+  },
+  "last_seen": "2026-12-26T15:57:15+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4140@harvard-mit-events": {
@@ -1038,7 +1055,7 @@
    "cancelled_marker": null,
    "description": "Join staff as they discuss and activate this experimental device from 1930 by Bauhaus pioneer László Moholy-Nagy.",
    "end": "2027-01-14T13:00:00-05:00",
-   "fetched_at": "2026-12-25T16:55:11.852854+00:00",
+   "fetched_at": "2026-12-26T15:57:13.031635+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "Harvard Art Museums",
@@ -1087,7 +1104,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4205"
   },
-  "last_seen": "2026-12-25T16:55:15+00:00",
+  "last_seen": "2026-12-26T15:57:15+00:00",
   "sequence": 0
  },
  "harvard_art_museums-4207@harvard-mit-events": {
@@ -2209,7 +2226,7 @@
    "cancelled_marker": null,
    "description": "Join us for Second Saturdays Story Time, where local librarians read stories in the galleries!",
    "end": "2027-01-09T11:30:00-05:00",
-   "fetched_at": "2026-12-25T16:55:11.852649+00:00",
+   "fetched_at": "2026-12-26T15:57:13.031518+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": "Harvard Art Museums",
@@ -2262,7 +2279,7 @@
    ],
    "url": "https://harvardartmuseums.org/event/4304"
   },
-  "last_seen": "2026-12-25T16:55:15+00:00",
+  "last_seen": "2026-12-26T15:57:15+00:00",
   "sequence": 0
  },
  "harvard_gsd-2690872@harvard-mit-events": {
@@ -2277,7 +2294,7 @@
    "cancelled_marker": null,
    "description": "J-Term is a period on campus between the fall and spring semesters that allows students to engage in unique academic and extracurricular activities. This concept provides an opportunity for learning experiences that differ from regular course offerings. In the same spirit, the GSD Alumni Council invites you to participate in J-Term Regional Gatherings, extending this [...]",
    "end": "2027-01-07T18:00:00-05:00",
-   "fetched_at": "2026-12-25T16:55:10.210752+00:00",
+   "fetched_at": "2026-12-26T15:57:11.385325+00:00",
    "is_virtual": false,
    "kind": "social",
    "location": null,
@@ -2327,7 +2344,7 @@
    ],
    "url": "https://www.gsd.harvard.edu/event/gsd-j-term-regional-gatherings-2027/"
   },
-  "last_seen": "2026-12-25T16:55:15+00:00",
+  "last_seen": "2026-12-26T15:57:15+00:00",
   "sequence": 1
  },
  "harvard_hbs-41775723018740@harvard-mit-events": {
@@ -3945,7 +3962,7 @@
    "cancelled_marker": null,
    "description": "Build for Ukraine Join us for a jproject-based course to work with organizational and institutional stakeholders and end-users to analyze challenges and develop solutions for Ukraine. All those interested in participating should register at https://sites.mit.edu/build4ukraine/. (Optional - available as a 6-unit IAP course, EC.S01 U/EC.S11 G. Must register for Course Credit.) Student teams will work directly with expert and user groups from Ukraine, the United States, and other locations. Challenge problems will include projects within three general categories: Participatory Democracy, Civil Defense and Societal Resilience. See website for more details. The class is open to everyone, with in-person class meetings on MIT campus and a remote Zoom option.",
    "end": "2027-01-13T14:00:00-05:00",
-   "fetched_at": "2026-12-25T16:55:14.949236+00:00",
+   "fetched_at": "2026-12-26T15:57:15.031866+00:00",
    "is_virtual": true,
    "kind": "workshop",
    "location": "Building E38 (MIT Welcome Center), Room E38-579",
@@ -4104,7 +4121,7 @@
    ],
    "url": "https://calendar.mit.edu/event/build-for-ukraine-2026-ecs01ecs11"
   },
-  "last_seen": "2026-12-25T16:55:15+00:00",
+  "last_seen": "2026-12-26T15:57:15+00:00",
   "sequence": 0
  },
  "mit_all-54505705069769@harvard-mit-events": {
@@ -5064,7 +5081,7 @@
    "cancelled_marker": null,
    "description": "Ever wanted a pair of tailored formal pants, or wondered how the fit differs to off-the-rack? This 4-week IAP activity is for you. We'll explore how 2D patterns affect garment silhouette, draft patterns, and sew formal pants. Whether you prefer a crisp, structured tuxedo look or fluid, high-movement dance pants, we've got you covered. NOTE: To fit within 4 weeks, we will not be covering pockets or belt loops. Most fabric provided will be black. Schedule Week 1 Evaluate textile properties and analyze how 2D pattern geometry translates into a 3D structure and drapeMeasure 10 anatomical metrics and formulate a personalized pattern from scratchWeek 2 Customize design, select fabric, and add mark stitch and basting linesCut fabric panels, plan order of operations, learn and practice sewingWeek 3 Serge, sew, and stitch fabric panels to craft the final garmentInstall zipper, waistband, and any custom design choicesWeek 4 Diagnose fit and drape anomalies in a live fittingMake alterations, stitch hooks, closures, and complete formal pants\"",
    "end": "2027-01-04T12:00:00-05:00",
-   "fetched_at": "2026-12-25T16:55:14.948022+00:00",
+   "fetched_at": "2026-12-26T15:57:15.031102+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building W41 (MET Warehouse), Room W41-1402 for the first 2 sessions; Metropolis makerspace for the remaining sessions.",
@@ -5167,7 +5184,7 @@
    ],
    "url": "https://calendar.mit.edu/event/pattern-to-prom-make-your-own-formal-pants"
   },
-  "last_seen": "2026-12-25T16:55:15+00:00",
+  "last_seen": "2026-12-26T15:57:15+00:00",
   "sequence": 1
  },
  "mit_all-54603701512458@harvard-mit-events": {
@@ -5182,7 +5199,7 @@
    "cancelled_marker": null,
    "description": "Interested in submitting a short video for the \"MIT in 3:00\" competition, but want to learn more about filmmaking? Join filmmaker Lucie McCormick for a 1-day workshop during IAP! Learn about storytelling through film. This hands-on workshop will be an overview of the audiovisual elements of filmmaking: story development, basic camera work and frame composition, and techniques for video editing. Participants will use their personal smartphones to capture footage in teams, and begin editing content into a short film for presentation at the end of the day. Registration required. Bring your smartphone for filming, and your own laptop. Information about necessary software will be communicated in advance of the workshop. Lunch will be available for workshop participants. This session is made possible by the Chris Pomiecko Memorial Fund and the Morningside Academic for Design IAP Mini-grant program, and is limited to 20 participants. About the Competition Inspired by Antje Ehmann’s and Harun Farocki’s world-wide video project “Labour in a Single Shot,” which explored the subject of work through short video clips, MIT in 3:00 asks competitors — What is your MIT? And can you show it in 3 minutes?",
    "end": "2027-01-12T17:00:00-05:00",
-   "fetched_at": "2026-12-25T16:55:14.949082+00:00",
+   "fetched_at": "2026-12-26T15:57:15.031776+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building 14, Room 14E-304",
@@ -5267,7 +5284,7 @@
    ],
    "url": "https://calendar.mit.edu/event/mit-in-3-2027-filmmaking-workshop"
   },
-  "last_seen": "2026-12-25T16:55:15+00:00",
+  "last_seen": "2026-12-26T15:57:15+00:00",
   "sequence": 0
  },
  "mit_all-54604838248279@harvard-mit-events": {
@@ -5731,7 +5748,7 @@
    "cancelled_marker": null,
    "description": "In these polarized times, what does it mean to hold a constructive dialogue? This professional development certificate program includes four workshop sessions on \"disagreeing well,” designed to equip you with skills of empathic intelligence for both listening to and speaking with others. We’ll meet over a catered lunch every week, because dialogue is always better over a shared meal. Each session will include both lecture and interactive activities drawing from research-based curricula. Instructors: Nathan Barczi, Nate Otey, and Katie Cist, of the Octet Collaborative This workshop may be taken on its own, or as part of the Dialogue and Collaboration Certificate for graduate students from Career Advising & Professional Development. To earn the certificate, participants also complete the Perspectives curriculum from the Constructive Dialogue Institute. To earn the certificate, please apply here by December 11. There is no application deadline to just participate in the workshop on its own.",
    "end": "2027-01-06T13:00:00-05:00",
-   "fetched_at": "2026-12-25T16:55:14.948697+00:00",
+   "fetched_at": "2026-12-26T15:57:15.031533+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building W11, Room Main Dining Room",
@@ -5839,7 +5856,7 @@
    "units": [],
    "url": "https://calendar.mit.edu/event/disagreeing-well-8296"
   },
-  "last_seen": "2026-12-25T16:55:15+00:00",
+  "last_seen": "2026-12-26T15:57:15+00:00",
   "sequence": 0
  },
  "mit_all-54708605460663@harvard-mit-events": {
@@ -6086,7 +6103,7 @@
    "cancelled_marker": null,
    "description": "Join IBM experts for a two-day immersive workshop, exploring agentic AI for complex system challenges! This intensive two-day immersion brings together MIT students and IBM experts to explore how Agentic AI can be applied to complex engineering, operational, and organizational challenges. You'll work in multidisciplinary teams to evaluate real-world industry problems, design AI-enabled solutions, and develop proof-of-concept recommendations with guidance from IBM practitioners. Everyone will get hands-on experience with IBM Bob, an AI coding agent. And you'll exchange knowledge and insights with participants from a wide range of technical and industry backgrounds. This experience is designed for MIT students and alumni of all levels and backgrounds. We will review registrations to confirm you're a member of the MIT community. The program will run from 9 AM to 5 PM at the MIT iHQ Hacker Reactor on Monday, January 11 and Tuesday, January 12. A detailed schedule will be provided to registrants upon arrival. Lunch will be provided on both days. The program host is MIT System Design and Management, the Institute's program in engineering and management focusing on professional education for technical leadership.",
    "end": "2027-01-11T17:00:00-05:00",
-   "fetched_at": "2026-12-25T16:55:14.948886+00:00",
+   "fetched_at": "2026-12-26T15:57:15.031638+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building E38 (MIT Welcome Center), Room Hacker Reactor, 7th Floor",
@@ -6205,7 +6222,7 @@
    ],
    "url": "https://calendar.mit.edu/event/agentic-ai-for-complex-systems-ibm-x-sdm-2027"
   },
-  "last_seen": "2026-12-25T16:55:15+00:00",
+  "last_seen": "2026-12-26T15:57:15+00:00",
   "sequence": 0
  },
  "mit_all-54745127413093@harvard-mit-events": {
@@ -6220,7 +6237,7 @@
    "cancelled_marker": null,
    "description": "This workshop will introduce the PubShield suite of tools and review their use in your research, scholarship, and publishing workflows. PubShield is a collection of tools intended to complement your writing and submission processes for scholarly works, research articles and proposals, increasing your impact and effectiveness by checking for unintended errors or oversights prior to publication submission. You can access these tools through PubShield: RefGuard: Analyzes manuscript references for integrity and reliability risks iThenticate: Detects text similarity and potential originality concernsProofigAI: Scans scientific images for duplications, inconsistencies, and manipulations Use PubShield to reduce retraction risks, insure image integrity, and enhance submission excellence. PubShield will be available to MIT graduate students, postdoctoral fellows, and employees. MIT Libraries and the Research Integrity team in the Office of the Vice President for Research are partnering to provide this service to authors and to assist authors in meeting their needs. Register for Jan. 13, 12-1pm session",
    "end": "2027-01-13T13:00:00-05:00",
-   "fetched_at": "2026-12-25T16:55:14.949407+00:00",
+   "fetched_at": "2026-12-26T15:57:15.031960+00:00",
    "is_virtual": true,
    "kind": "workshop",
    "location": null,
@@ -6286,7 +6303,7 @@
    ],
    "url": "https://calendar.mit.edu/event/pubshieldmit-enhancing-submission-excellence"
   },
-  "last_seen": "2026-12-25T16:55:15+00:00",
+  "last_seen": "2026-12-26T15:57:15+00:00",
   "sequence": 1
  },
  "mit_all-54747012434599@harvard-mit-events": {
@@ -6301,7 +6318,7 @@
    "cancelled_marker": null,
    "description": "Join QuesTek’s ICME experts at SRG 2027 for a two-day workshop featuring the award-winning ICMD® materials design and engineering software. This workshop will provide valuable insights into how the ICMD® platform and Materials by Design® technology can be utilized to design, develop, and deploy materials. During the workshop, attendees will receive an overview of ICME methodologies, engage with ICME experts, view software demonstrations and gain hands-on experience with ICMD®. We will showcase material models that can be leveraged across any industry that requires high-performance alloys. Engineers will see how they can overcome materials challenges, optimize existing alloys and processes, and accelerate deployment of new alloys and processes. QuesTek, a leader in Integrated Computational Materials Engineering (ICME), launched the ICMD® software platform in 2023, ushering in the digital transformation of materials science. The two-day Computational Materials Design Workshop will be on January 6-7, 2027. This short course is hosted by the MIT Materials Research Laboratory (MRL). Registration Link: https://www.eventbrite.ie/e/integrated-computational-materials-design-icmd-short-course-tickets-2004667397149?aff=oddtdtcreator&utm_source=hs_email&utm_medium=email&_hsenc=p2ANqtz--4U_CZf-l1oXdJ2Do9sQqOKvLMW_3CIqNKJRKXZUmMJp6KykjN9b3LQBXSbJejUkeEFYhY",
    "end": "2027-01-06T17:00:00-05:00",
-   "fetched_at": "2026-12-25T16:55:14.948476+00:00",
+   "fetched_at": "2026-12-26T15:57:15.031417+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building 4, Room 013",
@@ -6389,7 +6406,7 @@
    ],
    "url": "https://calendar.mit.edu/event/integrated-computational-materials-design-icmd-course"
   },
-  "last_seen": "2026-12-25T16:55:15+00:00",
+  "last_seen": "2026-12-26T15:57:15+00:00",
   "sequence": 0
  },
  "mit_all-54789289301105@harvard-mit-events": {
@@ -6404,7 +6421,7 @@
    "cancelled_marker": null,
    "description": "In an age of increasing complexity, the ability to make sense of our experiences and find direction has never been more needed. Visual Sensemaking (VS) is a practice that engages our creative capacities to reveal patterns, make meaning, and discover new possibilities. It serves as both mirror and compass in times of change. This exploratory, hands-on workshop introduces Visual Sensemaking as an evolving methodology. Participants will apply visual practices to situations relevant to their own lives and work, whether in research, teaching, facilitation, organizational development, or community engagement. Led by Kelvy Bird, MIT Lecturer in Visual Sensemaking, author of Generative Scribing: A Social Art of the 21st Century, and a practitioner with over 30 years of experience. Read more on “Seeing the Bigger Picture: Visual Sensemaking at MIT Sloan” What You'll Learn Visual Thinking: Using drawing and mapping as tools for reflection and insight.Seeing Differently: Exploring assumptions, patterns, relationships, and alternative perspectives.Self-Awareness: Noticing internal responses and how they shape our understanding.Gaining Clarity: Making complex situations visible without rushing toward solutions.Finding Direction: Discovering possibilities and meaningful next steps. Program Structure 8:30–9:00 Arrival9:00–10:30 Introduction to Visual Sensemaking and Scribing10:30–11:00 Break11:00–12:30 Exploring Your Current Reality12:30–1:30 Lunch (on your own)1:30–3:00 Applying Visual Sensemaking3:00–3:30 Break3:30–5:00 Integration, Application, and ReflectionFull-day participation is strongly encouraged. Who Should Attend Open to MIT students, faculty, staff, and alumni interested in expanding their capacity for visual thinking and collaborative sensemaking. Whether you're exploring new approaches to research, teaching, leadership, facilitation, or personal development, this workshop offers a welcoming space to experiment, reflect, and learn. No artistic background required!",
    "end": "2027-01-15T04:30:00-05:00",
-   "fetched_at": "2026-12-25T16:55:14.949649+00:00",
+   "fetched_at": "2026-12-26T15:57:15.032101+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "Building E62, Room 176",
@@ -6479,7 +6496,7 @@
    ],
    "url": "https://calendar.mit.edu/event/visual-sensemaking"
   },
-  "last_seen": "2026-12-25T16:55:15+00:00",
+  "last_seen": "2026-12-26T15:57:15+00:00",
   "sequence": 0
  },
  "mit_all-54805561688735@harvard-mit-events": {
@@ -6494,7 +6511,7 @@
    "cancelled_marker": null,
    "description": "Think you're funny? Want to learn how to be funny and make people laugh? SHASS and the de Florez Fund for humor invite MIT students, faculty, and staff to join comedian Dan Crohn from Last Comic Standing for the Stand-Up Crash Course! Participants will learn the fundamentals of comedy writing, performance techniques, and how to construct their own stand-up set. Material will be workshopped in a supportive, constructive environment. The course includes eight workshop sessions and concludes with a final graduation performance on January 29. Participants must commit to regular attendance and to the final performance.",
    "end": "2027-01-04T16:00:00-05:00",
-   "fetched_at": "2026-12-25T16:55:14.948207+00:00",
+   "fetched_at": "2026-12-26T15:57:15.031240+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": null,
@@ -6621,7 +6638,7 @@
    ],
    "url": "https://calendar.mit.edu/event/stand-up-comedy-crash-course-2964"
   },
-  "last_seen": "2026-12-25T16:55:15+00:00",
+  "last_seen": "2026-12-26T15:57:15+00:00",
   "sequence": 0
  },
  "mit_building_e14-54655524021592@harvard-mit-events": {
@@ -8071,7 +8088,7 @@
    "cancelled_marker": null,
    "description": "The Nexus of Games and AI III Sony Interactive Entertainment (SIE), the gaming arm of Sony and the powerhouse behind PlayStation, is back for a third year of IAP (MIT's Independent Activities Period). Curious about the future of games with AI? SIE, as a member of CSAIL Alliances, is offering a month-long, for-credit (3 credits) IAP course, The Nexus of Games and AI, 6.S918. Learn from the best and win awesome prizes! Whether you're a gamer, a creator, a technologist, or simply curious, thi https://www.csail.mit.edu/event/mit-iap-nexus-games-and-ai-iii-sony-interactive-entertainment",
    "end": "2027-01-04T16:00:00-05:00",
-   "fetched_at": "2026-12-25T16:55:13.137875+00:00",
+   "fetched_at": "2026-12-26T15:57:14.143471+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": null,
@@ -8100,7 +8117,7 @@
    ],
    "url": "https://www.csail.mit.edu/event/mit-iap-nexus-games-and-ai-iii-sony-interactive-entertainment"
   },
-  "last_seen": "2026-12-25T16:55:15+00:00",
+  "last_seen": "2026-12-26T15:57:15+00:00",
   "sequence": 1
  },
  "mit_media_lab-aha-seminar-grace-liu@harvard-mit-events": {
@@ -8340,7 +8357,7 @@
    "cancelled_marker": null,
    "description": "Human Touch is a one-day software hackathon on how people and AI can think together. Hosted by the MIT Media Lab's Advancing Humans with AI...",
    "end": "2027-01-14T17:00:00-05:00",
-   "fetched_at": "2026-12-25T16:55:13.603822+00:00",
+   "fetched_at": "2026-12-26T15:57:14.383757+00:00",
    "is_virtual": false,
    "kind": "workshop",
    "location": "MIT Media Lab (E14)",
@@ -8370,7 +8387,7 @@
    ],
    "url": "https://www.media.mit.edu/events/human-touch-mit-media-lab-hackathon-sponsored-by-google-deepmind/"
   },
-  "last_seen": "2026-12-25T16:55:15+00:00",
+  "last_seen": "2026-12-26T15:57:15+00:00",
   "sequence": 0
  },
  "mit_media_lab-lennart-justen-dissertation-defense@harvard-mit-events": {
@@ -8565,7 +8582,7 @@
    "cancelled_marker": null,
    "description": "The “Choose To Be Human” Kickoff EventThe Octet Collaborative is launching a new three-year \"Choose To Be Human\" initiative to help yo...",
    "end": "2027-01-16T13:30:00-05:00",
-   "fetched_at": "2026-12-25T16:55:13.604898+00:00",
+   "fetched_at": "2026-12-26T15:57:14.384367+00:00",
    "is_virtual": false,
    "kind": "lecture",
    "location": "MIT Media Lab (E14)",
@@ -8595,7 +8612,7 @@
    ],
    "url": "https://www.media.mit.edu/events/the-choose-to-be-human-kickoff/"
   },
-  "last_seen": "2026-12-25T16:55:15+00:00",
+  "last_seen": "2026-12-26T15:57:15+00:00",
   "sequence": 0
  },
  "mit_media_lab-urban-breath-city-science-mit-media-lab-upm@harvard-mit-events": {
